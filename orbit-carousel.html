@@ -130,19 +130,29 @@
   /* Hide dashboard fallback once iframe loads */
   #cardA .screenshot { opacity: 1; z-index: 1; }
 
-  /* COPIER card: the same Copier page as the demo, drawn by
-     /copier-page.js at 1240px wide and scaled to the card (660/1240). */
+  /* COPIER card: the same copier as the demo, /tradecovex-copier-demo.html in
+     a frame beside the app's menu, 1500px wide and scaled to the card. */
   #cardB .copier-page {
     position: absolute;
     top: 0;
     left: 0;
-    width: 1240px;
-    height: 921px;
-    transform: scale(0.5323);
+    display: flex;
+    width: 1500px;
+    height: 1118px;
+    transform: scale(0.44);
     transform-origin: 0 0;
     pointer-events: none;
     user-select: none;
+    background: #07101F;
   }
+  #cardB .copier-frame { flex: 1; min-width: 0; height: 100%; }
+  #cardB .copier-frame iframe { height: 100% !important; }
+  #cardB .c-nav { flex: none; width: 232px; background: #0B1728; border-right: 1px solid #18263A; padding: 14px 0; font-family: "DM Sans", system-ui, sans-serif; }
+  #cardB .c-nav img { display: block; height: 76px; margin: 0 auto 6px; object-fit: contain; max-width: 200px; }
+  #cardB .c-nav small { display: block; padding: 18px 22px 8px; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: #7485A0; }
+  #cardB .c-nav span { display: flex; align-items: center; padding: 10px 24px; font-size: 14px; font-weight: 500; color: #8596AE; border-left: 2px solid transparent; }
+  #cardB .c-nav .on { color: #F2F5FB; font-weight: 600; border-color: #4D7CFF; background: linear-gradient(90deg, rgba(77,124,255,.2), transparent 80%); }
+  #cardB .c-nav .on::after { content: ""; margin-left: auto; width: 8px; height: 8px; border-radius: 50%; background: #34D399; box-shadow: 0 0 8px #34D399; }
   /* Thin edge, so the cards stand out from the dark page */
   .card .front-face::after {
     content: "";
@@ -153,8 +163,6 @@
     pointer-events: none;
     z-index: 4;
   }
-  /* Thicker copy lines, so the flow is easy to see at this size */
-  #cardB .c-wire path { stroke-width: 3.4 !important; }
 
   /* ---------------- LIVE DEMO IFRAMES ----------------
      Each card hosts an iframe of the actual Tradecovex demo
@@ -211,9 +219,8 @@
       transform: scale(0.187); /* 280/1500 */
     }
     #cardB .copier-page {
-      transform: scale(0.2259); /* 280/1240 */
+      transform: scale(0.187); /* 280/1500 */
     }
-    #cardB .c-wire path { stroke-width: 5 !important; }
   }
 
 </style>
@@ -243,11 +250,12 @@
         <div class="back-face"></div>
       </div>
 
-      <!-- CARD B: Copier page, live HTML from /copier-page.js.
-           The copy lines flow from the lead to each follower. -->
+      <!-- CARD B: the copier, /tradecovex-copier-demo.html in a frame.
+           The copy lines flow from the lead to each follower, and a trade
+           plays each time the card comes to the front. -->
       <div class="card" id="cardB">
         <div class="front-face">
-          <div class="copier-page" id="copierPage"></div>
+          <div class="copier-page"><div class="c-nav"><img src="/assets/sidebar-dark.png" alt=""><small>Workspace</small><span>Daily Brief</span><span>Daily Review</span><span>Journal</span><span>Edge</span><span class="on">Copier</span><span>Accounts</span><span>News Feed</span><small>Prop Firms</small><span>Propfirm Updates</span><span>Propfirm Deals</span><small>Account</small><span>Settings</span><span>Feedback</span><span>Resources</span></div><div class="copier-frame" id="copierPage"></div></div>
         </div>
         <div class="back-face"></div>
       </div>
@@ -267,7 +275,11 @@
   const cardA = document.getElementById('cardA');
   const cardB = document.getElementById('cardB');
   const frameA = document.getElementById('frameA');
-  const copier = TcxCopier.mount(document.getElementById('copierPage'), { live: true, sidebar: true });
+  // The copier is a big file, so it loads after everything else on the page.
+  let copier = null;
+  addEventListener('load', () => setTimeout(() => {
+    copier = TcxCopier.mount(document.getElementById('copierPage'), { fixed: true });
+  }, 300));
   const canvas = document.getElementById('particleCanvas');
   const ctx = canvas.getContext('2d');
 
@@ -420,7 +432,9 @@
     catch(_) {}
   }
   function retriggerCopier() {
-    copier.pulse();
+    if (!copier) return;
+    copier.play();
+    setTimeout(copier.close, 6000);
   }
 
   // Hide the static dashboard fallback once the iframe signals ready.
