@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-25-desktop",
-  "generated": "2026-12-25T12:00:00-05:00",
+  "version": "2026-12-26-launch",
+  "generated": "2026-12-26T09:00:00-05:00",
   "entries": [
     {
       "id": "greeting",
@@ -42,6 +42,209 @@
       "reply": "Have a great one. The new desktop app launches January 2, 2027."
     },
     {
+      "id": "launch-what-changes",
+      "priority": 1,
+      "keywords": [
+        "desktop app",
+        "new app",
+        "windows app",
+        "what changes",
+        "what is changing",
+        "what's changing",
+        "what will change",
+        "anything change",
+        "changes for me",
+        "existing user",
+        "existing users",
+        "current user",
+        "current users",
+        "existing customer",
+        "january 2",
+        "jan 2",
+        "the upgrade",
+        "what happens to my copier",
+        "what happens to my account"
+      ],
+      "reply": "On Saturday, January 2, 2027 Tradecovex becomes a <b>Windows desktop app</b>, with your copier and journal in one place. If you already use Tradecovex, you get the upgrade automatically:<br><br>&bull; <b>Stays the same:</b> your login, your plan, your full journal history, and your journal on the web<br>&bull; <b>Changes:</b> from January 2 you connect your broker and run the copier in the desktop app only, with nothing to install inside NinjaTrader<br><br>There is nothing to do today. We email you the download link on January 2."
+    },
+    {
+      "id": "launch-what-to-do",
+      "priority": 1,
+      "keywords": [
+        "do i need to do anything",
+        "need to do anything",
+        "have to do anything",
+        "what do i need to do",
+        "what do i have to do",
+        "what should i do",
+        "got an email",
+        "got your email",
+        "received an email",
+        "got the email",
+        "received your email",
+        "the email i got",
+        "you emailed me",
+        "next steps"
+      ],
+      "reply": "Nothing today. Keep using Tradecovex as you do now. On <b>January 2</b> we email existing users the download link and a few short steps."
+    },
+    {
+      "id": "launch-download-link",
+      "priority": 2,
+      "keywords": [
+        "download link",
+        "link to download",
+        "email me the link",
+        "email me the download",
+        "where do i download",
+        "where can i download",
+        "how do i download",
+        "when can i download",
+        "how do i get the desktop app",
+        "how do i install the desktop",
+        "how do i install the new",
+        "get the new app",
+        "install the app"
+      ],
+      "reply": "The download opens on <b>January 2, 2027</b>. If you already have an account, we email you the link that day with a few short steps. New users can sign up and download from this website from January 2."
+    },
+    {
+      "id": "launch-journal-history",
+      "priority": 1,
+      "keywords": [
+        "journal history",
+        "lose my",
+        "my old trades",
+        "my past trades",
+        "my trade history",
+        "my history",
+        "keep my journal",
+        "keep my trades",
+        "my journal carry",
+        "trades carry over",
+        "journal on the web",
+        "journal in the browser",
+        "still open my journal",
+        "still see my journal",
+        "still use the web",
+        "web version",
+        "web app"
+      ],
+      "reply": "You keep everything. Your full journal history carries over to the desktop app, and you can still open your journal on the web, just like today."
+    },
+    {
+      "id": "launch-login-plan",
+      "priority": 1,
+      "keywords": [
+        "same login",
+        "new login",
+        "new account for",
+        "need a new account",
+        "same account",
+        "same password",
+        "will my plan",
+        "keep my plan",
+        "my plan change",
+        "my plan stay",
+        "what happens to my plan",
+        "my plan carry",
+        "will my price",
+        "my price change",
+        "will my subscription",
+        "keep my subscription",
+        "price change",
+        "price going up",
+        "pay more",
+        "pay for the upgrade",
+        "upgrade free",
+        "upgrade cost",
+        "still free",
+        "lose my plan"
+      ],
+      "reply": "Your login and your plan carry over, and the upgrade is included. The copier is still free for up to 40 accounts."
+    },
+    {
+      "id": "launch-addon-users",
+      "priority": 1,
+      "keywords": [
+        "keep using the add",
+        "keep using the ninjatrader",
+        "still use the ninjatrader",
+        "keep using the old",
+        "when does the add",
+        "still use the add",
+        "keep using ninjatrader",
+        "still use ninjatrader",
+        "still trade in ninjatrader",
+        "uninstall",
+        "remove the add",
+        "install anything",
+        "install in ninjatrader",
+        "install inside ninjatrader",
+        "install something",
+        "old copier stop",
+        "add-on stop",
+        "addon stop",
+        "stop working on",
+        "still work after"
+      ],
+      "reply": "Use the NinjaTrader add-on as you do now until January 2, 2027. From that day it is discontinued and copying runs in the desktop app only, with nothing to install inside NinjaTrader. You can still place your trades in NinjaTrader on a Tradovate-backed account. When you move over, stop the add-on first, and never run both on the same accounts."
+    },
+    {
+      "id": "launch-connect-broker",
+      "priority": 1,
+      "keywords": [
+        "which login",
+        "tradovate login",
+        "tradovate password",
+        "tradovate username",
+        "connect my broker",
+        "connect my tradovate",
+        "connect my ninjatrader",
+        "how do i connect",
+        "how will i connect",
+        "connect a broker"
+      ],
+      "reply": "You connect with your <b>Tradovate login</b>, the one from your broker or prop firm. You sign in on Tradovate's own page, so Tradecovex never sees that password. If you can't find your login, ask your broker or prop firm, or email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a>."
+    },
+    {
+      "id": "launch-rithmic-users",
+      "priority": 1,
+      "keywords": [
+        "on rithmic",
+        "use rithmic",
+        "my rithmic",
+        "rithmic account",
+        "rithmic accounts",
+        "with rithmic",
+        "support rithmic",
+        "rithmic be"
+      ],
+      "reply": "The desktop app can't connect Rithmic accounts yet. Rithmic is the next one we add, with no confirmed date. Email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a> with your broker or prop firm, and we'll tell you when it's ready."
+    },
+    {
+      "id": "launch-new-features",
+      "priority": 1,
+      "keywords": [
+        "what's new",
+        "whats new",
+        "what is new",
+        "new features",
+        "new feature",
+        "screenshot",
+        "replay",
+        "recording",
+        "record my",
+        "widget",
+        "p&l on screen",
+        "max trades",
+        "maximum number of trades",
+        "daily target",
+        "weekly loss"
+      ],
+      "reply": "New in the desktop app from January 2:<br><br>&bull; Daily and weekly loss limits, a daily target and a maximum number of trades<br>&bull; A small widget that shows your P&amp;L on screen while you trade<br>&bull; Automatic screenshots of your trades in your journal (Pro and Elite)<br>&bull; Trade recording and replay (Elite)"
+    },
+    {
       "id": "waitlist",
       "keywords": [
         "waitlist",
@@ -79,7 +282,11 @@
         "log into",
         "existing account",
         "current user",
-        "already have an account"
+        "already have an account",
+        "forgot my password",
+        "forgot password",
+        "reset my password",
+        "reset password"
       ],
       "reply": "If you already have an account, sign in at <a href=\"https://app.tradecovex.com/login\" target=\"_blank\">app.tradecovex.com</a>. If you can't get in, email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a>."
     },
@@ -194,9 +401,12 @@
         "rithmic",
         "projectx",
         "topstepx",
-        "interactive brokers"
+        "interactive brokers",
+        "alpaca",
+        "ironbeam",
+        "ibkr"
       ],
-      "reply": "The desktop app launches January 2, 2027 with <b>Tradovate and NinjaTrader</b> accounts, both with your Tradovate login. Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX), MT5 and Interactive Brokers."
+      "reply": "The desktop app launches January 2, 2027 with <b>Tradovate and NinjaTrader</b> accounts, both with your Tradovate login. There are also early connections for Interactive Brokers paper, Alpaca paper and Ironbeam demo accounts; those are not for live copying. Rithmic is next, followed by TradingView, ProjectX (TopstepX) and MT5."
     },
     {
       "id": "mac-windows",
@@ -207,7 +417,19 @@
         "linux",
         "operating system",
         "os support",
-        "windows only"
+        "windows only",
+        "on mac",
+        "on a mac",
+        "app work on a mac",
+        "app work on mac",
+        "app run on a mac",
+        "app on a mac",
+        "my mac",
+        "for mac",
+        "on a vps",
+        "on my vps",
+        "windows vps",
+        "a vps"
       ],
       "reply": "Tradecovex is a Windows desktop app. On a Mac, you can run it on a Windows VPS or in Parallels. Your journal can be viewed on the web from any computer."
     },
@@ -225,7 +447,15 @@
         "funded account",
         "eval account",
         "evaluation",
-        "pa account"
+        "pa account",
+        "work with apex",
+        "work with topstep",
+        "work with myfundedfutures",
+        "work with mff",
+        "work with tradeify",
+        "work with bulenox",
+        "work with take profit",
+        "work with my prop firm"
       ],
       "reply": "From January 2, 2027, Tradecovex works with prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm's current policy before you copy."
     },
@@ -240,7 +470,7 @@
         "copier banned",
         "are copiers allowed"
       ],
-      "reply": "Trade copiers are explicitly allowed by all major futures prop firms when used to copy your <i>own</i> trades across <i>your own</i> accounts. That's what Tradecovex does. Check your firm's specific rules though &mdash; we can't speak for every firm's small print."
+      "reply": "It depends on the firm and the type of account, and firms change their rules. Tradecovex copies your <i>own</i> trades across <i>your own</i> accounts. Check your firm's current rules, or ask the firm, before you copy to its accounts."
     },
     {
       "id": "latency",
@@ -331,7 +561,10 @@
         "multi account",
         "multiple accounts",
         "copy trades",
-        "copy trade"
+        "copy trade",
+        "how does the copier work",
+        "how the copier works",
+        "does the copier work"
       ],
       "reply": "You sign in with your Tradovate login, choose one lead account, and every trade you take on it is copied almost instantly to your follower accounts, with your stop and target &mdash; up to 40, 60, 80 or 100 accounts depending on your plan."
     },

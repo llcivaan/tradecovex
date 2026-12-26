@@ -3994,7 +3994,7 @@ document.querySelectorAll('.faq-q').forEach(btn => {
   var TRADING_ADVICE_KEYWORDS = ['should i buy','should i sell','should i trade','should i go long','should i go short','is now a good time','will price go','price prediction','market forecast','what stock should','which stock should','best strategy to trade','what trade should i','entry point for','exit point for'];
   var TRADING_ADVICE_REPLY = "I can't give trading advice. Tradecovex analyzes your <i>own</i> trades, it doesn't tell you what to buy or sell. Anything about the product itself I'm happy to help with.";
   var SHORT_GREETING_REGEX = /^\s*(hi|hello|hey|yo|sup|hola|howdy|heya|hiya|hi there|hello there|hey there|good morning|good afternoon|good evening)\s*[!.?]*\s*$/i;
-  var GREETING_REPLY = "Hey there. What can I help you with &mdash; pricing, the January 2 launch, prop firms, or how the copier works?";
+  var GREETING_REPLY = "Hey there. What can I help you with &mdash; the new desktop app, pricing, prop firms, or how the copier works?";
   var launcher = document.getElementById('tcx-launcher');
   var panel = document.getElementById('tcx-panel');
   var messages = document.getElementById('tcx-messages');
@@ -4005,7 +4005,7 @@ document.querySelectorAll('.faq-q').forEach(btn => {
   sendBtn.addEventListener('click', handleSend);
   input.addEventListener('keydown', function(e){ if (e.key === 'Enter') { e.preventDefault(); handleSend(); } });
   function handleSend() { var text = input.value.trim(); if (!text || isTyping) return; removeIdleAndChips(); input.value = ''; userSay(text); respond(text); }
-  function showIdleState() { removeIdleAndChips(); var idle = document.createElement('div'); idle.id = 'tcx-idle'; idle.innerHTML = '<div class="tcx-idle-title">Ask us anything</div><div class="tcx-idle-sub">Pick a question below or type your own</div><div class="tcx-chips"><button class="tcx-chip" data-q="How much does it cost?">How much does it cost?</button><button class="tcx-chip" data-q="When does it launch?">When does it launch?</button><button class="tcx-chip" data-q="Which brokers does it work with?">Which brokers does it work with?</button><button class="tcx-chip" data-q="Does it work with Apex?">Does it work with Apex?</button></div>'; messages.appendChild(idle); idle.querySelectorAll('.tcx-chip').forEach(function(c){ c.addEventListener('click', function(){ var q = c.getAttribute('data-q'); removeIdleAndChips(); userSay(q); respond(q); }); }); }
+  function showIdleState() { removeIdleAndChips(); var idle = document.createElement('div'); idle.id = 'tcx-idle'; idle.innerHTML = '<div class="tcx-idle-title">Ask us anything</div><div class="tcx-idle-sub">Pick a question below or type your own</div><div class="tcx-chips"><button class="tcx-chip" data-q="I already use Tradecovex. What changes for me?">I already use Tradecovex. What changes?</button><button class="tcx-chip" data-q="How much does it cost?">How much does it cost?</button><button class="tcx-chip" data-q="When does it launch?">When does it launch?</button><button class="tcx-chip" data-q="Which brokers does it work with?">Which brokers does it work with?</button><button class="tcx-chip" data-q="Does it work with Apex?">Does it work with Apex?</button></div>'; messages.appendChild(idle); idle.querySelectorAll('.tcx-chip').forEach(function(c){ c.addEventListener('click', function(){ var q = c.getAttribute('data-q'); removeIdleAndChips(); userSay(q); respond(q); }); }); }
   function showFollowupChips() { removeFollowupChips(); var wrap = document.createElement('div'); wrap.id = 'tcx-followup'; wrap.className = 'tcx-chips'; wrap.style.marginTop = '4px'; wrap.innerHTML = '<button class="tcx-chip" data-q="How much does it cost?">How much does it cost?</button><button class="tcx-chip" data-q="When does it launch?">When does it launch?</button><button class="tcx-chip" data-q="How does the copier work?">How does the copier work?</button><button class="tcx-chip" data-q="Can someone from the team email me?">Can someone from the team email me?</button>'; messages.appendChild(wrap); wrap.querySelectorAll('.tcx-chip').forEach(function(c){ c.addEventListener('click', function(){ var q = c.getAttribute('data-q'); removeIdleAndChips(); userSay(q); respond(q); }); }); scrollDown(); }
   function removeIdleAndChips() { var idle = document.getElementById('tcx-idle'); if (idle) idle.remove(); removeFollowupChips(); }
   function removeFollowupChips() { var fu = document.getElementById('tcx-followup'); if (fu) fu.remove(); }
@@ -4020,14 +4020,17 @@ document.querySelectorAll('.faq-q').forEach(btn => {
     var lower = userText.toLowerCase();
     var detectedEmail = extractEmail(userText);
     if (SHORT_GREETING_REGEX.test(userText)) { replyWithTyping(GREETING_REPLY); return; }
+    var matches = findKBMatches(lower), top = matches[0];
+    // Launch answers go before the "sign in for that" reply; priority 2 also before the email form.
+    if (top && top.priority === 2 && !detectedEmail) { clarifyCount = 0; replyWithTyping(top.reply); return; }
     if (detectedEmail || matchAny(lower, EMAIL_INTENT_KEYWORDS)) {
       var preMsg = detectedEmail ? "Got it &mdash; let me make sure I have your email right. Confirm below and I'll pass it to the team:" : "Of course. Drop your email below and we'll get back to you within 24 hours:";
       replyWithTyping(preMsg, function(){ renderEmailForm(userText, detectedEmail); });
       return;
     }
     if (matchAny(lower, TRADING_ADVICE_KEYWORDS)) { replyWithTyping(TRADING_ADVICE_REPLY); return; }
+    if (top && top.priority) { clarifyCount = 0; replyWithTyping(top.reply); return; }
     if (matchAny(lower, DEFLECT_KEYWORDS)) { replyWithTyping(DEFLECT_REPLY); return; }
-    var matches = findKBMatches(lower);
     if (matches.length > 0) {
       clarifyCount = 0;
       var reply = matches[0].reply;
@@ -4048,7 +4051,7 @@ document.querySelectorAll('.faq-q').forEach(btn => {
       var hits = 0;
       var score = entry.keywords.reduce(function(acc, kw){ var kwLower = kw.toLowerCase(); if (lower.indexOf(kwLower) !== -1) { hits++; return acc + kwLower.length; } return acc; }, 0);
       var maxKwLen = Math.max.apply(null, entry.keywords.map(function(k){ return k.length; }));
-      if (score >= 5 && (hits >= 2 || maxKwLen >= 5)) { scored.push({ reply: entry.reply, score: score, id: entry.id, hits: hits }); }
+      if (score >= 5 && (hits >= 2 || maxKwLen >= 5)) { scored.push({ reply: entry.reply, score: score, id: entry.id, hits: hits, priority: entry.priority || 0 }); }
     }
     scored.sort(function(a, b){ return b.score - a.score; });
     return scored;
