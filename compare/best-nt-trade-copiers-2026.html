@@ -101,7 +101,7 @@
           "name": "What is the difference between a local copier and a cloud copier?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A local copier runs as software on your own computer and copies trades inside your own machine \u2014 no external server involved. A cloud copier routes your trades through a remote server that then distributes them to your accounts. Local copiers are generally faster because there are fewer network hops, and they are more private because your credentials and trade data never leave your machine. Cloud copiers are sometimes easier to set up across multiple devices. Most of the copiers in this guide are local."
+            "text": "A local copier runs as software on your own computer and copies trades inside your own machine \u2014 no external server involved. A cloud copier routes your trades through a remote server that then distributes them to your accounts. Local copiers are generally faster because there are fewer network hops, and they are more private because your credentials and trade data never leave your machine. Cloud copiers are sometimes easier to set up across multiple devices. Most of the copiers in this guide are local. Tradecovex runs as a desktop app on your computer and sends orders straight to your broker. Your trades are also sent to our servers for your journal."
           }
         },
         {
@@ -119,14 +119,14 @@
       "@id": "https://tradecovex.com/#software",
       "name": "Tradecovex",
       "applicationCategory": "FinanceApplication",
-      "operatingSystem": "Windows, macOS",
-      "description": "NinjaTrader trade copier with built-in AI journal that automatically analyzes every copied trade.",
+      "operatingSystem": "Windows",
+      "description": "Desktop trade copier for Tradovate and NinjaTrader futures accounts, with a built-in AI journal.",
       "url": "https://tradecovex.com",
       "offers": {
         "@type": "Offer",
         "price": 0,
         "priceCurrency": "USD",
-        "description": "14-day free trial \u2014 Launch pricing locked for life"
+        "availabilityStarts": "2027-01-02", "description": "14-day free trial from January 2, 2027"
       }
     },
     {
@@ -406,6 +406,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
+<style>.tcx-launch{position:absolute;top:72px;left:0;right:0;z-index:50;padding:9px 20px;text-align:center;font-family:'DM Sans',system-ui,sans-serif;font-size:14px;line-height:1.45;color:#DCE6F7;background:#0F2350;border-bottom:1px solid rgba(96,165,250,.35)}.tcx-launch strong{color:#fff;font-weight:600}.tcx-launch a{color:#93C5FD;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:600px){.tcx-launch{font-size:12.5px;padding:7px 14px}}</style>
+<div class="tcx-launch" role="note"><strong>The new Tradecovex desktop app launches January 2, 2027.</strong> The NinjaTrader add-on copier is discontinued. <a href="/demo.html">Watch the demo</a></div>
+<style>@media(max-width:600px){.guide-hero{padding-top:164px!important}}</style>
+
 <div class="mobile-menu" id="mobile-menu">
   <a href="/#integrated">Features</a>
   <a href="/#pricing">Pricing</a>
@@ -424,9 +428,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <span>⏱ 20 min read</span>
     <span>✍ Tradecovex Team</span>
   </div>
+  <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0px 0 20px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#0A1628;border:1px solid #0A1628;color:#fff"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#E9F8F1;border:1px solid #9FDFC3;color:#0B6B47"><span style="width:6px;height:6px;border-radius:50%;background:#12A06C"></span>Verified Partner</a></div>
   <div class="answer-box">
     <span class="answer-box-label">Quick Answer</span>
-    <p>The best NinjaTrader trade copier depends on what you actually need. For the most established, battle-tested local copier, Replikanto is the long-standing leader. For the lowest lifetime cost, Affordable Indicators Duplicate Account Actions is the only one-time-payment option. For the fastest execution, ETP Trade Copier is known for the lowest latency. For an integrated copier plus AI journal in a single monthly subscription, Tradecovex is the newest entrant and the only one built specifically around the 2026 Apex, Topstep, and MyFundedFutures rule environment. This guide ranks all five by category so you can pick the one that fits your actual situation.</p>
+    <p>The best NinjaTrader trade copier depends on what you actually need. For the most established, battle-tested local copier, Replikanto is the long-standing leader. For the lowest lifetime cost, Affordable Indicators Duplicate Account Actions is the only one-time-payment option. For the fastest execution, ETP Trade Copier is known for the lowest latency. For an integrated copier plus AI journal in a single monthly subscription, Tradecovex is the newest entrant: a Windows desktop app for Tradovate and NinjaTrader accounts. This guide ranks all five by category so you can pick the one that fits your actual situation.</p>
   </div>
 </section>
 
@@ -485,10 +490,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     </tr>
     <tr>
       <td><strong>Tradecovex</strong></td>
-      <td>Local NT desktop</td>
-      <td>$9-$29/mo</td>
+      <td>Local desktop app</td>
+      <td>Free copier · $9-$29/mo with journal</td>
       <td>Yes (full AI journal)</td>
-      <td>Integrated AI journal, 2026 prop firm rule awareness</td>
+      <td>Integrated AI journal, loss limits on every account</td>
     </tr>
   </tbody>
 </table>
@@ -499,13 +504,13 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <h3>Winner: Tradecovex</h3>
 
-<p>Tradecovex is the newest of the five, but it is also the only copier in this list that was designed from day one for the 2026 prop firm rule environment. Apex 4.0's split between EOD and Intraday drawdown account types is a first-class concept in the Tradecovex risk engine. Mandatory bracket enforcement for Apex is automatic. The 50% consistency rule is monitored and flagged before it becomes a problem. Topstep's trailing MLL logic is built in. MyFundedFutures Core, Rapid, and Pro plan differences are all accounted for in per-account settings.</p>
+<p>Tradecovex is the newest of the five, and it was built for traders who run several prop firm futures accounts at once. You place a trade once on your lead account, and it's copied to your followers with its stop and target. Each account has its own size, daily loss limit, weekly loss limit, daily target and maximum number of trades, which matters now that Apex, Topstep and MyFundedFutures all have different drawdown rules.</p>
 
-<p>On top of that, Tradecovex includes a full AI trade journal in the same product. Every copied trade on every account is automatically journaled the moment it fills. The AI runs pattern recognition across your entire trade history and surfaces insights that matter specifically for passing and holding prop firm accounts — win rate by time of day, performance after losses, revenge trading sequence detection, and consistency rule risk in real time.</p>
+<p>On top of that, Tradecovex includes a full AI trade journal in the same product. Every trade on your lead account is journaled automatically once it closes, and each follower account shows its actual P&amp;L. The AI looks for patterns across your trade history and surfaces insights that matter for passing and holding prop firm accounts — win rate by time of day, performance after losses, and revenge trading patterns.</p>
 
-<p>The combination is what earns the overall ranking: no other copier in this guide is built for the specific problem of running multiple prop firm futures accounts under the 2026 rule set while also giving you the feedback loop you need to improve.</p>
+<p>The combination is what earns the overall ranking: no other copier in this guide pairs multi-account copying with the feedback loop you need to improve. It works with Tradovate and NinjaTrader accounts from January 2, 2027. Rithmic, TradingView, ProjectX and MT5 are coming soon.</p>
 
-<p><strong>Runner-up:</strong> Replikanto. If Tradecovex did not exist, Replikanto would be the default recommendation because of its track record and community. It loses the overall ranking only because it does not include a journal and does not have the same level of 2026-specific rule awareness built in.</p>
+<p><strong>Runner-up:</strong> Replikanto. If Tradecovex did not exist, Replikanto would be the default recommendation because of its track record and community. It loses the overall ranking only because it does not include a journal.</p>
 
 <h2><span class="section-num">04</span>Best for beginners</h2>
 
@@ -515,7 +520,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p>The trade-off is that cloud relay architecture adds latency compared to local copiers, and the basic journal feature set is not as deep as dedicated tools. But for someone running two or three accounts who just wants copying to work without reading a manual, Tradesyncer is the easiest entry point in this list.</p>
 
-<p><strong>Runner-up:</strong> Tradecovex. The Tradecovex onboarding is also beginner-friendly because the NinjaTrader connection flow is streamlined, and the in-app guidance walks you through connecting your first account. Tradecovex loses the beginner category only because local copier setup involves one extra step compared to a pure cloud tool.</p>
+<p><strong>Runner-up:</strong> Tradecovex. The Tradecovex onboarding is also beginner-friendly because you install one Windows app and sign in with your Tradovate login. Tradecovex loses the beginner category only because a desktop app involves one extra step compared to a pure cloud tool.</p>
 
 <h2><span class="section-num">05</span>Best for professionals and signal providers</h2>
 
@@ -530,7 +535,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
   <p>Search NinjaTrader's own official support forum and you'll find recurring trader reports of ghost orders and follower-account desync with Replikanto, particularly at higher account counts. This isn't unique to Replikanto &mdash; it's a known category-wide issue with local copiers under certain network and load conditions &mdash; but it's real enough that traders scaling past 15-20 accounts should budget time for monitoring and a VPS with a low-latency connection to reduce it.</p>
 </div>
 
-<p><strong>Runner-up:</strong> Tradecovex. Tradecovex matches Replikanto's per-account configurability and adds the AI journal and 2026 rule awareness on top, but it does not yet have Replikanto's volume of community-generated configuration guides. For a professional who values the depth of community knowledge, Replikanto still leads.</p>
+<p><strong>Runner-up:</strong> Tradecovex. Tradecovex lets you set the size and loss limits for each account and adds the AI journal on top, but it does not yet have Replikanto's volume of community-generated configuration guides. For a professional who values the depth of community knowledge, Replikanto still leads.</p>
 
 <h2><span class="section-num">06</span>Best value — lowest lifetime cost</h2>
 
@@ -552,7 +557,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p>If you want AI journal analysis on top of any other copier in this list, you have to buy a separate journal tool like TraderSync ($29.95-$79.95/month) or TradeZella ($29-$49/month), pay a second subscription, and manually export your NinjaTrader trade history into that tool after every session. The friction of that workflow is high enough that most traders abandon it within a few weeks.</p>
 
-<p>Tradecovex captures every trade the moment it fills, runs AI pattern recognition on the live data, and surfaces the insights that matter for prop firm pass rates — no export, no import, no second subscription. The AI knows whether the account is Apex Intraday or Apex EOD, it tracks consistency rule exposure, and it catches revenge trading sequences in real time.</p>
+<p>Tradecovex saves each trade on your lead account once it closes, runs AI pattern recognition on it, and surfaces the insights that matter for prop firm pass rates — no export, no import, no second subscription.</p>
 
 <p><strong>Runner-up:</strong> None of the other copiers compete in this category. The closest comparison is Tradesyncer's basic journal, which covers trade logging but does not include AI pattern recognition at the same depth.</p>
 
@@ -568,17 +573,17 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p><strong>Runner-up:</strong> Replikanto. Replikanto is also a local copier and its execution speed is competitive with ETP for almost all use cases. Most traders would not notice the difference between the two in practice.</p>
 
-<h2><span class="section-num">09</span>Best for 2026 prop firm rule compliance</h2>
+<h2><span class="section-num">09</span>Best for per-account risk limits</h2>
 
 <h3>Winner: Tradecovex</h3>
 
 <p>The 2026 prop firm rule environment is meaningfully different from 2024 and early 2025. Apex 4.0 introduced the split between EOD and Intraday drawdown account types in March 2026 and made bracket orders mandatory. Topstep changed its profit split to 90/10 for new traders who joined after January 2026 and introduced the Express Funded Account split between Standard and Consistency variants. MyFundedFutures restructured its plans into Core, Rapid, and Pro tiers in July 2025, with materially different drawdown rules on each plan.</p>
 
-<p>Tradecovex was built around this rule environment. Every Apex account connection asks whether it is EOD or Intraday and applies the correct drawdown tracking automatically. Bracket orders are enforced at the copier layer so you never accidentally submit a naked order on an Apex account. The 50% consistency rule is monitored in real time on PA accounts. Topstep trailing MLL logic is specifically supported. MyFundedFutures Rapid's intraday drawdown is tracked differently from MyFundedFutures Core's EOD drawdown.</p>
+<p>Tradecovex lets you set limits for each account instead of one rule for all of them: a daily loss limit, a weekly loss limit, a daily target and a maximum number of trades. When an account reaches a limit, Tradecovex stops copying to it, and the others carry on. That makes it easier to run accounts with different drawdown rules side by side.</p>
 
-<p>The other copiers on this list were built before these rule changes. They have been updated to work under the new rules but they do not treat the rule distinctions as first-class concepts in the software. The burden of knowing which rules apply to which account is on you, not the tool.</p>
+<p>No copier knows every rule of every firm, and Tradecovex doesn't promise to. Knowing which rules apply to which account is still on you, so set your limits a little inside the firm's own numbers.</p>
 
-<p><strong>Runner-up:</strong> Replikanto. Replikanto has been actively updated for the new rules and remains compliant across all major prop firms, but the rule context awareness is less explicit than in Tradecovex.</p>
+<p><strong>Runner-up:</strong> Replikanto. Replikanto has per-account settings and its Follower Guard, but no journal to show you how each day adds up.</p>
 
 <h2><span class="section-num">10</span>Honest weaknesses — where Tradecovex loses</h2>
 
@@ -588,9 +593,9 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
   <li><strong>Newer tool, smaller community.</strong> Replikanto has years of community knowledge, YouTube tutorials, and forum threads. Tradecovex does not yet. If you prefer a tool with a large existing user base, Replikanto wins this concern.</li>
   <li><strong>No public track record yet.</strong> Replikanto's parent company (FlowBots) has a 4-star Trustpilot rating from 99 reviews. Affordable Indicators has 4.8/5 from 200+. Tradecovex is too new to have a comparable public review history — there's nothing to verify yet beyond what's on this page. If a proven multi-year track record matters more to you than newer features, weigh that honestly before choosing.</li>
   <li><strong>Not the cheapest long-term.</strong> Affordable Indicators Duplicate Account Actions is cheaper over a multi-year holding period because of the one-time purchase model. If upfront cost is all you care about, it wins.</li>
-  <li><strong>NinjaTrader-only at launch.</strong> If you trade on Tradovate, TradingView, or MT4/MT5 and are not willing to use NinjaTrader Desktop, Tradecovex cannot help you today. Those platforms are on the roadmap but not live yet.</li>
+  <li><strong>Tradovate and NinjaTrader accounts only, for now.</strong> Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX) and MT5. If your accounts are on one of those today, Tradecovex cannot copy them yet.</li>
   <li><strong>Less mature feature set for niche scenarios.</strong> Replikanto has edge-case features refined over years. Tradecovex has the core feature set but less coverage of unusual configurations.</li>
-  <li><strong>Not the fastest.</strong> For pure execution speed on the millisecond margin, ETP is ahead. Tradecovex is fast enough for nearly all use cases but it is not the specialist speed tool.</li>
+  <li><strong>Not the specialist speed tool.</strong> Tradecovex copies almost instantly, which is fast enough for nearly all use cases, but if you scalp on the millisecond margin, ETP is built for exactly that.</li>
 </ul>
 
 <p>If any of these weaknesses are decisive for you, pick the tool that solves your specific concern. Do not pick Tradecovex just because it ranked first in the overall category — ranked first in the overall category means best for the typical prop firm futures trader, not best for every situation.</p>
@@ -607,28 +612,30 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <tr><td>First copier, want the simplest setup, cloud-based is fine</td><td>Tradesyncer</td></tr>
     <tr><td>Want to pay once and never again, basic feature set is fine</td><td>Affordable Indicators DAA</td></tr>
     <tr><td>High-frequency scalper where milliseconds matter</td><td>ETP Trade Copier</td></tr>
-    <tr><td>Want AI journal analysis on every copied trade</td><td>Tradecovex (only option)</td></tr>
-    <tr><td>Need explicit 2026 Apex 4.0 rule awareness at the copier layer</td><td>Tradecovex</td></tr>
-    <tr><td>On MT4 or MT5, not on NinjaTrader</td><td>None of these — look at SwiftJournal or other MT platform copiers</td></tr>
+    <tr><td>Want AI journal analysis built into the copier</td><td>Tradecovex (only option)</td></tr>
+    <tr><td>Trade on Tradovate as well as NinjaTrader and want a desktop app</td><td>Tradecovex</td></tr>
+    <tr><td>On MT4 or MT5, not on futures platforms</td><td>None of these — look at SwiftJournal or other MT platform copiers</td></tr>
   </tbody>
 </table>
 
 <h2><span class="section-num">12</span>The bottom line</h2>
 
-<p>There is no universally best NinjaTrader trade copier in 2026. There is only the best one for your specific situation, which is why this guide ranked by category instead of crowning a single winner. Replikanto is the proven workhorse. Tradesyncer is the easy-onboarding cloud option. ETP is the speed specialist. Affordable Indicators is the one-time-payment value pick. Tradecovex is the 2026-built integrated copier and AI journal for prop firm futures traders.</p>
+<p>There is no universally best NinjaTrader trade copier in 2026. There is only the best one for your specific situation, which is why this guide ranked by category instead of crowning a single winner. Replikanto is the proven workhorse. Tradesyncer is the easy-onboarding cloud option. ETP is the speed specialist. Affordable Indicators is the one-time-payment value pick. Tradecovex is the integrated desktop copier and AI journal for prop firm futures traders.</p>
 
-<p>If you run multiple prop firm accounts, want an AI journal included, and value rule awareness built into the tool itself, Tradecovex is the recommendation. If any of those do not apply to you, use the decision table above and pick the tool that matches your actual situation. The worst choice is the one you pick because a marketing page told you it was best without telling you for whom.</p>
+<p>If you run multiple prop firm accounts, want an AI journal included, and want loss limits on each account, Tradecovex is the recommendation. If any of those do not apply to you, use the decision table above and pick the tool that matches your actual situation. The worst choice is the one you pick because a marketing page told you it was best without telling you for whom.</p>
 
 
     <div class="cta-banner">
-      <h3>Try the only NinjaTrader copier with a built-in AI journal</h3>
-      <p>Tradecovex copies your trades locally and journals every fill automatically — no separate journal subscription, no import work, no delay. Launch pricing locked for life.</p>
-      <a href="https://app.tradecovex.com/signup" class="btn btn-primary btn-lg">Start 14-Day Free Trial</a>
+      <h3>Try the desktop copier with a built-in AI journal</h3>
+      <p>Tradecovex copies your trades from your own computer and journals them automatically — no separate journal subscription and no import work.</p>
+      <div class="tcx-soon" style="display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:100px;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#BFD6FF;font-size:14px;font-weight:600;line-height:1.4;position:relative;z-index:1">Launches January 2, 2027</div><br>
+<a href="/demo.html" class="btn btn-primary btn-lg">Watch the demo</a>
       <div class="cta-perks">
-        <span class="cta-perk">14-day free trial</span>
+        <span class="cta-perk">14-day free trial at launch</span>
         <span class="cta-perk">No credit card required</span>
-        <span class="cta-perk">Launch pricing locked for life</span>
+        <span class="cta-perk">Works with Tradovate and NinjaTrader</span>
       </div>
+      <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 0px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);color:rgba(255,255,255,0.82)"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.32);color:#3FD69B"><span style="width:6px;height:6px;border-radius:50%;background:#3FD69B"></span>Verified Partner</a></div>
     </div>
   </div>
 </section>
@@ -658,7 +665,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     </div>
     <div class="faq-item">
       <button class="faq-q">What is the difference between a local copier and a cloud copier?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">A local copier runs as software on your own computer and copies trades inside your own machine — no external server involved. A cloud copier routes your trades through a remote server that then distributes them to your accounts. Local copiers are generally faster because there are fewer network hops, and they are more private because your credentials and trade data never leave your machine. Cloud copiers are sometimes easier to set up across multiple devices. Most of the copiers in this guide are local.</div>
+      <div class="faq-a">A local copier runs as software on your own computer and copies trades inside your own machine — no external server involved. A cloud copier routes your trades through a remote server that then distributes them to your accounts. Local copiers are generally faster because there are fewer network hops, and they are more private because your credentials and trade data never leave your machine. Cloud copiers are sometimes easier to set up across multiple devices. Most of the copiers in this guide are local. Tradecovex runs as a desktop app on your computer and sends orders straight to your broker. Your trades are also sent to our servers for your journal.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">How important is latency for a trade copier?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
@@ -714,7 +721,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="footer-top">
       <div>
         <a href="/"><img src="/logo.png" alt="Tradecovex" class="footer-logo"></a>
-        <p class="footer-tagline">The smartest trade copier for NinjaTrader — copy trades and let the AI tell you why.</p>
+        <p class="footer-tagline">The smartest trade copier for futures traders — copy trades and let the AI tell you why.</p>
         <div class="footer-social">
           <a href="https://x.com/_tradecovex" target="_blank" rel="noopener" title="Twitter / X" aria-label="Twitter">
             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -736,7 +743,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
           <li><a href="/#features">Features</a></li>
           <li><a href="/#how">How It Works</a></li>
           <li><a href="/#pricing">Pricing</a></li>
-          <li><a href="https://app.tradecovex.com/signup">Start 14-Day Free Trial</a></li>
+          <li><a href="/demo.html">Live Demo</a></li>
           <li><a href="/guides/">All Guides</a></li>
         </ul>
       </div>
@@ -750,19 +757,19 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
       <div class="footer-col">
         <h4>Partners</h4>
         <ul>
-          <li><a href="#" class="footer-aff">Affiliates — Earn $15–$45/signup</a></li>
+          <li><a href="/affiliates" class="footer-aff">Affiliates — Earn $9–$29/signup</a></li>
         </ul>
       </div>
     </div>
     <div style="background:#0A1628;border-radius:20px;max-width:900px;margin:56px auto;padding:44px 32px;text-align:center">
-      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em">Official NinjaTrader Ecosystem Vendor</div>
-      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
+      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Official NinjaTrader Ecosystem Vendor</a></div>
+      <a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
         <span style="width:6px;height:6px;border-radius:50%;background:#3FD69B;box-shadow:0 0 10px #3FD69B"></span>Verified Partner
-      </div>
+      </a>
       <div style="margin-bottom:28px;padding:0 16px"><a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;max-width:100%;background:#fff;border-radius:12px;padding:20px 28px;text-decoration:none"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" style="max-height:56px;max-width:100%;width:auto;height:auto;display:block;margin:0 auto" /></a></div>
-      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is built as a NinjaTrader 8 add-on. Install it once inside your NinjaTrader platform to mirror trades across every prop account and capture every fill in your AI journal — no external bridge, no cloud copier.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is a Windows desktop app that puts your trade copier and AI journal in one place. It launches January 2, 2027 for Tradovate and NinjaTrader accounts, and more brokers are coming soon. Place a trade once, and it's copied to your other accounts and saved in your AI journal.</p>
       <a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3FD69B;text-decoration:none;margin-bottom:32px">Visit NinjaTrader.com →</a>
-      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. The NinjaTrader platform is required to run the Tradecovex add-on.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex. The earlier NinjaTrader add-on copier is discontinued, and the desktop app replaces it.</p>
     </div>
     <div class="footer-risk">
       <strong>⚠ Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one's financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results. Tradecovex is a software tool — it does not provide investment advice and does not guarantee trading results. Use of a trade copier does not guarantee compliance with prop firm rules. All trading decisions are your responsibility. Only trade with capital you can afford to lose.
@@ -773,7 +780,8 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="footer-risk" style="margin-top:10px"><strong>CFTC Rule 4.41 — Hypothetical Performance Disclosure:</strong> Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program despite trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.</div>
     <div class="footer-bottom">
       <span class="footer-copy">© 2026 Tradecovex. All rights reserved. Built by IVAAN INC, Ontario, Canada.</span>
-      <span class="footer-copy">Canadian users served from Toronto · US users served from New York · PIPEDA compliant</span>
+      <span class="footer-copy">Servers in Toronto, Canada · PIPEDA compliant</span>
+      <span class="footer-copy"><a href="https://app.tradecovex.com/login" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Current users: sign in</a></span>
     </div>
   </div>
 </footer>

@@ -240,3 +240,78 @@ test('deliberately tagged signup links also retain the first landing context', (
   assert.equal(v.params().get('utm_source'), 'partner');
   assert.equal(v.params().get('tier'), 'elite');
 });
+
+test('a visit from our own email leaves every saved source alone, even with other tags', () => {
+  const original = visit({ url: 'https://tradecovex.com/guides/copier?utm_source=youtube', at: now });
+  const before = JSON.stringify([...original.storage]);
+  const email = 'https://tradecovex.com/demo?tcx_email=welcome&tcx_button=watch_demo';
+  for (const [url, ref] of [[email, 'https://mail.google.com/'], [email, 'https://www.google.com/'], [email + '&utm_source=wrong', '']]) {
+    const v = visit({ url, ref, storage: original.storage, at: now + 1000 });
+    assert.equal(JSON.stringify([...v.storage]), before);
+    assert.equal(v.params().get('utm_source'), 'youtube');
+    assert.equal(v.params().get('first_lp'), '/guides/copier');
+    assert.equal(v.params().has('tcx_email'), false);
+  }
+});
+test('an email visit in a new browser saves nothing', () => {
+  const v = visit({ url: 'https://tradecovex.com/?tcx_email=welcome', ref: 'https://mail.google.com/' });
+  assert.equal(v.storage.size, 0);
+  assert.equal(v.params().has('referrer'), false);
+});
+test('mailboxes are not a traffic source, but campaign tags and other sites still are', () => {
+  for (const host of ['mail.google.com', 'outlook.live.com', 'outlook.office.com', 'outlook.office365.com', 'mail.yahoo.com',
+    'webmail.bell.net', 'nam12.safelinks.protection.outlook.com']) {
+    assert.equal(visit({ ref: 'https://' + host + '/' }).params().has('referrer'), false, host);
+  }
+  assert.equal(visit({ ref: 'android-app://com.google.android.gm/' }).params().has('referrer'), false);
+  for (const host of ['google.com', 'mailchimp.com', 'outlookindia.com', 'ninjatraderecosystem.com']) {
+    assert.equal(visit({ ref: 'https://' + host + '/' }).params().get('referrer'), host);
+  }
+  const tagged = visit({ url: 'https://tradecovex.com/?utm_source=newsletter', ref: 'https://mail.google.com/' });
+  assert.equal(tagged.params().get('utm_source'), 'newsletter');
+  assert.equal(tagged.params().has('referrer'), false);
+});
+
+function press(node, { url, type = 'click', button = 0 } = {}) {
+  const v = visit({ url, ref: 'https://google.com/', hrefs: [] });
+  const sent = [];
+  v.window.gtag = (...args) => sent.push(args);
+  v.window.clarity = (...args) => sent.push(args);
+  v.events[type]({ type, button, target: node });
+  return JSON.parse(JSON.stringify(sent));
+}
+function control({ href = null, name = null, inside = [] }) {
+  const node = anchor(href);
+  node.getAttribute = key => key === 'data-tcx-click' ? name : key === 'href' ? node.href : null;
+  node.closest = selector => selector === 'a[href]' ? (href ? node : null) :
+    selector.includes('data-tcx-click') || selector.split(',').some(s => inside.includes(s)) ? node : null;
+  return node;
+}
+test('button clicks send one fixed event with the button and where it was', () => {
+  const cases = [
+    [{ href: '/demo.html', inside: ['nav.nav'] }, { button: 'watch_demo', position: 'top_menu' }],
+    [{ href: 'https://tradecovex.com/demo', inside: ['.hero'] }, { button: 'watch_demo', position: 'hero' }],
+    [{ href: signup + '?tier=pro', inside: ['.pricing-cta'] }, { plan: 'pro', button: 'start_signup', position: 'pricing_card' }],
+    [{ href: signup + '?tier=someone@example.com' }, { button: 'start_signup', position: 'page' }],
+    [{ href: 'https://app.tradecovex.com/login', inside: ['footer'] }, { button: 'sign_in', position: 'footer' }],
+    [{ href: '/#pricing', inside: ['.mobile-menu'] }, { button: 'see_pricing', position: 'mobile_menu' }],
+    [{ name: 'watch_demo', inside: ['.sticky-cta'] }, { button: 'watch_demo', position: 'sticky_bar' }],
+  ];
+  for (const [node, data] of cases) {
+    assert.deepEqual(press(control(node)), [['event', 'site_button_clicked', data], ['event', 'site_button_clicked']]);
+  }
+});
+test('other links, right clicks and preview copies send nothing', () => {
+  assert.deepEqual(press(control({ href: 'https://evil.test/demo.html' })), []);
+  assert.deepEqual(press(control({ href: '/guides' })), []);
+  assert.deepEqual(press(control({ href: 'mailto:support@tradecovex.com' })), []);
+  assert.deepEqual(press(control({ href: '/demo.html' }), { type: 'auxclick', button: 2 }), []);
+  assert.deepEqual(press(control({ href: '/demo.html' }), { url: 'http://localhost:8082/' }), []);
+  assert.equal(press(control({ href: '/demo.html' }), { type: 'auxclick', button: 1 }).length, 2);
+});
+test('the demo names every tour stop once', () => {
+  const html = fs.readFileSync(path.join(root, 'demo.html'), 'utf8');
+  const names = JSON.parse(html.match(/var STOP_NAMES = (\[[^\]]*\])/)[1].replace(/'/g, '"'));
+  assert.equal(names.length, (html.match(/step:'Stop \d+ of \d+/g) || []).length);
+  assert.equal(new Set(names).size, names.length);
+});

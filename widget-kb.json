@@ -1,6 +1,6 @@
 {
-  "version": "2026-05-22-1204",
-  "generated": "2026-05-22T12:04:57.1288032-04:00",
+  "version": "2026-12-25-desktop",
+  "generated": "2026-12-25T12:00:00-05:00",
   "entries": [
     {
       "id": "greeting",
@@ -39,7 +39,7 @@
         "im all set",
         "nothing else"
       ],
-      "reply": "Have a great one. We'll see you on the inside when the trial opens."
+      "reply": "Have a great one. The new desktop app launches January 2, 2027."
     },
     {
       "id": "waitlist",
@@ -54,7 +54,7 @@
         "is it available",
         "can i join"
       ],
-      "reply": "No waitlist \u2014 Tradecovex is live now. Start your 14-day free trial at <a href=\"https://app.tradecovex.com/signup\" target=\"_blank\">app.tradecovex.com</a>. No credit card needed."
+      "reply": "The new Tradecovex desktop app launches <b>January 2, 2027</b>. Sign-ups and the download open that day. There's no waitlist to join. Until then, you can <a href=\"/demo.html\" target=\"_blank\">watch the demo</a>."
     },
     {
       "id": "human-or-bot",
@@ -67,7 +67,21 @@
         "are you a person",
         "are you ai"
       ],
-      "reply": "Honest answer: I'm an automated assistant trained on Tradecovex info, here to help with pre-trial questions. Anything I can't answer I'll forward to a real teammate within 24 hours. What can I help with?"
+      "reply": "Honest answer: I'm an automated assistant trained on Tradecovex info, here to help with general questions. Anything I can't answer I'll forward to a real teammate within 24 hours. What can I help with?"
+    },
+    {
+      "id": "sign-in",
+      "keywords": [
+        "sign in",
+        "signin",
+        "log in",
+        "login page",
+        "log into",
+        "existing account",
+        "current user",
+        "already have an account"
+      ],
+      "reply": "If you already have an account, sign in at <a href=\"https://app.tradecovex.com/login\" target=\"_blank\">app.tradecovex.com</a>. If you can't get in, email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a>."
     },
     {
       "id": "help-capabilities",
@@ -78,7 +92,7 @@
         "what questions can you answer",
         "how can you help"
       ],
-      "reply": "I can help with anything pre-trial: pricing, the free trial, platforms we support, how the copier works, which prop firms we work with, the AI journal, security, and the affiliate programme. Anything dashboard-specific I'll point you to start a free trial so the in-app team can help directly."
+      "reply": "I can help with pricing, the January 2 launch, platforms we support, how the copier works, which prop firms we work with, the AI journal, security, and the affiliate programme. If you already have an account and need help with it, email support@tradecovex.com."
     },
     {
       "id": "pricing",
@@ -95,7 +109,7 @@
         "yearly",
         "what does it cost"
       ],
-      "reply": "We have a free plan plus three paid plans:<br><br>&bull; <b>Free</b> (up to 40 accounts, copier only)<br>&bull; <b>Starter &mdash; $9/mo</b> (up to 60 accounts)<br>&bull; <b>Pro &mdash; $19/mo</b> (up to 80 accounts) &mdash; most popular<br>&bull; <b>Elite &mdash; $29/mo</b> (up to 100 accounts)<br><br>Annual saves you up to 28%. All paid plans come with a 14-day free trial, no credit card required."
+      "reply": "We have a free plan plus three paid plans:<br><br>&bull; <b>Free</b> (up to 40 accounts, copier only)<br>&bull; <b>Starter &mdash; $9/mo</b> (up to 60 accounts)<br>&bull; <b>Pro &mdash; $19/mo</b> (up to 80 accounts) &mdash; most popular<br>&bull; <b>Elite &mdash; $29/mo</b> (up to 100 accounts)<br><br>Annual saves you up to 28%. Sign-ups open January 2, 2027. All paid plans come with a 14-day free trial, no credit card required."
     },
     {
       "id": "tier-difference",
@@ -108,7 +122,7 @@
         "what is the difference",
         "compare plans"
       ],
-      "reply": "Free gives you the trade copier only, up to 40 accounts &mdash; no AI journal or dashboard. Starter, Pro, and Elite add the AI journal, dashboard, and prop-firm tracker, with account limits of 60, 80, and 100. If you just need to mirror trades, Free covers most traders. If you want the AI journal insights, Starter is the entry point."
+      "reply": "Free gives you the trade copier only, up to 40 accounts &mdash; no AI journal or dashboard. Starter adds the AI journal and dashboard (60 accounts). Pro adds the prop-firm tracker and automatic trade screenshots (80 accounts). Elite adds screen recording and replay and the AI Coach (100 accounts). The desktop widget is in every plan."
     },
     {
       "id": "pricing-recommend",
@@ -119,7 +133,7 @@
         "what should i pick",
         "which plan for me"
       ],
-      "reply": "Depends on what you need. Just want to copy trades, no journal? Free covers up to 40 accounts. Want the AI journal too? Under 60 accounts: Starter. 60-80: Pro (most active prop traders). 80+: Elite. If you're not sure, start with the 14-day free trial on Pro &mdash; you can change tier any time."
+      "reply": "Depends on what you need. Just want to copy trades, no journal? Free covers up to 40 accounts. Want the AI journal too? Under 60 accounts: Starter. 60-80: Pro (most active prop traders). 80+: Elite. If you're not sure, start with the 14-day free trial on Pro when we launch on January 2, 2027. You can change tier any time."
     },
     {
       "id": "trial",
@@ -132,7 +146,7 @@
         "credit card",
         "sign up free"
       ],
-      "reply": "Yes &mdash; <b>14-day free trial</b> on every plan, no credit card needed. You can cancel any time. Start your 14-day free trial on this page \u2014 no card needed."
+      "reply": "Yes, from <b>January 2, 2027</b>, when the desktop app launches. Every plan gets a <b>14-day free trial</b>, with no credit card needed, and you can cancel any time. Until then, you can <a href=\"/demo.html\" target=\"_blank\">watch the demo</a>."
     },
     {
       "id": "what-is",
@@ -145,7 +159,24 @@
         "what do you do",
         "what kind of product"
       ],
-      "reply": "Tradecovex is a NinjaTrader trade copier with a built-in AI journal. Copy your trades across all your prop accounts in one click, and the AI tells you exactly why your trades are working or failing &mdash; automatically."
+      "reply": "Tradecovex is a Windows desktop trade copier with a built-in AI journal. Place a trade once and it's copied to all your connected Tradovate and NinjaTrader accounts, and the AI tells you why your trades are working or failing &mdash; automatically. It launches January 2, 2027."
+    },
+    {
+      "id": "nt-addon-discontinued",
+      "keywords": [
+        "ninjatrader add-on",
+        "ninjatrader addon",
+        "add-on",
+        "addon",
+        "add on",
+        "ninjascript",
+        "nt add-on",
+        "ninjatrader plugin",
+        "discontinued",
+        "old copier",
+        "import into ninjatrader"
+      ],
+      "reply": "The NinjaTrader add-on copier is discontinued. The new Tradecovex desktop app for Windows replaces it, and it launches January 2, 2027. It connects to your Tradovate and NinjaTrader accounts with your Tradovate login, so there's nothing to install inside NinjaTrader. If you use the add-on now, email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a> with any questions."
     },
     {
       "id": "platforms",
@@ -159,9 +190,13 @@
         "mt4",
         "mt5",
         "metatrader",
-        "tradestation"
+        "broker",
+        "rithmic",
+        "projectx",
+        "topstepx",
+        "interactive brokers"
       ],
-      "reply": "We're <b>NinjaTrader-only at launch</b> (futures). On the roadmap: Tradovate next, then TradingView, then MT4/MT5, then TradeStation. If you're on NinjaTrader you're good to go."
+      "reply": "The desktop app launches January 2, 2027 with <b>Tradovate and NinjaTrader</b> accounts, both with your Tradovate login. Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX), MT5 and Interactive Brokers."
     },
     {
       "id": "mac-windows",
@@ -174,7 +209,7 @@
         "os support",
         "windows only"
       ],
-      "reply": "Tradecovex runs as a NinjaTrader add-on, and NinjaTrader is Windows-only. Most Mac users run it through a Windows VPS or Parallels. If you're using a VPS already (common for prop traders), you're fine."
+      "reply": "Tradecovex is a Windows desktop app. On a Mac, you can run it on a Windows VPS or in Parallels. Your journal can be viewed on the web from any computer."
     },
     {
       "id": "prop-firms",
@@ -192,7 +227,7 @@
         "evaluation",
         "pa account"
       ],
-      "reply": "Tradecovex runs inside NinjaTrader 8, so it works with prop firm accounts you can trade in NinjaTrader. Each firm sets its own rules on trade copiers, so check your firm's current policy before you copy. For Topstep, see the Topstep FAQ on the homepage."
+      "reply": "From January 2, 2027, Tradecovex works with prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm's current policy before you copy."
     },
     {
       "id": "prop-firm-rules",
@@ -219,7 +254,7 @@
         "speed of copy",
         "instant"
       ],
-      "reply": "Copy happens locally inside NinjaTrader &mdash; no cloud round-trip &mdash; so it's effectively instant. Most users see sub-100ms from lead-account fill to follower-account fill."
+      "reply": "Trades copy almost instantly. The app runs on your own computer and sends orders straight to your broker, with no Tradecovex server in between."
     },
     {
       "id": "signals-question",
@@ -247,9 +282,17 @@
         "when can i use it",
         "when is it ready",
         "eta",
-        "go live"
+        "go live",
+        "download",
+        "installer",
+        "get the app",
+        "create an account",
+        "create account",
+        "register",
+        "sign me up",
+        "sign up"
       ],
-      "reply": "We're in private testing right now. Beta opens soon &mdash; start your free trial on this page and you'll lock in founding-member pricing for life."
+      "reply": "The new Tradecovex desktop app launches <b>January 2, 2027</b>. Sign-ups and the download open that day. Until then, you can <a href=\"/demo.html\" target=\"_blank\">watch the demo</a>. If you already have an account, use the \"Current users: sign in\" link at the bottom of this page."
     },
     {
       "id": "refund",
@@ -260,7 +303,7 @@
         "cancel my subscription",
         "cancellation policy"
       ],
-      "reply": "Cancel any time from your account &mdash; no lock-in. The 14-day free trial means you can try everything risk-free before you pay a cent."
+      "reply": "Cancel any time from your account &mdash; no lock-in. From launch on January 2, 2027, the 14-day free trial means you can try everything risk-free before you pay a cent."
     },
     {
       "id": "payment",
@@ -290,7 +333,7 @@
         "copy trades",
         "copy trade"
       ],
-      "reply": "You set one lead account, and every trade you take on it copies instantly to all your follower accounts &mdash; up to 20, 40, or 100 depending on your plan. The full setup walkthrough lives inside the dashboard once you start your free trial."
+      "reply": "You sign in with your Tradovate login, choose one lead account, and every trade you take on it is copied almost instantly to your follower accounts, with your stop and target &mdash; up to 40, 60, 80 or 100 accounts depending on your plan."
     },
     {
       "id": "ai-basic",
@@ -304,7 +347,7 @@
         "behavioural insights",
         "behavioral insights"
       ],
-      "reply": "The AI watches your trades and surfaces patterns you'd miss &mdash; what times of day you're profitable, which setups break down under pressure, where the same mistake keeps killing your challenges. Behavioural insight, not trade advice."
+      "reply": "The AI looks at the trades on your lead account and surfaces patterns you'd miss &mdash; what times of day you're profitable, which setups break down under pressure, where the same mistake keeps killing your challenges. Behavioural insight, not trade advice."
     },
     {
       "id": "copier-vs-journal",
@@ -315,7 +358,7 @@
         "separate purchase",
         "only the"
       ],
-      "reply": "The copier and AI journal come bundled in every plan &mdash; we don't sell them separately. They're designed to work together: the copier captures your trades, the journal analyzes them."
+      "reply": "You can have the copier on its own: it's free for up to 40 accounts. The AI journal comes with the paid plans, together with the copier. They're designed to work together: the copier places your trades, the journal analyzes them."
     },
     {
       "id": "risk-management",
@@ -328,7 +371,7 @@
         "auto pause",
         "kill switch"
       ],
-      "reply": "Risk-management features (drawdown protection, daily loss caps, auto-pause) are on the roadmap but not in the v1 launch. The current product is the copier plus the AI journal. We'll announce risk features when they're ready."
+      "reply": "Yes. You can set a daily loss limit, a weekly loss limit, a daily target and a maximum number of trades for each account. When an account reaches a limit, Tradecovex stops copying to it, and can close its open position too if you choose."
     },
     {
       "id": "discord",
@@ -341,7 +384,7 @@
         "user group",
         "beta tester group"
       ],
-      "reply": "A private Discord opens for beta users and paying members the moment we launch. Trial users get the invite alongside their early access."
+      "reply": "For now, email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a> and we'll help you there."
     },
     {
       "id": "affiliate",
@@ -353,7 +396,7 @@
         "promote",
         "promote your product"
       ],
-      "reply": "Yes &mdash; we have an affiliate programme launching with the product. $15 / $25 / $45 per signup depending on the plan they choose. Drop your email and I'll have the team send you the details when it opens."
+      "reply": "Yes &mdash; you earn $9, $19 or $29 per signup, depending on the plan they choose. Details and the application are on our <a href=\"/affiliates\" target=\"_blank\">affiliate page</a>."
     },
     {
       "id": "security",
@@ -367,7 +410,7 @@
         "encrypt",
         "data protection"
       ],
-      "reply": "Tradecovex runs locally inside your NinjaTrader installation &mdash; there's no central server intercepting your trades. Your broker credentials stay on your machine. We host on Canadian servers (Toronto plus NYC for US users) with full PIPEDA compliance."
+      "reply": "You sign in on Tradovate's own page, in a window the app opens, and Tradecovex never receives your Tradovate password. If you choose to save your login in that window, it stays on your own computer. The connection is stored encrypted on your computer, not on our servers. Your journal data is stored on servers in Toronto, Canada, encrypted at rest and in transit."
     }
   ]
 }

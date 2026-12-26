@@ -101,7 +101,7 @@
           "name": "Can I use a trade copier at both firms?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Both firms allow trade copiers. Bulenox explicitly permits bots, algorithms, and copiers. Apex's March 2026 rules require mandatory bracket orders, which any copier must handle. Tradecovex supports both firms through Rithmic on NinjaTrader."
+            "text": "Yes. Both firms allow trade copiers. Bulenox explicitly permits bots, algorithms, and copiers. Apex's March 2026 rules require mandatory bracket orders, which any copier must handle. Tradecovex works with Apex accounts on Tradovate from January 2, 2027. Rithmic support, which Bulenox accounts need, is coming soon."
           }
         },
         {
@@ -214,6 +214,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 .prose li{margin-bottom:10px}
 .prose li strong{color:var(--navy);font-weight:700}
 .prose a{color:var(--blue);font-weight:600;border-bottom:1.5px solid rgba(37,99,235,.3);transition:border .2s}
+.prose a.btn-primary{color:#fff;border-bottom:0}
 .prose a:hover{border-bottom-color:var(--blue)}
 .section-num{display:inline-block;font-family:'Barlow Semi Condensed',sans-serif;font-weight:800;font-size:.78rem;color:var(--blue);background:#EFF6FF;border:1.5px solid #BFDBFE;border-radius:8px;padding:4px 10px;margin-bottom:12px;letter-spacing:.06em}
 .pull-quote{background:linear-gradient(135deg,#EFF6FF,#F0F4FF);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:24px 28px;margin:32px 0;font-family:'Barlow Semi Condensed',sans-serif;font-size:1.18rem;font-weight:600;color:var(--navy);line-height:1.55;letter-spacing:-.01em}
@@ -351,6 +352,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
+<style>.tcx-launch{position:absolute;top:72px;left:0;right:0;z-index:50;padding:9px 20px;text-align:center;font-family:'DM Sans',system-ui,sans-serif;font-size:14px;line-height:1.45;color:#DCE6F7;background:#0F2350;border-bottom:1px solid rgba(96,165,250,.35)}.tcx-launch strong{color:#fff;font-weight:600}.tcx-launch a{color:#93C5FD;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:600px){.tcx-launch{font-size:12.5px;padding:7px 14px}}</style>
+<div class="tcx-launch" role="note"><strong>The new Tradecovex desktop app launches January 2, 2027.</strong> The NinjaTrader add-on copier is discontinued. <a href="/demo.html">Watch the demo</a></div>
+<style>@media(max-width:600px){.guide-hero{padding-top:164px!important}}</style>
+
 <div class="mobile-menu" id="mobile-menu">
   <a href="/#integrated">Features</a>
   <a href="/#pricing">Pricing</a>
@@ -370,6 +375,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <span>⏱ 14 min read</span>
     <span>✍ Tradecovex Team</span>
   </div>
+  <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0px 0 20px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#0A1628;border:1px solid #0A1628;color:#fff"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#E9F8F1;border:1px solid #9FDFC3;color:#0B6B47"><span style="width:6px;height:6px;border-radius:50%;background:#12A06C"></span>Verified Partner</a></div>
   <div class="answer-box">
     <span class="answer-box-label">Quick Answer</span>
     <p><strong>Apex</strong> is the larger, more established firm with up to 20 accounts, a 50% consistency rule, and 100% profit on the first $25K. <strong>Bulenox</strong> is the budget option &mdash; cheaper evaluations, 40% consistency rule, 100% on the first $10K, and weekly payouts. Apex suits traders who want scale and brand reliability. Bulenox suits traders who want the lowest possible evaluation cost and are comfortable with a newer firm. Both use Rithmic. Both support NinjaTrader. The real differences are in drawdown mechanics, payout caps, and funded-phase rules.</p>
@@ -525,7 +531,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p>Many serious prop firm traders do not choose one firm exclusively &mdash; they run accounts at both Apex and Bulenox simultaneously to diversify risk and maximize funded capital. A trade copier is essential for this strategy. You trade once on your lead account, and the copier replicates every entry, stop, and target across all follower accounts at both firms.</p>
 
-<p>Both firms explicitly allow trade copiers. The key consideration is that Apex requires mandatory bracket orders on funded accounts since March 2026 &mdash; any copier you use must handle bracket order placement automatically. Tradecovex, operating as a local NinjaTrader add-on through Rithmic, handles this natively.</p>
+<p>Both firms explicitly allow trade copiers. The key consideration is that Apex requires mandatory bracket orders on funded accounts since March 2026 &mdash; any copier you use must handle bracket order placement automatically. Tradecovex copies your stop and target with each trade. It works with Apex accounts on Tradovate from January 2, 2027, and Rithmic, which Bulenox uses, is coming soon.</p>
 
 <p>Running accounts at multiple firms also means tracking performance across all of them. Manual journaling across 10+ accounts is impractical. An AI-powered trade journal that captures every copied trade automatically and analyzes patterns across all accounts is the difference between flying blind and having a real feedback loop on your trading.</p>
 
@@ -553,18 +559,20 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p>If your priority is <strong>lowest evaluation cost</strong>, <strong>weekly payouts</strong>, <strong>news trading freedom</strong>, and <strong>rule stability</strong>, choose Bulenox. Accept the trade-offs: smaller account limit (11 accounts, 3 active simultaneously), lower initial profit split threshold ($10K vs $25K), a tighter 40% consistency rule, and a smaller support community.</p>
 
-<p>The best approach for many traders is running accounts at both firms simultaneously. Trade once on your lead account, copy to all followers at both Apex and Bulenox, and use each firm for its structural strengths. This is exactly the workflow a local NinjaTrader trade copier with an integrated AI journal is designed to support.</p>
+<p>The best approach for many traders is running accounts at both firms simultaneously. Trade once on your lead account, copy to all followers at both Apex and Bulenox, and use each firm for its structural strengths. This is exactly the workflow a local trade copier with an integrated AI journal is designed to support.</p>
 
 
     <div class="cta-banner">
       <h3>Copy Trades Across All Your Prop Accounts</h3>
-      <p>Whether you trade Apex, Bulenox, or both &mdash; Tradecovex copies every trade to all your NinjaTrader accounts and the AI journal tells you what is working.</p>
-      <a href="/" class="btn btn-primary btn-lg" style="position:relative;z-index:1">Get Started</a>
+      <p>Tradecovex copies every trade to your Apex accounts on Tradovate from January 2, 2027, and the AI journal tells you what is working. Rithmic support, which Bulenox accounts need, is coming soon.</p>
+      <div class="tcx-soon" style="display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:100px;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#BFD6FF;font-size:14px;font-weight:600;line-height:1.4;position:relative;z-index:1">Launches January 2, 2027</div><br>
+<a href="/demo.html" class="btn btn-primary btn-lg" style="position:relative;z-index:1">Watch the demo</a>
       <div class="cta-perks">
-        <span class="cta-perk">14-day free trial</span>
+        <span class="cta-perk">14-day free trial at launch</span>
         <span class="cta-perk">No credit card</span>
-        <span class="cta-perk">NinjaTrader add-on</span>
+        <span class="cta-perk">Windows desktop app</span>
       </div>
+      <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 0px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);color:rgba(255,255,255,0.82)"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.32);color:#3FD69B"><span style="width:6px;height:6px;border-radius:50%;background:#3FD69B"></span>Verified Partner</a></div>
     </div>
   </div>
 </section>
@@ -594,7 +602,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     </div>
     <div class="faq-item">
       <button class="faq-q">Can I use a trade copier at both firms?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">Yes. Both firms allow trade copiers. Bulenox explicitly permits bots, algorithms, and copiers. Apex's March 2026 rules require mandatory bracket orders, which any copier must handle. Tradecovex supports both firms through Rithmic on NinjaTrader.</div>
+      <div class="faq-a">Yes. Both firms allow trade copiers. Bulenox explicitly permits bots, algorithms, and copiers. Apex's March 2026 rules require mandatory bracket orders, which any copier must handle. Tradecovex works with Apex accounts on Tradovate from January 2, 2027. Rithmic support, which Bulenox accounts need, is coming soon.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">How many accounts can I run simultaneously?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
@@ -650,7 +658,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="footer-top">
       <div>
         <a href="/"><img src="/logo.png" alt="Tradecovex" class="footer-logo"></a>
-        <p class="footer-tagline">The smartest trade copier for NinjaTrader &mdash; copy trades and let the AI tell you why.</p>
+        <p class="footer-tagline">The smartest trade copier for futures traders &mdash; copy trades and let the AI tell you why.</p>
         <div class="footer-social">
           <a href="https://x.com/_tradecovex" target="_blank" rel="noopener" title="Twitter / X" aria-label="Twitter">
             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -672,7 +680,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
           <li><a href="/#features">Features</a></li>
           <li><a href="/#how">How It Works</a></li>
           <li><a href="/#pricing">Pricing</a></li>
-          <li><a href="https://app.tradecovex.com/signup">Start 14-Day Free Trial</a></li>
+          <li><a href="/demo.html">Live Demo</a></li>
           <li><a href="/guides/">All Guides</a></li>
         </ul>
       </div>
@@ -686,19 +694,19 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
       <div class="footer-col">
         <h4>Partners</h4>
         <ul>
-          <li><a href="#" class="footer-aff">Affiliates &mdash; Earn $15&ndash;$45/signup</a></li>
+          <li><a href="/affiliates" class="footer-aff">Affiliates &mdash; Earn $9&ndash;$29/signup</a></li>
         </ul>
       </div>
     </div>
     <div style="background:#0A1628;border-radius:20px;max-width:900px;margin:56px auto;padding:44px 32px;text-align:center">
-      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em">Official NinjaTrader Ecosystem Vendor</div>
-      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
+      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Official NinjaTrader Ecosystem Vendor</a></div>
+      <a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
         <span style="width:6px;height:6px;border-radius:50%;background:#3FD69B;box-shadow:0 0 10px #3FD69B"></span>Verified Partner
-      </div>
+      </a>
       <div style="margin-bottom:28px;padding:0 16px"><a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;max-width:100%;background:#fff;border-radius:12px;padding:20px 28px;text-decoration:none"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" style="max-height:56px;max-width:100%;width:auto;height:auto;display:block;margin:0 auto" /></a></div>
-      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is built as a NinjaTrader 8 add-on. Install it once inside your NinjaTrader platform to mirror trades across every prop account and capture every fill in your AI journal — no external bridge, no cloud copier.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is a Windows desktop app that puts your trade copier and AI journal in one place. It launches January 2, 2027 for Tradovate and NinjaTrader accounts, and more brokers are coming soon. Place a trade once, and it's copied to your other accounts and saved in your AI journal.</p>
       <a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3FD69B;text-decoration:none;margin-bottom:32px">Visit NinjaTrader.com →</a>
-      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. The NinjaTrader platform is required to run the Tradecovex add-on.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex. The earlier NinjaTrader add-on copier is discontinued, and the desktop app replaces it.</p>
     </div>
     <div class="footer-risk">
       <strong>⚠ Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one's financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results. Tradecovex is a software tool &mdash; it does not provide investment advice and does not guarantee trading results. Use of a trade copier does not guarantee compliance with prop firm rules. All trading decisions are your responsibility. Only trade with capital you can afford to lose.
@@ -709,7 +717,8 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="footer-risk" style="margin-top:10px"><strong>CFTC Rule 4.41 — Hypothetical Performance Disclosure:</strong> Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program despite trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.</div>
     <div class="footer-bottom">
       <span class="footer-copy">&copy; 2026 Tradecovex. All rights reserved. Built by IVAAN INC, Ontario, Canada.</span>
-      <span class="footer-copy">Canadian users served from Toronto &middot; US users served from New York &middot; PIPEDA compliant</span>
+      <span class="footer-copy">Servers in Toronto, Canada &middot; PIPEDA compliant</span>
+      <span class="footer-copy"><a href="https://app.tradecovex.com/login" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Current users: sign in</a></span>
     </div>
   </div>
 </footer>

@@ -5,6 +5,9 @@
   var FIRST_KEY = 'tcx_attribution_first_v1';
   var LATEST_KEY = 'tcx_attribution_latest_v1';
   var now = Date.now();
+  var params = new URLSearchParams(window.location.search);
+  // Links in our own emails carry tcx_email. They go to people we already know, so such a visit never changes the saved source.
+  var emailVisit = params.has('tcx_email');
 
   // Keep source-less landing context separate from attributable touches.
   var entry = { at: now, lp: (window.location.pathname || '/').slice(0, 256) };
@@ -12,15 +15,18 @@
     var savedEntry = JSON.parse(localStorage.getItem('tcx_entry_v1'));
     if (savedEntry && Number.isFinite(savedEntry.at) && savedEntry.at <= now &&
         now - savedEntry.at < WINDOW_MS && typeof savedEntry.lp === 'string' && savedEntry.lp.startsWith('/')) entry = savedEntry;
-    localStorage.setItem('tcx_entry_v1', JSON.stringify(entry));
+    if (entry === savedEntry || !emailVisit) localStorage.setItem('tcx_entry_v1', JSON.stringify(entry));
   } catch (_) {}
+
+  // Opening a link from a mailbox says nothing about where the person found us.
+  var WEBMAIL = /^(mail|webmail|email)\.|^outlook\.(com|live\.com|office\.com|office365\.com|cloud\.microsoft)$|\.safelinks\.protection\.outlook\.com$|^(com\.google\.android\.gm|com\.microsoft\.office\.outlook)$/;
 
   // Our own hostnames are not a traffic source.
   function externalRef() {
     try {
       if (!document.referrer) return null;
       var host = new URL(document.referrer).hostname.replace(/^www\./, '').toLowerCase();
-      if (!host || /(^|\.)tradecovex\.com$/.test(host)) return null;
+      if (!host || /(^|\.)tradecovex\.com$/.test(host) || WEBMAIL.test(host)) return null;
       return host.slice(0, 256);
     } catch (_) { return null; }
   }
@@ -45,7 +51,6 @@
     try { localStorage.setItem(key, JSON.stringify(value)); } catch (_) {}
   }
 
-  var params = new URLSearchParams(window.location.search);
   var fresh = { at: now };
   KEYS.forEach(function (key) {
     var value = params.get(key);
@@ -54,7 +59,7 @@
   var ref = externalRef();
   if (ref) fresh.ref = ref;
   fresh.lp = (window.location.pathname || '/').slice(0, 256);
-  fresh = valid(fresh);
+  fresh = emailVisit ? null : valid(fresh);
   var first = read(FIRST_KEY);
   var latest = read(LATEST_KEY);
 
@@ -126,11 +131,46 @@
   }).observe(document.documentElement, {
     childList: true, subtree: true, attributes: true, attributeFilter: ['href']
   });
+  // Site events for Google Analytics and Clarity. Fixed names only: never a user ID, an email address or anything typed.
+  function track(name, data) {
+    if (!/^(www\.)?tradecovex\.com$/.test(window.location.hostname)) return; // no localhost or preview data
+    try { if (window.gtag) window.gtag('event', name, data || {}); } catch (_) {}
+    try { if (window.clarity) window.clarity('event', name); } catch (_) {}
+  }
+  window.tcxTrack = track;
+  var PLACES = [['#final-card', 'demo_end'], ['#tcx-widget', 'chat'], ['.tcx-launch', 'top_notice'], ['.mobile-menu,.nav-mobile-menu', 'mobile_menu'],
+    ['nav.nav', 'top_menu'], ['footer', 'footer'], ['.sticky-cta', 'sticky_bar'], ['.hero', 'hero'],
+    ['.free-tier-banner', 'free_plan'], ['.pricing-cta', 'pricing_card'], ['.cta-final,.cta-banner', 'page_end']];
+  var PLANS = ['free', 'starter', 'pro', 'elite'];
+  function trackClick(event) {
+    if (event.type === 'auxclick' && event.button !== 1) return; // a right click opens nothing
+    var node = event.target && event.target.closest ? event.target.closest('a[href],[data-tcx-click]') : null;
+    if (!node) return;
+    try {
+      var button = node.getAttribute('data-tcx-click'), data = {};
+      if (!button) {
+        var url = new URL(node.getAttribute('href'), window.location.href);
+        var ours = /^(www\.)?tradecovex\.com$/.test(url.hostname);
+        if (url.hostname === 'app.tradecovex.com' && /^\/signup\/?$/.test(url.pathname)) button = 'start_signup';
+        else if (url.hostname === 'app.tradecovex.com' && /^\/login\/?$/.test(url.pathname)) button = 'sign_in';
+        else if (ours && /^\/demo(\.html)?\/?$/.test(url.pathname)) button = 'watch_demo';
+        else if (ours && url.hash === '#pricing') button = 'see_pricing';
+        else return;
+        var plan = url.searchParams.get('tier');
+        if (PLANS.indexOf(plan) !== -1) data.plan = plan;
+      }
+      data.button = button;
+      data.position = 'page';
+      PLACES.some(function (place) { if (node.closest(place[0])) { data.position = place[1]; return true; } return false; });
+      track('site_button_clicked', data);
+    } catch (_) {}
+  }
   // Cover a link inserted and clicked before the observer's next microtask.
   function decorateClick(event) {
     var target = event.target;
     var link = target && target.closest ? target.closest('a[href]') : null;
     if (link) decorate(link);
+    trackClick(event);
   }
   document.addEventListener('click', decorateClick, true);
   document.addEventListener('auxclick', decorateClick, true);

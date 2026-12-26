@@ -77,7 +77,7 @@
           "name": "How much does TradeZella cost compared to Tradecovex?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "TradeZella pricing is in the range of $29 to $49 per month depending on plan and billing cadence. Tradecovex has Starter at $9, Pro at $19, and Elite at $29 per month. TradeZella is cheaper if you only need a journal for one account. Tradecovex is cheaper once you factor in the cost of a separate copier on top of TradeZella, because Tradecovex includes both in one subscription."
+            "text": "TradeZella pricing is in the range of $29 to $49 per month depending on plan and billing cadence. Tradecovex has Starter at $9, Pro at $19, and Elite at $29 per month. Tradecovex costs less per month and includes the copier. TradeZella's price is for the journal alone, so with several accounts you also pay for a separate copier."
           }
         },
         {
@@ -85,7 +85,7 @@
           "name": "Is TradeZella's trade replay feature available in Tradecovex?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "TradeZella's trade replay \u2014 where you can visually play back a trade against the chart context \u2014 is one of its strongest features and is not yet matched in depth by Tradecovex. Tradecovex has trade visualization and contextual review but does not have the same polished frame-by-frame replay. For traders who learn best by visually replaying their trades, TradeZella has the edge on this specific feature. For traders who want pattern recognition across many trades at once, Tradecovex's AI layer is stronger."
+            "text": "TradeZella's trade replay \u2014 where you can visually play back a trade against the chart context \u2014 is one of its strongest features and is not yet matched in depth by Tradecovex. Tradecovex's Elite plan records your screen and lets you replay your trades, but it does not have the same polished frame-by-frame chart replay. For traders who learn best by visually replaying their trades, TradeZella has the edge on this specific feature. For traders who want pattern recognition across many trades at once, Tradecovex's AI layer is stronger."
           }
         },
         {
@@ -93,7 +93,7 @@
           "name": "Which tool is better for futures traders specifically?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For pure futures journaling with trade replay and multi-asset analytics, TradeZella is a strong pick because it supports futures alongside stocks, options, and forex. For prop firm futures traders specifically \u2014 traders running evaluations or funded accounts on Apex, Topstep, or MyFundedFutures \u2014 Tradecovex is built around the 2026 rule environment and handles multi-account copying natively. The decision comes down to whether you trade one account (TradeZella) or multiple (Tradecovex)."
+            "text": "For pure futures journaling with trade replay and multi-asset analytics, TradeZella is a strong pick because it supports futures alongside stocks, options, and forex. For prop firm futures traders specifically \u2014 traders running evaluations or funded accounts on Apex, Topstep, or MyFundedFutures \u2014 Tradecovex handles multi-account copying natively and lets you set loss limits on each account. The decision comes down to whether you trade one account (TradeZella) or multiple (Tradecovex)."
           }
         },
         {
@@ -101,7 +101,7 @@
           "name": "Can I use TradeZella and Tradecovex together?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Technically yes. You could run Tradecovex for copying and real-time AI journaling and still export data to TradeZella for the visual trade replay feature. In practice most traders pick one to avoid paying two subscriptions. If you specifically value TradeZella's replay and are willing to pay extra, running both is possible. For most traders, pick one."
+            "text": "Technically yes. You could run Tradecovex for copying and AI journaling and still export data to TradeZella for the visual trade replay feature. In practice most traders pick one to avoid paying two subscriptions. If you specifically value TradeZella's replay and are willing to pay extra, running both is possible. For most traders, pick one."
           }
         },
         {
@@ -109,7 +109,7 @@
           "name": "Does TradeZella have AI pattern recognition like Tradecovex?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "TradeZella has AI-assisted analytics and recently added AI insights features that surface performance patterns across your trade history. It is not as deep on pattern recognition as TraderSync's Cypher AI or Tradecovex's futures-specific AI layer, but it is meaningfully better than a pure statistical journal. For a futures prop firm trader, Tradecovex's AI has the advantage of being trained on the specific rule contexts (Apex drawdown types, Topstep MLL, MyFundedFutures plan differences) that matter for passing challenges. TradeZella's AI is more general-purpose."
+            "text": "TradeZella has AI-assisted analytics and recently added AI insights features that surface performance patterns across your trade history. It is not as deep on pattern recognition as TraderSync's Cypher AI or Tradecovex's futures-specific AI layer, but it is meaningfully better than a pure statistical journal. For a futures prop firm trader, Tradecovex's AI has the advantage of focusing on the habits that fail challenges, like revenge trading and oversizing after a loss. TradeZella's AI is more general-purpose."
           }
         }
       ]
@@ -119,14 +119,14 @@
       "@id": "https://tradecovex.com/#software",
       "name": "Tradecovex",
       "applicationCategory": "FinanceApplication",
-      "operatingSystem": "Windows, macOS",
-      "description": "NinjaTrader trade copier with built-in AI journal that automatically analyzes every copied trade.",
+      "operatingSystem": "Windows",
+      "description": "Desktop trade copier for Tradovate and NinjaTrader futures accounts, with a built-in AI journal.",
       "url": "https://tradecovex.com",
       "offers": {
         "@type": "Offer",
         "price": 0,
         "priceCurrency": "USD",
-        "description": "14-day free trial \u2014 Launch pricing locked for life"
+        "availabilityStarts": "2027-01-02", "description": "14-day free trial from January 2, 2027"
       }
     },
     {
@@ -406,6 +406,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
+<style>.tcx-launch{position:absolute;top:72px;left:0;right:0;z-index:50;padding:9px 20px;text-align:center;font-family:'DM Sans',system-ui,sans-serif;font-size:14px;line-height:1.45;color:#DCE6F7;background:#0F2350;border-bottom:1px solid rgba(96,165,250,.35)}.tcx-launch strong{color:#fff;font-weight:600}.tcx-launch a{color:#93C5FD;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:600px){.tcx-launch{font-size:12.5px;padding:7px 14px}}</style>
+<div class="tcx-launch" role="note"><strong>The new Tradecovex desktop app launches January 2, 2027.</strong> The NinjaTrader add-on copier is discontinued. <a href="/demo.html">Watch the demo</a></div>
+<style>@media(max-width:600px){.guide-hero{padding-top:164px!important}}</style>
+
 <div class="mobile-menu" id="mobile-menu">
   <a href="/#integrated">Features</a>
   <a href="/#pricing">Pricing</a>
@@ -424,9 +428,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <span>⏱ 15 min read</span>
     <span>✍ Tradecovex Team</span>
   </div>
+  <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0px 0 20px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#0A1628;border:1px solid #0A1628;color:#fff"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#E9F8F1;border:1px solid #9FDFC3;color:#0B6B47"><span style="width:6px;height:6px;border-radius:50%;background:#12A06C"></span>Verified Partner</a></div>
   <div class="answer-box">
     <span class="answer-box-label">Quick Answer</span>
-    <p>TradeZella is one of the most polished modern trade journals on the market, with a clean interface, trade replay, 500+ broker integrations, and solid AI-assisted analytics. But it is a journal only — it does not copy trades between accounts. Tradecovex combines a NinjaTrader trade copier with a built-in AI journal in a single tool. If you trade a single account and want the most visually polished journal experience, TradeZella is the stronger choice. If you run multiple prop firm futures accounts and need copying, journaling, and real-time rule awareness in one tool, Tradecovex replaces two subscriptions with one and is built specifically around the 2026 Apex, Topstep, and MyFundedFutures rule environments.</p>
+    <p>TradeZella is one of the most polished modern trade journals on the market, with a clean interface, trade replay, 500+ broker integrations, and solid AI-assisted analytics. But it is a journal only — it does not copy trades between accounts. Tradecovex combines a desktop trade copier for Tradovate and NinjaTrader accounts with a built-in AI journal in a single tool. If you trade a single account and want the most visually polished journal experience, TradeZella is the stronger choice. If you run multiple prop firm futures accounts and need copying, journaling, and loss limits in one tool, Tradecovex replaces two subscriptions with one.</p>
   </div>
 </section>
 
@@ -440,9 +445,9 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     
 <h2><span class="section-num">01</span>The core difference in one sentence</h2>
 
-<p>TradeZella journals trades with a beautifully designed interface and excellent visual trade replay. Tradecovex copies trades and journals them in one tool with deep futures-specific AI and prop firm rule awareness. Everything in this comparison flows from those two facts.</p>
+<p>TradeZella journals trades with a beautifully designed interface and excellent visual trade replay. Tradecovex copies trades and journals them in one tool with deep futures-specific AI and loss limits on every account. Everything in this comparison flows from those two facts.</p>
 
-<p>Pick TradeZella and you get one of the most polished journaling experiences in the market, but you still need a separate copier if you run multiple accounts and you still need to manually import trade data from your broker. Pick Tradecovex and the copier and journal are one integrated product with real-time capture, but you get a newer tool with a narrower feature set outside of the futures prop firm use case.</p>
+<p>Pick TradeZella and you get one of the most polished journaling experiences in the market, but you still need a separate copier if you run multiple accounts and you still need to manually import trade data from your broker. Pick Tradecovex and the copier and journal are one integrated product with automatic capture, but you get a newer tool with a narrower feature set outside of the futures prop firm use case.</p>
 
 <div class="callout">
   <strong>The question this page answers:</strong> Is it better to use a more polished standalone journal alongside a separate copier, or a single integrated tool that does both but is more narrowly focused on prop firm futures?
@@ -475,23 +480,23 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <h2><span class="section-num">03</span>What Tradecovex actually is</h2>
 
-<p>Tradecovex is a NinjaTrader trade copier with an AI journal built into the same product. Every trade the copier places on every connected account is automatically captured the moment it fills, with no export or import step. The AI layer runs pattern recognition across your full trade history and is specifically tuned for prop firm futures trading.</p>
+<p>Tradecovex is a Windows desktop trade copier with an AI journal built into the same product. It connects to Tradovate and NinjaTrader accounts by API, using your Tradovate login. Every trade on your lead account is saved in the journal once it closes, with no export or import step, and each follower account shows its actual P&amp;L. The AI layer runs pattern recognition across your trade history and is focused on prop firm futures trading.</p>
 
 <h3>The Tradecovex feature set at a glance</h3>
 
 <ul>
-  <li><strong>Local NinjaTrader trade copier</strong> — runs on your machine, copies trades to multiple follower accounts with minimal latency</li>
-  <li><strong>Automatic real-time journal capture</strong> — every fill on every connected account is captured instantly</li>
+  <li><strong>Local desktop trade copier</strong> — runs on your own computer and copies trades to multiple follower accounts almost instantly</li>
+  <li><strong>Automatic journal</strong> — every trade on your lead account is saved once it closes</li>
   <li><strong>Futures-specific AI pattern recognition</strong> — time of day, day of week, setup, instrument, sequence effects, revenge trading detection</li>
-  <li><strong>2026 prop firm rule awareness</strong> — Apex 4.0 EOD vs Intraday, Topstep trailing MLL, MyFundedFutures Core/Rapid/Pro plan differences all built in</li>
-  <li><strong>Per-account risk management</strong> — daily loss limits, drawdown tracking, position size limits configured independently per account</li>
-  <li><strong>Multi-account dashboard</strong> with unified P&amp;L, drawdown, and compliance status across every account</li>
-  <li><strong>Real-time behavioral flags</strong> — catches revenge trading sequences and consistency rule exposure as they develop</li>
+  <li><strong>Prop firm challenge tracker</strong> — gap to pass, drawdown buffer and expiry for each account, on the Pro plan</li>
+  <li><strong>Per-account limits</strong> — daily loss limit, weekly loss limit, daily target and maximum number of trades, set independently for each account</li>
+  <li><strong>Multi-account dashboard</strong> with the actual P&amp;L of every account</li>
+  <li><strong>Tilt detection</strong> — points out revenge trading patterns during your live session, on the Pro plan</li>
 </ul>
 
 <h3>What Tradecovex does not do (yet)</h3>
 
-<p>Tradecovex is NinjaTrader-first at launch. It does not yet support stocks, options, forex, or crypto — these are on the roadmap but not live. It does not have TradeZella's level of visual trade replay polish. It does not support the 500+ brokers that TradeZella connects to because it is specifically focused on the NinjaTrader ecosystem where prop firm futures traders live.</p>
+<p>Tradecovex works with Tradovate and NinjaTrader accounts from January 2, 2027. Rithmic, TradingView, ProjectX and MT5 connections are coming soon. It is built for futures, so it does not support stocks, options or crypto. It does not have TradeZella's level of visual trade replay polish, and it does not connect to the 500+ brokers that TradeZella does.</p>
 
 <h2><span class="section-num">04</span>The real cost comparison</h2>
 
@@ -507,7 +512,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
   </tbody>
 </table>
 
-<p><strong>Winner: TradeZella.</strong> If you only run one account, you are paying for a copier you do not need. TradeZella is slightly cheaper and the interface is more polished for pure journaling. This is the clear case where TradeZella wins.</p>
+<p><strong>Winner: TradeZella, if you want the most polished journal.</strong> With one account you don't need a copier, and TradeZella's interface is more polished for pure journaling. Tradecovex Starter costs less per month, so it still makes sense if price matters more or you plan to add accounts.</p>
 
 <h3>Prop firm trader with 3-5 accounts</h3>
 
@@ -543,8 +548,8 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 <ul>
   <li><strong>Visual trade replay is outstanding.</strong> Playing back individual trades against the chart context is a polished experience in TradeZella that no other journal matches for pure visual learning. For traders who learn best by watching themselves trade, this single feature can be worth the subscription.</li>
   <li><strong>Clean, modern UI that you will actually use.</strong> TradeZella has the lowest abandonment rate of any standalone journal in the market because the interface is designed well enough that daily use does not feel like a chore. This matters enormously — a journal you actually update is worth more than a deeper journal you abandon.</li>
-  <li><strong>Cross-market support.</strong> If you trade stocks, options, forex, or crypto in addition to futures, TradeZella handles all of them natively. Tradecovex is futures-only at launch.</li>
-  <li><strong>Broker integration breadth.</strong> 500+ integrations covering almost every retail broker. Tradecovex is NinjaTrader-first.</li>
+  <li><strong>Cross-market support.</strong> If you trade stocks, options, forex, or crypto in addition to futures, TradeZella handles all of them natively. Tradecovex is futures-only.</li>
+  <li><strong>Broker integration breadth.</strong> 500+ integrations covering almost every retail broker. Tradecovex works with Tradovate and NinjaTrader accounts.</li>
   <li><strong>Mobile app.</strong> TradeZella's mobile app works well for reviewing trades on the go. Tradecovex does not yet have a full mobile experience.</li>
   <li><strong>Community features.</strong> Comparing metrics anonymously against other traders is a nice social layer that Tradecovex does not have.</li>
 </ul>
@@ -553,12 +558,12 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <ul>
   <li><strong>Copier plus journal in one tool.</strong> The entire value proposition. If you run multiple accounts, this is decisive.</li>
-  <li><strong>Zero import friction.</strong> Real-time capture instead of daily CSV exports. This eliminates the abandonment pattern that kills most two-tool setups.</li>
-  <li><strong>2026 prop firm rule awareness.</strong> Apex EOD/Intraday, Topstep MLL, MyFundedFutures plan differences baked into the software. TradeZella does not have this context.</li>
-  <li><strong>Real-time behavioral flags.</strong> Catches revenge trading sequences and consistency rule exposure as they develop mid-session, not after the fact. TradeZella shows you what happened last week; Tradecovex tells you what is happening right now.</li>
-  <li><strong>Per-account risk controls baked into the copier layer.</strong> Pause one account without affecting others. Set different risk limits per account based on rule type.</li>
+  <li><strong>Zero import friction.</strong> Automatic capture instead of daily CSV exports. This eliminates the abandonment pattern that kills most two-tool setups.</li>
+  <li><strong>Prop firm challenge tracker.</strong> The Pro plan shows each account's gap to pass, drawdown buffer and expiry. TradeZella does not have this context.</li>
+  <li><strong>Tilt detection during your session.</strong> The Pro plan points out revenge trading patterns the same day, not a week later. TradeZella shows you what happened last week; Tradecovex helps you catch it today.</li>
+  <li><strong>Per-account risk controls baked into the copier layer.</strong> Set a daily loss limit, a weekly loss limit, a daily target and a maximum number of trades for each account.</li>
   <li><strong>Single subscription, one login, one invoice.</strong> Operational simplicity that matters more than it sounds on paper.</li>
-  <li><strong>Launch pricing locked for life for founding members.</strong> No future price increases on your plan.</li>
+  <li><strong>Free copier.</strong> The copier alone is free for up to 40 accounts, with no credit card.</li>
 </ul>
 
 <h2><span class="section-num">07</span>The daily workflow comparison</h2>
@@ -569,7 +574,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <h3>Trader using Tradecovex</h3>
 
-<p>The day ends. The AI journal has already captured every trade on every connected account in real time throughout the session. The pattern recognition layer has already analyzed your trades against your historical baseline. The day's insights are already visible in the dashboard. Total additional work required at end of day: zero. You can go review the insights whenever you want — no export, no import, no tagging, no catch-up.</p>
+<p>The day ends. The AI journal has already saved every trade on your lead account, and each follower account shows its own P&amp;L. The pattern recognition layer has already analyzed your trades against your history. The day's insights are already visible in the dashboard. Total additional work required at end of day: zero. You can go review the insights whenever you want — no export, no import, no catch-up.</p>
 
 <p>This workflow difference compounds over time. A trader on Tradecovex spends 15 minutes per week reviewing insights. A trader on the TradeZella plus copier stack spends 15 to 30 minutes per day just maintaining the data pipeline, plus additional time to actually do the review. Over a year, that is hundreds of hours of difference.</p>
 
@@ -578,8 +583,8 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 <p>Direct recommendations:</p>
 
 <ul>
-  <li><strong>Pick TradeZella if:</strong> you trade a single account, you specifically value the visual trade replay feature, you trade multiple asset classes beyond futures, you are not on NinjaTrader, or you have been burned by ugly-interface journals in the past and want something you will actually use.</li>
-  <li><strong>Pick Tradecovex if:</strong> you run multiple prop firm futures accounts on NinjaTrader, you want the copier and the AI journal to be one tool, you want real-time behavioral flags during trading hours, you value the 2026 rule awareness built into the software, or you want to pay one subscription instead of two.</li>
+  <li><strong>Pick TradeZella if:</strong> you trade a single account, you specifically value the visual trade replay feature, you trade multiple asset classes beyond futures, your broker is not one Tradecovex connects to yet, or you have been burned by ugly-interface journals in the past and want something you will actually use.</li>
+  <li><strong>Pick Tradecovex if:</strong> you run multiple prop firm futures accounts on Tradovate or NinjaTrader, you want the copier and the AI journal to be one tool, you want tilt detection during trading hours, you want loss limits on each account, or you want to pay one subscription instead of two.</li>
   <li><strong>Do not pick both.</strong> Running both simultaneously is paying twice for overlapping functionality unless you have a very specific reason to want TradeZella's replay alongside Tradecovex's copier. For most traders, pick one and commit to it.</li>
 </ul>
 
@@ -587,7 +592,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p>TradeZella is a genuinely great journal — probably the best-designed modern trade journal on the market in terms of pure user experience. If you are a single-account trader who values a polished journaling workflow and visual trade replay, it is a strong recommendation and you should pick it without much hesitation.</p>
 
-<p>Tradecovex is not trying to be a better TradeZella. It is solving a different problem: the specific friction of a prop firm futures trader running multiple accounts who needs copying, journaling, and rule awareness integrated in one tool. If that description fits you, Tradecovex is the better fit. If it does not, TradeZella is probably the better pick.</p>
+<p>Tradecovex is not trying to be a better TradeZella. It is solving a different problem: the specific friction of a prop firm futures trader running multiple accounts who needs copying, journaling, and loss limits integrated in one tool. If that description fits you, Tradecovex is the better fit. If it does not, TradeZella is probably the better pick.</p>
 
 <p>The worst outcome is picking neither and continuing to run manual copying across multiple accounts while journaling in a spreadsheet. Both of these products are dramatically better than that. Pick one, use it for a month, and see which workflow fits your actual trading life.</p>
 
@@ -596,13 +601,15 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
     <div class="cta-banner">
       <h3>Get a copier and an AI journal in one tool</h3>
-      <p>Tradecovex copies your NinjaTrader trades across every prop account and journals every fill automatically — no export, no import, no second subscription. Launch pricing locked for life.</p>
-      <a href="https://app.tradecovex.com/signup" class="btn btn-primary btn-lg">Start 14-Day Free Trial</a>
+      <p>Tradecovex copies your trades across your Tradovate and NinjaTrader accounts and journals them automatically — no export, no import, no second subscription.</p>
+      <div class="tcx-soon" style="display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:100px;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#BFD6FF;font-size:14px;font-weight:600;line-height:1.4;position:relative;z-index:1">Launches January 2, 2027</div><br>
+<a href="/demo.html" class="btn btn-primary btn-lg">Watch the demo</a>
       <div class="cta-perks">
-        <span class="cta-perk">14-day free trial</span>
+        <span class="cta-perk">14-day free trial at launch</span>
         <span class="cta-perk">No credit card required</span>
-        <span class="cta-perk">Launch pricing locked for life</span>
+        <span class="cta-perk">Works with Tradovate and NinjaTrader</span>
       </div>
+      <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 0px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);color:rgba(255,255,255,0.82)"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.32);color:#3FD69B"><span style="width:6px;height:6px;border-radius:50%;background:#3FD69B"></span>Verified Partner</a></div>
     </div>
   </div>
 </section>
@@ -620,23 +627,23 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     </div>
     <div class="faq-item">
       <button class="faq-q">How much does TradeZella cost compared to Tradecovex?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">TradeZella pricing is in the range of $29 to $49 per month depending on plan and billing cadence. Tradecovex has Starter at $9, Pro at $19, and Elite at $29 per month. TradeZella is cheaper if you only need a journal for one account. Tradecovex is cheaper once you factor in the cost of a separate copier on top of TradeZella, because Tradecovex includes both in one subscription.</div>
+      <div class="faq-a">TradeZella pricing is in the range of $29 to $49 per month depending on plan and billing cadence. Tradecovex has Starter at $9, Pro at $19, and Elite at $29 per month. Tradecovex costs less per month and includes the copier. TradeZella's price is for the journal alone, so with several accounts you also pay for a separate copier.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Is TradeZella's trade replay feature available in Tradecovex?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">TradeZella's trade replay — where you can visually play back a trade against the chart context — is one of its strongest features and is not yet matched in depth by Tradecovex. Tradecovex has trade visualization and contextual review but does not have the same polished frame-by-frame replay. For traders who learn best by visually replaying their trades, TradeZella has the edge on this specific feature. For traders who want pattern recognition across many trades at once, Tradecovex's AI layer is stronger.</div>
+      <div class="faq-a">TradeZella's trade replay — where you can visually play back a trade against the chart context — is one of its strongest features and is not yet matched in depth by Tradecovex. Tradecovex's Elite plan records your screen and lets you replay your trades, but it does not have the same polished frame-by-frame chart replay. For traders who learn best by visually replaying their trades, TradeZella has the edge on this specific feature. For traders who want pattern recognition across many trades at once, Tradecovex's AI layer is stronger.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Which tool is better for futures traders specifically?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">For pure futures journaling with trade replay and multi-asset analytics, TradeZella is a strong pick because it supports futures alongside stocks, options, and forex. For prop firm futures traders specifically — traders running evaluations or funded accounts on Apex, Topstep, or MyFundedFutures — Tradecovex is built around the 2026 rule environment and handles multi-account copying natively. The decision comes down to whether you trade one account (TradeZella) or multiple (Tradecovex).</div>
+      <div class="faq-a">For pure futures journaling with trade replay and multi-asset analytics, TradeZella is a strong pick because it supports futures alongside stocks, options, and forex. For prop firm futures traders specifically — traders running evaluations or funded accounts on Apex, Topstep, or MyFundedFutures — Tradecovex handles multi-account copying natively and lets you set loss limits on each account. The decision comes down to whether you trade one account (TradeZella) or multiple (Tradecovex).</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Can I use TradeZella and Tradecovex together?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">Technically yes. You could run Tradecovex for copying and real-time AI journaling and still export data to TradeZella for the visual trade replay feature. In practice most traders pick one to avoid paying two subscriptions. If you specifically value TradeZella's replay and are willing to pay extra, running both is possible. For most traders, pick one.</div>
+      <div class="faq-a">Technically yes. You could run Tradecovex for copying and AI journaling and still export data to TradeZella for the visual trade replay feature. In practice most traders pick one to avoid paying two subscriptions. If you specifically value TradeZella's replay and are willing to pay extra, running both is possible. For most traders, pick one.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Does TradeZella have AI pattern recognition like Tradecovex?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">TradeZella has AI-assisted analytics and recently added AI insights features that surface performance patterns across your trade history. It is not as deep on pattern recognition as TraderSync's Cypher AI or Tradecovex's futures-specific AI layer, but it is meaningfully better than a pure statistical journal. For a futures prop firm trader, Tradecovex's AI has the advantage of being trained on the specific rule contexts (Apex drawdown types, Topstep MLL, MyFundedFutures plan differences) that matter for passing challenges. TradeZella's AI is more general-purpose.</div>
+      <div class="faq-a">TradeZella has AI-assisted analytics and recently added AI insights features that surface performance patterns across your trade history. It is not as deep on pattern recognition as TraderSync's Cypher AI or Tradecovex's futures-specific AI layer, but it is meaningfully better than a pure statistical journal. For a futures prop firm trader, Tradecovex's AI has the advantage of focusing on the habits that fail challenges, like revenge trading and oversizing after a loss. TradeZella's AI is more general-purpose.</div>
     </div>
     </div>
   </div>
@@ -688,7 +695,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="footer-top">
       <div>
         <a href="/"><img src="/logo.png" alt="Tradecovex" class="footer-logo"></a>
-        <p class="footer-tagline">The smartest trade copier for NinjaTrader — copy trades and let the AI tell you why.</p>
+        <p class="footer-tagline">The smartest trade copier for futures traders — copy trades and let the AI tell you why.</p>
         <div class="footer-social">
           <a href="https://x.com/_tradecovex" target="_blank" rel="noopener" title="Twitter / X" aria-label="Twitter">
             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -710,7 +717,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
           <li><a href="/#features">Features</a></li>
           <li><a href="/#how">How It Works</a></li>
           <li><a href="/#pricing">Pricing</a></li>
-          <li><a href="https://app.tradecovex.com/signup">Start 14-Day Free Trial</a></li>
+          <li><a href="/demo.html">Live Demo</a></li>
           <li><a href="/guides/">All Guides</a></li>
         </ul>
       </div>
@@ -724,19 +731,19 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
       <div class="footer-col">
         <h4>Partners</h4>
         <ul>
-          <li><a href="#" class="footer-aff">Affiliates — Earn $15–$45/signup</a></li>
+          <li><a href="/affiliates" class="footer-aff">Affiliates — Earn $9–$29/signup</a></li>
         </ul>
       </div>
     </div>
     <div style="background:#0A1628;border-radius:20px;max-width:900px;margin:56px auto;padding:44px 32px;text-align:center">
-      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em">Official NinjaTrader Ecosystem Vendor</div>
-      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
+      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Official NinjaTrader Ecosystem Vendor</a></div>
+      <a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
         <span style="width:6px;height:6px;border-radius:50%;background:#3FD69B;box-shadow:0 0 10px #3FD69B"></span>Verified Partner
-      </div>
+      </a>
       <div style="margin-bottom:28px;padding:0 16px"><a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;max-width:100%;background:#fff;border-radius:12px;padding:20px 28px;text-decoration:none"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" style="max-height:56px;max-width:100%;width:auto;height:auto;display:block;margin:0 auto" /></a></div>
-      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is built as a NinjaTrader 8 add-on. Install it once inside your NinjaTrader platform to mirror trades across every prop account and capture every fill in your AI journal — no external bridge, no cloud copier.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is a Windows desktop app that puts your trade copier and AI journal in one place. It launches January 2, 2027 for Tradovate and NinjaTrader accounts, and more brokers are coming soon. Place a trade once, and it's copied to your other accounts and saved in your AI journal.</p>
       <a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3FD69B;text-decoration:none;margin-bottom:32px">Visit NinjaTrader.com →</a>
-      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. The NinjaTrader platform is required to run the Tradecovex add-on.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex. The earlier NinjaTrader add-on copier is discontinued, and the desktop app replaces it.</p>
     </div>
     <div class="footer-risk">
       <strong>⚠ Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one's financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results. Tradecovex is a software tool — it does not provide investment advice and does not guarantee trading results. Use of a trade copier does not guarantee compliance with prop firm rules. All trading decisions are your responsibility. Only trade with capital you can afford to lose.
@@ -747,7 +754,8 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="footer-risk" style="margin-top:10px"><strong>CFTC Rule 4.41 — Hypothetical Performance Disclosure:</strong> Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program despite trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.</div>
     <div class="footer-bottom">
       <span class="footer-copy">© 2026 Tradecovex. All rights reserved. Built by IVAAN INC, Ontario, Canada.</span>
-      <span class="footer-copy">Canadian users served from Toronto · US users served from New York · PIPEDA compliant</span>
+      <span class="footer-copy">Servers in Toronto, Canada · PIPEDA compliant</span>
+      <span class="footer-copy"><a href="https://app.tradecovex.com/login" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Current users: sign in</a></span>
     </div>
   </div>
 </footer>

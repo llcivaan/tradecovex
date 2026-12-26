@@ -12,7 +12,7 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Orbit Carousel</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   :root {
     --bg: #0A1628;
@@ -111,18 +111,11 @@
 
   /* Card A's front-face bg matches the dashboard panel surface,
      so any sub-pixel rounding gap reads as a panel edge, not a
-     dark void. Card B's front-face is white to match the cwin. */
+     dark void. Card B matches the Copier page. */
   #cardA .front-face { background: #0B1728; }
-  #cardB .front-face { background: #FAFAFA; }
+  #cardB .front-face { background: #0A1628; }
 
-  #cardA .back-face { background: #000000; }
-  #cardB .back-face {
-    background: #FFFFFF;
-    box-shadow:
-      0 40px 80px -20px rgba(0, 0, 0, 0.6),
-      0 20px 40px -10px rgba(0, 0, 0, 0.4),
-      0 0 0 1px rgba(0, 0, 0, 0.05) inset;
-  }
+  .card .back-face { background: #000000; }
 
   .card .screenshot {
     position: absolute;
@@ -136,85 +129,36 @@
   }
   /* Hide dashboard fallback once iframe loads */
   #cardA .screenshot { opacity: 1; z-index: 1; }
-  /* Card B uses a STATIC screenshot (no iframe) — keep it visible.
-     `object-fit: contain` preserves the screenshot's exact crop with
-     no distortion; any leftover area letterboxes against #FAFAFA
-     (matches the screenshot's own page bg, so it's invisible). The
-     chip-shimmer SVG sits at the same `inset:0` and JS computes the
-     image's actual rendered bounds within the card so the chip
-     overlays align with the underlying chips. */
-  #cardB .copier-static {
-    opacity: 1;
-    object-fit: contain;
-    object-position: center center;
-    background: #FAFAFA;
-  }
 
-  /* Sidebar overlay on the dashboard card.
-     The demo's own dashboard sidebar (#cardA iframe .sb) is hidden
-     in embed mode (rule injected from tradecovex-demo.html). We
-     replace it with the user-provided sidebar screenshot (which has
-     the full Tradecovex logo + nav baked in).
-
-     The iframe is rendered at 1500px wide and CSS-scaled to 0.6267
-     to fit the 940-wide card. The native sidebar inside the demo
-     occupies left:0, width:232px, height:1118px (full iframe height).
-     We size THIS overlay in iframe-source coordinates and apply the
-     SAME 0.6267 scale + transform-origin so it lands pixel-aligned
-     with where the demo's sidebar used to be. */
-  #cardA .sidebar-overlay {
+  /* COPIER card: the same Copier page as the demo, drawn by
+     /copier-page.js at 1240px wide and scaled to the card (660/1240). */
+  #cardB .copier-page {
     position: absolute;
     top: 0;
     left: 0;
-    width: 232px;
-    height: 1118px;
-    transform: scale(0.44);
-    transform-origin: top left;
-    object-fit: contain;
-    object-position: top left;
-    z-index: 3;
+    width: 1240px;
+    height: 921px;
+    transform: scale(0.5323);
+    transform-origin: 0 0;
     pointer-events: none;
-    background: #0B1728;
+    user-select: none;
   }
-
-  /* Chip-shimmer overlay for the static copier (851×712 screenshot).
-     Card is 660×490, image object-fit:contain renders at 586×490
-     with 37px letterbox each side. SVG sized to the image bounds
-     so percentage chip rects align with the screenshot. */
-  #cardB .chip-shimmer {
+  /* Thin edge, so the cards stand out from the dark page */
+  .card .front-face::after {
+    content: "";
     position: absolute;
-    left: 37px;
-    top: 0;
-    width: 586px;
-    height: 490px;
+    inset: 0;
+    border: 1px solid rgba(122, 160, 255, 0.2);
+    border-radius: var(--radius);
     pointer-events: none;
-    z-index: 3;
-    overflow: visible;
+    z-index: 4;
   }
-  #cardB .chip-shimmer .chip {
-    fill: #C8F7DC;
-    fill-opacity: 0;
-    stroke: #2E8B57;
-    stroke-opacity: 0;
-    stroke-width: 0.25;
-    rx: 0.6;
-    ry: 0.6;
-    transition:
-      fill-opacity 300ms ease,
-      stroke-opacity 300ms ease,
-      filter 300ms ease;
-    filter: drop-shadow(0 0 0 rgba(63, 167, 106, 0));
-  }
-  #cardB .chip-shimmer .chip.lit {
-    fill-opacity: 0.55;
-    stroke-opacity: 0.9;
-    filter: drop-shadow(0 0 4px rgba(63, 167, 106, 0.7));
-  }
+  /* Thicker copy lines, so the flow is easy to see at this size */
+  #cardB .c-wire path { stroke-width: 3.4 !important; }
 
   /* ---------------- LIVE DEMO IFRAMES ----------------
      Each card hosts an iframe of the actual Tradecovex demo
-     (`tradecovex-demo.html`) loaded with ?view=dashboard or
-     ?view=copier. Embed mode strips out everything except the
+     (`demo.html`) loaded with ?view=dashboard. Embed mode strips out everything except the
      panel content and matches body bg to panel bg so the iframe
      is edge-to-edge with no transparent or off-color frame.
 
@@ -238,19 +182,6 @@
     width: 1500px;
     height: 1118px;
     transform: scale(0.44);
-  }
-
-  /* COPIER card (940 × 700):
-     Demo's .cwin sits at native left=220, width=840, top=-4, height=769.
-     Scale: 940/840 ≈ 1.119 so cwin fills card width.
-     Cwin scaled height = 860 — taller than card (700). Anchor at TOP
-     so the brand header ("Tradecovex Copier") is fully visible; the
-     bottom ~160px of cwin (extra account rows) is cropped — those
-     rows are present anyway and the brand is the priority. */
-  #cardB .liveframe {
-    width: 1280px;
-    height: 770px;
-    transform: scale(1.119) translate(-220px, 4px);
   }
 
   /* ---------------- PARTICLE NETWORK CANVAS ----------------
@@ -279,17 +210,10 @@
     #cardA .liveframe {
       transform: scale(0.187); /* 280/1500 */
     }
-    #cardA .sidebar-overlay {
-      transform: scale(0.187);
+    #cardB .copier-page {
+      transform: scale(0.2259); /* 280/1240 */
     }
-    /* Chip shimmer repositioned for smaller card.
-       Image 851×712, card 280×210, object-fit:contain
-       → rendered: 251×210, letterbox 14.5px each side */
-    #cardB .chip-shimmer {
-      left: 15px;
-      width: 251px;
-      height: 210px;
-    }
+    #cardB .c-wire path { stroke-width: 5 !important; }
   }
 
 </style>
@@ -308,39 +232,28 @@
            BENEATH as an instant-paint fallback while the iframe boots. -->
       <div class="card" id="cardA">
         <div class="front-face">
-          <img class="screenshot" src="/assets/dashboard-clean.png" alt="" draggable="false" />
+          <img class="screenshot" src="/assets/dashboard-app.webp" alt="" draggable="false" />
           <iframe class="liveframe" id="frameA"
-                  src="/demo.html?view=dashboard&v=8"
+                  src="/demo.html?view=dashboard&v=9"
                   loading="eager"
                   scrolling="no"
                   allow="autoplay"
                   title="Dashboard"></iframe>
-          <!-- Sidebar overlay: replaces the dashboard's left nav with
-               a clean Tradecovex-branded sidebar screenshot. Sits ABOVE
-               the iframe so it always paints regardless of what the
-               dashboard sidebar is doing underneath (the demo's .sb is
-               hidden in embed mode anyway). -->
-          <img class="sidebar-overlay" src="/assets/sidebar-overlay.png" alt="Tradecovex sidebar" draggable="false" />
         </div>
         <div class="back-face"></div>
       </div>
 
-      <!-- CARD B: Copier — STATIC screenshot version.
-           User wants the exact crop from `assets/copier-static.png` so
-           the borders are clean. We layer a transparent SVG overlay on
-           top that shimmers the green account chips in a diagonal
-           cascade (replicates `shimmerCopier()` from the demo). -->
+      <!-- CARD B: Copier page, live HTML from /copier-page.js.
+           The copy lines flow from the lead to each follower. -->
       <div class="card" id="cardB">
         <div class="front-face">
-          <img class="screenshot copier-static" src="/assets/copier-static.png" alt="" draggable="false" />
-          <!-- Chip-shimmer overlay. Each <rect> sits over a green tile.
-               JS toggles "lit" class in diagonal cascade order.
-               Coordinates are percentages of the 851×712 screenshot. -->
-          <svg class="chip-shimmer" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          </svg>
+          <div class="copier-page" id="copierPage"></div>
         </div>
         <div class="back-face"></div>
       </div>
+
+      <!-- To add a card (for example trade replay), copy the block above
+           with a new id. The rotation picks up every .card by itself. -->
 
     </div>
 
@@ -348,12 +261,13 @@
     <canvas id="particleCanvas"></canvas>
   </div>
 
+<script src="/copier-page.js"></script>
 <script>
 (() => {
   const cardA = document.getElementById('cardA');
   const cardB = document.getElementById('cardB');
   const frameA = document.getElementById('frameA');
-  const chipShimmer = cardB.querySelector('.chip-shimmer');
+  const copier = TcxCopier.mount(document.getElementById('copierPage'), { live: true, sidebar: true });
   const canvas = document.getElementById('particleCanvas');
   const ctx = canvas.getContext('2d');
 
@@ -498,65 +412,18 @@
   }
 
   // ============================================================
-  // CHIP-SHIMMER OVERLAY (static copier card — 851×712 screenshot)
-  // ============================================================
-  // Green tile grid measured from copier-static.png (851×712):
-  //   Tile size: ~19.62% × 7.30%
-  //   4 cols × 5 rows, last row only 3 tiles (no col 4)
-  const COLS_PCT = [1.88, 22.56, 43.24, 63.92];
-  const ROWS_PCT = [27.81, 36.45, 45.08, 53.79, 62.64];
-  const CHIP_W   = 19.62;
-  const CHIP_H   = 7.30;
-  const SKIP = new Set(['4,3']);   // row 4 col 3 doesn't exist
-
-  const chipMap = {};
-  const NS = 'http://www.w3.org/2000/svg';
-  for (let r = 0; r < ROWS_PCT.length; r++) {
-    for (let c = 0; c < COLS_PCT.length; c++) {
-      if (SKIP.has(r + ',' + c)) continue;
-      const rect = document.createElementNS(NS, 'rect');
-      rect.setAttribute('class', 'chip');
-      rect.setAttribute('x', COLS_PCT[c]);
-      rect.setAttribute('y', ROWS_PCT[r]);
-      rect.setAttribute('width',  CHIP_W);
-      rect.setAttribute('height', CHIP_H);
-      chipShimmer.appendChild(rect);
-      chipMap[r + ',' + c] = rect;
-    }
-  }
-
-  // Diagonal cascade: top-right rolling down-left
-  function shimmerCopier() {
-    const STEP = 80;
-    const HOLD = 500;
-    const LAST_COL = COLS_PCT.length - 1;
-    Object.entries(chipMap).forEach(([key, el]) => {
-      const [r, c] = key.split(',').map(Number);
-      const delay = ((LAST_COL - c) + r) * STEP;
-      el.classList.remove('lit');
-      void el.getBoundingClientRect().width;
-      setTimeout(() => {
-        el.classList.add('lit');
-        setTimeout(() => el.classList.remove('lit'), HOLD);
-      }, delay);
-    });
-  }
-
-  // ============================================================
   // LIVE-DEMO RETRIGGER VIA postMessage
   // ============================================================
-  // Card A still hosts the live dashboard iframe. Card B is now a
-  // static screenshot driven by the local shimmerCopier() above.
+  // Card A hosts the live dashboard iframe. Card B is the Copier page.
   function retriggerDashboard() {
     try { frameA.contentWindow.postMessage({type:'retriggerDashboard'}, '*'); }
     catch(_) {}
   }
   function retriggerCopier() {
-    shimmerCopier();
+    copier.pulse();
   }
 
   // Hide the static dashboard fallback once the iframe signals ready.
-  // (Card B no longer has an iframe — its image stays visible.)
   window.addEventListener('message', (e) => {
     if (e.data && e.data.type === 'embedReady' && e.data.view === 'dashboard') {
       const fallback = cardA.querySelector('.screenshot');
@@ -567,11 +434,15 @@
   // ============================================================
   // SHARED ORBIT TIMING
   // ============================================================
-  // ONE master clock; card B = card A + π. They share pace exactly.
+  // ONE master clock. Cards sit evenly around the circle and take turns
+  // at the front: each one holds for PAUSE, then the ring turns to the next.
+  const cards = Array.from(document.querySelectorAll('.track .card'));
+  const STEP = 2 * Math.PI / cards.length;
+  const onFront = { cardA: retriggerDashboard, cardB: retriggerCopier };
 
-  const CYCLE = 7000;   // ms per HALF-orbit (front → back)
-  const PAUSE = 2400;   // hold per side; long enough for ring redraw
-  const PERIOD = (CYCLE + PAUSE) * 2;
+  const PAUSE = 2400;                      // hold per card; long enough for the ring redraw
+  const CYCLE = 14000 / cards.length;      // ms to turn from one card to the next
+  const PERIOD = (CYCLE + PAUSE) * cards.length;
 
   const ORBIT_X = isMobile ? 160 : 400;
   const ORBIT_Z = isMobile ? 120 : 280;
@@ -581,27 +452,13 @@
   }
 
   function masterAngle(p) {
-    if (p < PAUSE) {
-      return { angle: 0, phase: 'pauseA' };
-    } else if (p < PAUSE + CYCLE) {
-      const tp = (p - PAUSE) / CYCLE;
-      return { angle: easeInOutCubic(tp) * Math.PI, phase: 'travel1' };
-    } else if (p < PAUSE * 2 + CYCLE) {
-      return { angle: Math.PI, phase: 'pauseB' };
-    } else {
-      const tp = (p - PAUSE * 2 - CYCLE) / CYCLE;
-      return { angle: Math.PI + easeInOutCubic(tp) * Math.PI, phase: 'travel2' };
-    }
+    const n = Math.floor(p / (CYCLE + PAUSE));
+    const q = p - n * (CYCLE + PAUSE);
+    if (q < PAUSE) return { angle: n * STEP, front: n };
+    return { angle: (n + easeInOutCubic((q - PAUSE) / CYCLE)) * STEP, front: -1 };
   }
 
-  let lastPhase = '';
-  function onPhaseChange(newPhase) {
-    if (newPhase === 'pauseA') {
-      retriggerDashboard();
-    } else if (newPhase === 'pauseB') {
-      retriggerCopier();
-    }
-  }
+  let lastFront = -1;
 
   function applyCard(card, angle) {
     // Normalize to [0, 2π) BEFORE deriving rotY. Without this,
@@ -631,15 +488,14 @@
   function frame(now) {
     const t = now - t0;
     const p = ((t % PERIOD) + PERIOD) % PERIOD;
-    const { angle, phase } = masterAngle(p);
+    const { angle, front } = masterAngle(p);
 
-    if (phase !== lastPhase) {
-      onPhaseChange(phase);
-      lastPhase = phase;
+    if (front !== lastFront) {
+      if (front >= 0 && onFront[cards[front].id]) onFront[cards[front].id]();
+      lastFront = front;
     }
 
-    applyCard(cardA, angle);
-    applyCard(cardB, angle + Math.PI);
+    cards.forEach((card, i) => applyCard(card, angle - i * STEP));
     drawParticles();
 
     requestAnimationFrame(frame);

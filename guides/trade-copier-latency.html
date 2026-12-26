@@ -12,17 +12,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
 <title>Trade Copier Latency: Why Milliseconds Matter</title>
-<meta name="description" content="How trade copier latency works, why 5ms beats 200ms on prop accounts, and how to measure and reduce execution delay.">
+<meta name="description" content="How trade copier latency works, why local beats cloud on prop accounts, and how to measure and reduce execution delay.">
 <link rel="canonical" href="https://tradecovex.com/guides/trade-copier-latency">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Trade Copier Latency: Why Milliseconds Matter">
-<meta property="og:description" content="How trade copier latency works, why 5ms beats 200ms on prop accounts, and how to measure and reduce execution delay.">
+<meta property="og:description" content="How trade copier latency works, why local beats cloud on prop accounts, and how to measure and reduce execution delay.">
 <meta property="og:url" content="https://tradecovex.com/guides/trade-copier-latency">
 <meta property="og:image" content="https://tradecovex.com/logo.png">
 <meta property="og:site_name" content="Tradecovex">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Trade Copier Latency: Why Milliseconds Matter">
-<meta name="twitter:description" content="How trade copier latency works, why 5ms beats 200ms on prop accounts, and how to measure and reduce execution delay.">
+<meta name="twitter:description" content="How trade copier latency works, why local beats cloud on prop accounts, and how to measure and reduce execution delay.">
 <meta name="twitter:image" content="https://tradecovex.com/logo.png">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Tradecovex / IVAAN INC">
@@ -38,7 +38,7 @@
       "@type": "Article",
       "@id": "https://tradecovex.com/guides/trade-copier-latency#article",
       "headline": "Trade Copier Latency Explained: Why Milliseconds Matter (2026)",
-      "description": "How trade copier latency actually works, why 5 ms beats 40 ms beats 200 ms on prop firm futures accounts, and how to measure the real latency of your current setup.",
+      "description": "How trade copier latency actually works, why a local copier beats a cloud relay on prop firm futures accounts, and how to measure the real latency of your current setup.",
       "image": "https://tradecovex.com/logo.png",
       "datePublished": "2026-04-09T00:00:00+00:00",
       "dateModified": "2026-04-24T00:00:00+00:00",
@@ -69,7 +69,7 @@
           "name": "What is a good latency figure for a trade copier on NinjaTrader?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under 10 milliseconds is considered good. Under 5 milliseconds is excellent and usually only possible with a local copier that runs inside your NinjaTrader instance. Anything over 50 milliseconds is a cloud relay copier, and anything over 200 milliseconds will cost you noticeable slippage on active futures contracts."
+            "text": "Follower orders should go out almost instantly after the lead order. The longer the delay, the more slippage you risk, and anything over 200 milliseconds can cost you noticeable slippage on active futures contracts."
           }
         },
         {
@@ -77,7 +77,7 @@
           "name": "Why does cloud-relay copier latency run so much higher than local copier latency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A cloud-relay copier has to send your order from your NinjaTrader instance to a cloud server, match it against your account rules there, then fan it out to each follower broker connection, then get each broker's acknowledgment back. That round trip adds 30 to 200 milliseconds on top of whatever the exchange itself takes. A local copier skips the entire cloud round trip."
+            "text": "A cloud-relay copier has to send your order from your computer to a cloud server, match it against your account rules there, then fan it out to each follower broker connection, then get each broker's acknowledgment back. That round trip adds 30 to 200 milliseconds on top of whatever the exchange itself takes. A local copier skips the entire cloud round trip."
           }
         },
         {
@@ -93,7 +93,7 @@
           "name": "How do I actually measure the latency of my current copier?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The honest way is to look at your fill timestamps on the lead account and compare them against the fill timestamps on each follower account. Most brokers provide millisecond-level timestamps on the order history. If your follower fills are 100+ milliseconds behind your lead fills on average, you are running a cloud relay copier whether the marketing copy says so or not."
+            "text": "The honest way is to look at your fill timestamps on the lead account and compare them against the fill timestamps on each follower account. Most brokers provide detailed timestamps on the order history. If your follower fills are consistently far behind your lead fills, ask the vendor whether your orders pass through its own servers on the way to the broker."
           }
         },
         {
@@ -111,14 +111,14 @@
       "@id": "https://tradecovex.com/#software",
       "name": "Tradecovex",
       "applicationCategory": "FinanceApplication",
-      "operatingSystem": "Windows, macOS",
-      "description": "NinjaTrader trade copier with built-in AI journal that automatically analyzes every copied trade.",
+      "operatingSystem": "Windows",
+      "description": "Desktop trade copier for Tradovate and NinjaTrader futures accounts, with a built-in AI journal.",
       "url": "https://tradecovex.com",
       "offers": {
         "@type": "Offer",
         "price": 0,
         "priceCurrency": "USD",
-        "description": "14-day free trial \u2014 Launch pricing locked for life"
+        "availabilityStarts": "2027-01-02", "description": "14-day free trial from January 2, 2027"
       }
     },
     {
@@ -407,6 +407,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
+<style>.tcx-launch{position:absolute;top:72px;left:0;right:0;z-index:50;padding:9px 20px;text-align:center;font-family:'DM Sans',system-ui,sans-serif;font-size:14px;line-height:1.45;color:#DCE6F7;background:#0F2350;border-bottom:1px solid rgba(96,165,250,.35)}.tcx-launch strong{color:#fff;font-weight:600}.tcx-launch a{color:#93C5FD;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:600px){.tcx-launch{font-size:12.5px;padding:7px 14px}}</style>
+<div class="tcx-launch" role="note"><strong>The new Tradecovex desktop app launches January 2, 2027.</strong> The NinjaTrader add-on copier is discontinued. <a href="/demo.html">Watch the demo</a></div>
+<style>@media(max-width:600px){.guide-hero{padding-top:164px!important}}</style>
+
 <div class="mobile-menu" id="mobile-menu">
   <a href="/#integrated">Features</a>
   <a href="/#pricing">Pricing</a>
@@ -425,9 +429,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <span>⏱ 13 min read</span>
     <span>✍ Tradecovex Team</span>
   </div>
+  <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0px 0 20px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#0A1628;border:1px solid #0A1628;color:#fff"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#E9F8F1;border:1px solid #9FDFC3;color:#0B6B47"><span style="width:6px;height:6px;border-radius:50%;background:#12A06C"></span>Verified Partner</a></div>
   <div class="answer-box">
     <span class="answer-box-label">Quick Answer</span>
-    <p>Trade copier latency is the time between an order firing on your lead account and the same order firing on every follower account. On NinjaTrader, a local copier can achieve 3 to 10 milliseconds. A cloud-relay copier typically runs 40 to 200 milliseconds. On volatile futures contracts like NQ and ES, that difference is enough to change whether your fills on five prop accounts are profitable or unprofitable by the end of the week.</p>
+    <p>Trade copier latency is the time between an order firing on your lead account and the same order firing on every follower account. A local copier that runs on your own computer copies almost instantly. A cloud-relay copier typically adds 40 to 200 milliseconds. On volatile futures contracts like NQ and ES, that difference is enough to change whether your fills on five prop accounts are profitable or unprofitable by the end of the week.</p>
   </div>
 </section>
 
@@ -448,10 +453,10 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     <div class="latency-row">
       <div class="latency-label">
         <span class="latency-label-title">Local copier</span>
-        <span class="latency-label-sub">Runs inside NT8</span>
+        <span class="latency-label-sub">Runs on your computer</span>
       </div>
       <div class="latency-bar-track">
-        <div class="latency-bar-fill latency-fill-fast">3–10 ms</div>
+        <div class="latency-bar-fill latency-fill-fast">Almost instant</div>
       </div>
     </div>
     <div class="latency-row">
@@ -495,9 +500,9 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <h3>Local copier architecture</h3>
 
-<p>A local copier runs as an add-on inside your NinjaTrader instance. When your lead account fires an order, the copier sees that event directly in NinjaTrader's own event stream — no network hop, no round trip, no external server. It then submits a matching order on each follower account through the same NinjaTrader instance, which already has live broker connections open for every follower account. The only time cost is the CPU cycles NinjaTrader needs to construct and submit each follower order. On a reasonable home machine, that is 3 to 10 milliseconds total.</p>
+<p>A local copier runs on your own computer, either as an add-on inside NinjaTrader or as a separate desktop app. When your lead account fires an order, the copier sees it over your own broker connection and sends a matching order on each follower account straight to the broker. There is no vendor server in the middle, so the only time cost is your computer's work and your normal internet trip to the broker. In practice, trades copy almost instantly.</p>
 
-<p>The tradeoff: a local copier only works when your NinjaTrader machine is running. If your PC crashes, the copier stops. If your internet drops, every broker connection drops together. This is fine for most traders because you are supposed to be watching anyway, but it means you cannot walk away from the screen expecting a local copier to handle trades for you.</p>
+<p>The tradeoff: a local copier only works while your computer is on and the copier is open. If your PC crashes, the copier stops. If your internet drops, every broker connection drops together. This is fine for most traders because you are supposed to be watching anyway, but it means you cannot walk away from the screen expecting a local copier to handle trades for you.</p>
 
 <h3>Cloud relay copier architecture</h3>
 
@@ -511,24 +516,24 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <h2><span class="section-num">03</span>Where the milliseconds actually go — a breakdown</h2>
 
-<p>Let's trace the exact path of a single trade through each architecture, measured in milliseconds. This is not a theoretical model — these are realistic numbers from traders we have measured.</p>
+<p>Let's trace the path of a single trade through each architecture. The cloud figures are typical ranges, so measure your own setup to know your real number.</p>
 
 <h3>Local copier — the full path</h3>
 
 <ol>
-  <li>NinjaTrader strategy or chart trader fires an order on the lead account: <strong>0 ms</strong></li>
-  <li>Copier add-on detects the order event in NinjaTrader's internal stream: <strong>&lt;1 ms</strong></li>
-  <li>Copier constructs follower orders with per-account brackets and sizing: <strong>1-3 ms</strong></li>
-  <li>Follower orders submitted through NinjaTrader's existing broker connections: <strong>2-6 ms per account</strong></li>
+  <li>You place an order on the lead account: <strong>start</strong></li>
+  <li>The copier on your computer sees the order over your broker connection: <strong>almost instant</strong></li>
+  <li>The copier builds each follower order with its own size, stop and target: <strong>almost instant</strong></li>
+  <li>Follower orders go straight from your computer to the broker: <strong>your normal internet trip</strong></li>
   <li>Broker acknowledges order (network to exchange): <strong>variable, not counted as copier latency</strong></li>
 </ol>
 
-<p>Total copier latency: typically 3 to 10 ms from lead fire to last follower submit.</p>
+<p><strong>Total: follower orders go out almost instantly after the lead order.</strong></p>
 
 <h3>Cloud relay copier — the full path</h3>
 
 <ol>
-  <li>Lead order fires in NinjaTrader on your local machine: <strong>0 ms</strong></li>
+  <li>Lead order fires on your local machine: <strong>0 ms</strong></li>
   <li>Copier extension sends order event over internet to vendor cloud server: <strong>15-40 ms (network to cloud)</strong></li>
   <li>Cloud server processes the order and applies routing rules: <strong>5-15 ms</strong></li>
   <li>Cloud server dispatches follower orders to broker endpoints: <strong>20-50 ms per account</strong></li>
@@ -537,11 +542,11 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <p>Total copier latency: typically 40 to 150 ms, climbing to 200+ ms under cloud load.</p>
 
-<p>The difference is not marketing fluff. It is two network round trips that a local copier simply does not have.</p>
+<p>The difference is not marketing fluff. It is an extra stop at a vendor's server that a local copier simply does not have.</p>
 
 <h2><span class="section-num">04</span>When does latency actually cost you money?</h2>
 
-<p>Latency does not matter on every trade. If you are placing a limit order 20 ticks off the current market and just waiting for price to come to you, the fill you get at 40 ms and the fill you get at 3 ms are identical — the order is sitting in the book until price arrives. For patient limit-order traders on slow instruments, latency is largely irrelevant.</p>
+<p>Latency does not matter on every trade. If you are placing a limit order 20 ticks off the current market and just waiting for price to come to you, the fill you get at 40 ms and the fill you get almost instantly are identical — the order is sitting in the book until price arrives. For patient limit-order traders on slow instruments, latency is largely irrelevant.</p>
 
 <p>Latency matters in these specific situations:</p>
 
@@ -557,13 +562,13 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 <p>If you are using a copier right now and want to know your real-world latency (not the marketing number on the vendor's website), here is how to measure it honestly.</p>
 
 <ol>
-  <li><strong>Open the order history on your lead account and on one follower account.</strong> Both NinjaTrader and your broker's native platform should show fill timestamps to the millisecond.</li>
+  <li><strong>Open the order history on your lead account and on one follower account.</strong> Your broker's platform should show fill timestamps to the millisecond.</li>
   <li><strong>Place 20 market orders through the copier.</strong> Spread them across the trading session — some during quiet hours, some during active hours. Use small size (micros) so the test is cheap.</li>
   <li><strong>Record the exact fill timestamp on the lead and on the follower for each trade.</strong> Subtract lead from follower. That delta is your copier latency.</li>
   <li><strong>Compute the median and the worst case across the 20 trades.</strong> The median is your normal latency. The worst case tells you what happens when the copier is under load or when the network hiccups.</li>
 </ol>
 
-<p>If your median is under 15 ms, you have a local copier and you are in good shape. If your median is 40 to 100 ms, you have a cloud-relay copier — the marketing material may not have told you, but the numbers do. If your median is over 150 ms or your worst case climbs into the multiple-hundreds, you have a slow cloud copier and you are losing money you have not yet quantified.</p>
+<p>If your follower fills land almost together with your lead fills, you are in good shape. If they are consistently behind, or your worst case climbs into the multiple-hundreds of milliseconds, find out where the time goes: your internet connection, your computer, or a vendor's server in the middle. That delay is money you have not yet quantified.</p>
 
 <h2><span class="section-num">06</span>Common latency myths</h2>
 
@@ -583,13 +588,13 @@ Latency matters whenever the price you see when you click is not the price you g
 
 <ul>
   <li><strong>Local architecture, not cloud relay.</strong> This is the single biggest factor. Ask the vendor point blank whether the copier is local or cloud. If the answer is vague, assume cloud.</li>
-  <li><strong>Runs inside your existing NinjaTrader instance.</strong> The tightest integration is a copier that is a NinjaTrader add-on, not a separate application talking to NinjaTrader over an API.</li>
+  <li><strong>Talks directly to your broker.</strong> A copier that sends orders straight from your computer to the broker has fewer stops than one that passes them through the vendor's servers.</li>
   <li><strong>Submits complete bracket orders in a single call.</strong> Not bare entries with separate stop-attach calls — a single atomic bracket submission that the broker accepts in one round trip.</li>
-  <li><strong>Exposes real latency metrics to the user.</strong> A copier that shows you its actual per-trade latency in its own UI is telling you it has nothing to hide. Copiers that do not show latency numbers are often hiding them for a reason.</li>
+  <li><strong>Exposes real latency metrics to the user.</strong> A copier that shows you its actual per-trade latency in its own UI is telling you it has nothing to hide. If a copier shows none, measure it yourself with the steps above.</li>
   <li><strong>Transparent about architecture in the docs.</strong> A vendor that says "local copier" and explains why that matters is being honest with you. A vendor that markets "always on" or "works when your PC is off" is a cloud relay.</li>
 </ul>
 
-<p>Tradecovex is a local copier. It runs inside your NinjaTrader instance, sees order events directly in NinjaTrader's internal stream, and submits follower orders through the same broker connections you already have open. No cloud hop. No third-party relay. The copier itself exposes its real per-trade latency in its UI so you can verify it any time you want.</p>
+<p>Tradecovex is a local copier. It is a Windows desktop app that runs on your own computer, connects to your Tradovate and NinjaTrader accounts by API, and sends follower orders straight to the broker. No cloud relay, and no Tradecovex server in between. Trades copy almost instantly.</p>
 
 <h2><span class="section-num">08</span>Real-world latency cost in dollars — the math you can run yourself</h2>
 
@@ -599,26 +604,28 @@ Latency matters whenever the price you see when you click is not the price you g
 
 <p>Now convert to dollars. NQ is $5 per tick per contract. A trader running three Apex accounts, 20 trades a week, 2 contracts per account, with 2 ticks of average round-trip latency slippage, is giving up 3 × 20 × 2 × 2 × $5 = $1,200 per week. That is $62,400 per year. Over a trading career, latency cost at that scale is not a small expense — it is a second car.</p>
 
-<p>Cut the latency from 150 ms to 10 ms and the slippage cost drops to roughly one-tenth of that number. That is the actual dollar difference between a local copier and a cloud-relay copier for an active multi-account NQ trader. For a single-account swing trader taking three trades a week on MNQ ($0.50 per tick), the same math gives a latency cost of about $60 a year. Tiny. That is why latency matters enormously to some traders and barely at all to others — the product of trade frequency, size, tick value, and slippage per trade is what determines whether you care.</p>
+<p>Take the cloud round trip out and most of that slippage cost goes with it. That is the actual dollar difference between a local copier and a cloud-relay copier for an active multi-account NQ trader. For a single-account swing trader taking three trades a week on MNQ ($0.50 per tick), the same math gives a latency cost of about $60 a year. Tiny. That is why latency matters enormously to some traders and barely at all to others — the product of trade frequency, size, tick value, and slippage per trade is what determines whether you care.</p>
 
 <h2><span class="section-num">09</span>Latency during news releases — where cloud copiers fail hardest</h2>
 
 <p>Normal-hours latency numbers are not the number that matters most. What matters is the worst-case latency during the moments when spread widens and price jumps — FOMC, CPI, NFP, and unscheduled geopolitical news. A copier that runs 40 ms on a quiet Tuesday afternoon can run 400 ms to 2+ seconds during a news spike, because the cloud relay server is suddenly being hit by every customer's orders at once and its queue backs up.</p>
 
-<p>Local copiers do not have this problem. A local copier's latency is determined entirely by your own machine and your own broker connection. If your computer can keep up (and any modern computer can), the copier's latency during a news release is the same as the copier's latency on a quiet Tuesday. The variance is small and predictable. That reliability is often more valuable than the raw average latency number, because the blown-up news trade is the one that breaks your drawdown limit and ends your funded account.</p>
+<p>Local copiers do not have this problem. A local copier's latency is determined entirely by your own machine and your own broker connection. Your orders never wait in a vendor's queue behind other customers' orders. That reliability is often more valuable than the raw average latency number, because the blown-up news trade is the one that breaks your drawdown limit and ends your funded account.</p>
 
 <p>This is why Tradecovex specifically recommends the MyFundedFutures Tier 1 news rule (flat 2 minutes before and after major news) as a best practice regardless of which copier you run. Even the fastest local copier cannot control what happens at the exchange itself during a news spike — but at least it gives you the option to be in a trade instead of being queued behind 500 other cloud-relay customers.</p>
 
 
     <div class="cta-banner">
       <h3>Execute at local speed across every prop account</h3>
-      <p>Tradecovex runs locally on your NinjaTrader machine. No cloud relay, no third-party hop, no seconds-long delay when you need milliseconds. Launch pricing locked for life.</p>
-      <a href="https://app.tradecovex.com/signup" class="btn btn-primary btn-lg">Start 14-Day Free Trial</a>
+      <p>Tradecovex runs on your own computer and copies almost instantly. No cloud relay and no Tradecovex server between you and your broker.</p>
+      <div class="tcx-soon" style="display:inline-block;margin:0 0 16px;padding:7px 16px;border-radius:100px;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#BFD6FF;font-size:14px;font-weight:600;line-height:1.4;position:relative;z-index:1">Launches January 2, 2027</div><br>
+<a href="/demo.html" class="btn btn-primary btn-lg">Watch the demo</a>
       <div class="cta-perks">
-        <span class="cta-perk">14-day free trial</span>
+        <span class="cta-perk">14-day free trial at launch</span>
         <span class="cta-perk">No credit card required</span>
-        <span class="cta-perk">Launch pricing locked for life</span>
+        <span class="cta-perk">Works with Tradovate and NinjaTrader</span>
       </div>
+      <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 0px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);color:rgba(255,255,255,0.82)"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.32);color:#3FD69B"><span style="width:6px;height:6px;border-radius:50%;background:#3FD69B"></span>Verified Partner</a></div>
     </div>
   </div>
 </section>
@@ -632,11 +639,11 @@ Latency matters whenever the price you see when you click is not the price you g
     <div class="faq-list" style="margin-top:40px">
     <div class="faq-item">
       <button class="faq-q">What is a good latency figure for a trade copier on NinjaTrader?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">Under 10 milliseconds is considered good. Under 5 milliseconds is excellent and usually only possible with a local copier that runs inside your NinjaTrader instance. Anything over 50 milliseconds is a cloud relay copier, and anything over 200 milliseconds will cost you noticeable slippage on active futures contracts.</div>
+      <div class="faq-a">Follower orders should go out almost instantly after the lead order. The longer the delay, the more slippage you risk, and anything over 200 milliseconds can cost you noticeable slippage on active futures contracts.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Why does cloud-relay copier latency run so much higher than local copier latency?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">A cloud-relay copier has to send your order from your NinjaTrader instance to a cloud server, match it against your account rules there, then fan it out to each follower broker connection, then get each broker's acknowledgment back. That round trip adds 30 to 200 milliseconds on top of whatever the exchange itself takes. A local copier skips the entire cloud round trip.</div>
+      <div class="faq-a">A cloud-relay copier has to send your order from your computer to a cloud server, match it against your account rules there, then fan it out to each follower broker connection, then get each broker's acknowledgment back. That round trip adds 30 to 200 milliseconds on top of whatever the exchange itself takes. A local copier skips the entire cloud round trip.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Does trade copier latency matter if I am a swing trader who holds for days?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
@@ -644,7 +651,7 @@ Latency matters whenever the price you see when you click is not the price you g
     </div>
     <div class="faq-item">
       <button class="faq-q">How do I actually measure the latency of my current copier?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">The honest way is to look at your fill timestamps on the lead account and compare them against the fill timestamps on each follower account. Most brokers provide millisecond-level timestamps on the order history. If your follower fills are 100+ milliseconds behind your lead fills on average, you are running a cloud relay copier whether the marketing copy says so or not.</div>
+      <div class="faq-a">The honest way is to look at your fill timestamps on the lead account and compare them against the fill timestamps on each follower account. Most brokers provide detailed timestamps on the order history. If your follower fills are consistently far behind your lead fills, ask the vendor whether your orders pass through its own servers on the way to the broker.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Will a VPS fix my trade copier latency?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
@@ -700,7 +707,7 @@ Latency matters whenever the price you see when you click is not the price you g
     <div class="footer-top">
       <div>
         <a href="/"><img src="/logo.png" alt="Tradecovex" class="footer-logo"></a>
-        <p class="footer-tagline">The smartest trade copier for NinjaTrader — copy trades and let the AI tell you why.</p>
+        <p class="footer-tagline">The smartest trade copier for futures traders — copy trades and let the AI tell you why.</p>
         <div class="footer-social">
           <a href="https://x.com/_tradecovex" target="_blank" rel="noopener" title="Twitter / X" aria-label="Twitter">
             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -722,7 +729,7 @@ Latency matters whenever the price you see when you click is not the price you g
           <li><a href="/#features">Features</a></li>
           <li><a href="/#how">How It Works</a></li>
           <li><a href="/#pricing">Pricing</a></li>
-          <li><a href="https://app.tradecovex.com/signup">Start 14-Day Free Trial</a></li>
+          <li><a href="/demo.html">Live Demo</a></li>
           <li><a href="/guides/">All Guides</a></li>
         </ul>
       </div>
@@ -736,19 +743,19 @@ Latency matters whenever the price you see when you click is not the price you g
       <div class="footer-col">
         <h4>Partners</h4>
         <ul>
-          <li><a href="#" class="footer-aff">Affiliates — Earn $15–$45/signup</a></li>
+          <li><a href="/affiliates" class="footer-aff">Affiliates — Earn $9–$29/signup</a></li>
         </ul>
       </div>
     </div>
     <div style="background:#0A1628;border-radius:20px;max-width:900px;margin:56px auto;padding:44px 32px;text-align:center">
-      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em">Official NinjaTrader Ecosystem Vendor</div>
-      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
+      <div style="font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;color:#fff;margin-bottom:16px;letter-spacing:.01em"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Official NinjaTrader Ecosystem Vendor</a></div>
+      <a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.28);color:#3FD69B;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:32px">
         <span style="width:6px;height:6px;border-radius:50%;background:#3FD69B;box-shadow:0 0 10px #3FD69B"></span>Verified Partner
-      </div>
+      </a>
       <div style="margin-bottom:28px;padding:0 16px"><a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;max-width:100%;background:#fff;border-radius:12px;padding:20px 28px;text-decoration:none"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" style="max-height:56px;max-width:100%;width:auto;height:auto;display:block;margin:0 auto" /></a></div>
-      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is built as a NinjaTrader 8 add-on. Install it once inside your NinjaTrader platform to mirror trades across every prop account and capture every fill in your AI journal — no external bridge, no cloud copier.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is a Windows desktop app that puts your trade copier and AI journal in one place. It launches January 2, 2027 for Tradovate and NinjaTrader accounts, and more brokers are coming soon. Place a trade once, and it's copied to your other accounts and saved in your AI journal.</p>
       <a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3FD69B;text-decoration:none;margin-bottom:32px">Visit NinjaTrader.com →</a>
-      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. The NinjaTrader platform is required to run the Tradecovex add-on.</p>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex. The earlier NinjaTrader add-on copier is discontinued, and the desktop app replaces it.</p>
     </div>
     <div class="footer-risk">
       <strong>⚠ Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one's financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results. Tradecovex is a software tool — it does not provide investment advice and does not guarantee trading results. Use of a trade copier does not guarantee compliance with prop firm rules. All trading decisions are your responsibility. Only trade with capital you can afford to lose.
@@ -759,7 +766,8 @@ Latency matters whenever the price you see when you click is not the price you g
     <div class="footer-risk" style="margin-top:10px"><strong>CFTC Rule 4.41 — Hypothetical Performance Disclosure:</strong> Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program despite trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.</div>
     <div class="footer-bottom">
       <span class="footer-copy">© 2026 Tradecovex. All rights reserved. Built by IVAAN INC, Ontario, Canada.</span>
-      <span class="footer-copy">Canadian users served from Toronto · US users served from New York · PIPEDA compliant</span>
+      <span class="footer-copy">Servers in Toronto, Canada · PIPEDA compliant</span>
+      <span class="footer-copy"><a href="https://app.tradecovex.com/login" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Current users: sign in</a></span>
     </div>
   </div>
 </footer>
