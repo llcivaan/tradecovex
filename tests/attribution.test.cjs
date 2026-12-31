@@ -164,7 +164,7 @@ test('every Clarity page loads shared capture exactly once', () => {
         entry.isFile() && entry.name.endsWith('.html') ? [path.join(dir, entry.name)] : []);
   }
   const tracked = pages(root).filter(file => fs.readFileSync(file, 'utf8').includes('clarity.ms/tag'));
-  assert.equal(tracked.length, 76);
+  assert.equal(tracked.length, 77);
   for (const file of tracked) {
     const html = fs.readFileSync(file, 'utf8');
     assert.equal((html.match(/<script src="\/attr\.js" defer><\/script>/g) || []).length, 1, file);
@@ -295,6 +295,9 @@ test('button clicks send one fixed event with the button and where it was', () =
     [{ href: signup + '?tier=someone@example.com' }, { button: 'start_signup', position: 'page' }],
     [{ href: 'https://app.tradecovex.com/login', inside: ['footer'] }, { button: 'sign_in', position: 'footer' }],
     [{ href: '/#pricing', inside: ['.mobile-menu'] }, { button: 'see_pricing', position: 'mobile_menu' }],
+    [{ href: '/download', inside: ['.hero'] }, { button: 'download_page', position: 'hero' }],
+    [{ href: 'https://tradecovex.com/download.html', inside: ['footer'] }, { button: 'download_page', position: 'footer' }],
+    [{ href: 'https://files.test/app.exe', name: 'download_file', inside: ['.download-steps'] }, { button: 'download_file', position: 'download_page' }],
     [{ name: 'watch_demo', inside: ['.sticky-cta'] }, { button: 'watch_demo', position: 'sticky_bar' }],
   ];
   for (const [node, data] of cases) {

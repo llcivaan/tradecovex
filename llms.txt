@@ -7,13 +7,13 @@ Who it is for: futures day traders who run several prop firm accounts on Tradova
 How the guides are written: the prop firm rule guides updated in October 2026 were checked against the firm's own help center and say so on the page. Where a rule could not be confirmed, the page says so. Rules change often, so treat the firm's current page as final.
 
 Key facts
-- Launch: the desktop app launches January 2, 2027. Sign-ups and the download open that day.
-- Brokers at launch: Tradovate and NinjaTrader accounts (futures), both with a Tradovate login.
+- Get started: create an account at https://app.tradecovex.com/signup, then download the Windows app at https://tradecovex.com/download
+- Brokers: Tradovate accounts (futures), including NinjaTrader accounts that use a Tradovate login.
 - The earlier NinjaTrader add-on copier is discontinued. The Windows desktop app replaces it.
-- Coming soon, not available yet: Rithmic, TradingView, ProjectX (TopstepX), MT5, Interactive Brokers.
+- Coming soon, not available yet: Rithmic, TradingView, ProjectX (TopstepX), MT5.
 - Architecture: Windows desktop app that connects to the broker by API. Orders go from the trader's computer straight to the broker. The journal syncs to the trader's account.
 - NinjaTrader status: Approved NinjaTrader Ecosystem Vendor, Verified Partner. Tradecovex is independent and not affiliated with NinjaTrader Group, LLC.
-- Pricing: the copier alone is free for up to 40 accounts. Starter $9, Pro $19 and Elite $29 a month add the AI journal, with a 14-day free trial from January 2, 2027. Details: https://tradecovex.com/
+- Pricing: the copier alone is free for up to 40 accounts. Starter $9, Pro $19 and Elite $29 a month add the AI journal, with a 14-day free trial. Details: https://tradecovex.com/
 - Legal entity: IVAAN INC, Toronto, Ontario, Canada. Contact: support@tradecovex.com
 
 ## Prop firm rule guides and trade copier guides

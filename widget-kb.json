@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-26-launch",
-  "generated": "2026-12-26T09:00:00-05:00",
+  "version": "2027-01-02-launch",
+  "generated": "2026-12-31T11:00:00-05:00",
   "entries": [
     {
       "id": "greeting",
@@ -39,7 +39,7 @@
         "im all set",
         "nothing else"
       ],
-      "reply": "Have a great one. The new desktop app launches January 2, 2027."
+      "reply": "Have a great one."
     },
     {
       "id": "launch-what-changes",
@@ -65,7 +65,7 @@
         "what happens to my copier",
         "what happens to my account"
       ],
-      "reply": "On Saturday, January 2, 2027 Tradecovex becomes a <b>Windows desktop app</b>, with your copier and journal in one place. If you already use Tradecovex, you get the upgrade automatically:<br><br>&bull; <b>Stays the same:</b> your login, your plan, your full journal history, and your journal on the web<br>&bull; <b>Changes:</b> from January 2 you connect your broker and run the copier in the desktop app only, with nothing to install inside NinjaTrader<br><br>There is nothing to do today. We email you the download link on January 2."
+      "reply": "Tradecovex is a <b>Windows desktop app</b> with your copier and AI journal in one place. You connect your broker and run the copier in the app, with nothing to install inside NinjaTrader. You can also open your journal on the web. Get it at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a>."
     },
     {
       "id": "launch-what-to-do",
@@ -86,7 +86,7 @@
         "you emailed me",
         "next steps"
       ],
-      "reply": "Nothing today. Keep using Tradecovex as you do now. On <b>January 2</b> we email existing users the download link and a few short steps."
+      "reply": "Sign in with your Tradecovex login, download the Windows app at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a>, then connect your broker with your Tradovate login."
     },
     {
       "id": "launch-download-link",
@@ -106,7 +106,7 @@
         "get the new app",
         "install the app"
       ],
-      "reply": "The download opens on <b>January 2, 2027</b>. If you already have an account, we email you the link that day with a few short steps. New users can sign up and download from this website from January 2."
+      "reply": "Get the Windows app at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a>. Open that page on a Windows PC. If you're new, <a href=\"https://app.tradecovex.com/signup\" target=\"_blank\">create your free account</a> first. If you already have one, use the same login."
     },
     {
       "id": "launch-journal-history",
@@ -188,7 +188,7 @@
         "stop working on",
         "still work after"
       ],
-      "reply": "Use the NinjaTrader add-on as you do now until January 2, 2027. From that day it is discontinued and copying runs in the desktop app only, with nothing to install inside NinjaTrader. You can still place your trades in NinjaTrader on a Tradovate-backed account. When you move over, stop the add-on first, and never run both on the same accounts."
+      "reply": "The NinjaTrader add-on is discontinued. Copying now runs in the desktop app only, with nothing to install inside NinjaTrader. You can still place your trades in NinjaTrader on a Tradovate-backed account. When you move over, stop the add-on first, and never run both on the same accounts."
     },
     {
       "id": "launch-connect-broker",
@@ -242,7 +242,7 @@
         "daily target",
         "weekly loss"
       ],
-      "reply": "New in the desktop app from January 2:<br><br>&bull; Daily and weekly loss limits, a daily target and a maximum number of trades<br>&bull; A small widget that shows your P&amp;L on screen while you trade<br>&bull; Automatic screenshots of your trades in your journal (Pro and Elite)<br>&bull; Trade recording and replay (Elite)"
+      "reply": "In the desktop app:<br><br>&bull; Your copier and AI journal together in one app, with nothing to install inside NinjaTrader<br>&bull; A small widget that shows your P&amp;L on screen while you trade<br>&bull; Automatic screenshots of your trades in your journal (Pro and Elite)<br>&bull; Trade recording and replay (Elite)"
     },
     {
       "id": "waitlist",
@@ -257,7 +257,7 @@
         "is it available",
         "can i join"
       ],
-      "reply": "The new Tradecovex desktop app launches <b>January 2, 2027</b>. Sign-ups and the download open that day. There's no waitlist to join. Until then, you can <a href=\"/demo.html\" target=\"_blank\">watch the demo</a>."
+      "reply": "There's no waitlist. First, <a href=\"https://app.tradecovex.com/signup\" target=\"_blank\">create your free account</a>. Then get the Windows app at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a> and sign in with the same account. You connect your broker and run the copier in the app."
     },
     {
       "id": "human-or-bot",
@@ -299,7 +299,7 @@
         "what questions can you answer",
         "how can you help"
       ],
-      "reply": "I can help with pricing, the January 2 launch, platforms we support, how the copier works, which prop firms we work with, the AI journal, security, and the affiliate programme. If you already have an account and need help with it, email support@tradecovex.com."
+      "reply": "I can help with pricing, the desktop app and how to get it, platforms we support, how the copier works, which prop firms we work with, the AI journal, security, and the affiliate programme. If you already have an account and need help with it, email support@tradecovex.com."
     },
     {
       "id": "pricing",
@@ -316,7 +316,7 @@
         "yearly",
         "what does it cost"
       ],
-      "reply": "We have a free plan plus three paid plans:<br><br>&bull; <b>Free</b> (up to 40 accounts, copier only)<br>&bull; <b>Starter &mdash; $9/mo</b> (up to 60 accounts)<br>&bull; <b>Pro &mdash; $19/mo</b> (up to 80 accounts) &mdash; most popular<br>&bull; <b>Elite &mdash; $29/mo</b> (up to 100 accounts)<br><br>Annual saves you up to 28%. Sign-ups open January 2, 2027. All paid plans come with a 14-day free trial, no credit card required."
+      "reply": "We have a free plan plus three paid plans:<br><br>&bull; <b>Free</b> (up to 40 accounts, copier only)<br>&bull; <b>Starter &mdash; $9/mo</b> (up to 60 accounts)<br>&bull; <b>Pro &mdash; $19/mo</b> (up to 80 accounts) &mdash; most popular<br>&bull; <b>Elite &mdash; $29/mo</b> (up to 100 accounts)<br><br>Annual saves you up to 28%. All paid plans come with a 14-day free trial, no credit card required. To start, <a href=\"https://app.tradecovex.com/signup\" target=\"_blank\">create your free account</a>."
     },
     {
       "id": "tier-difference",
@@ -340,7 +340,7 @@
         "what should i pick",
         "which plan for me"
       ],
-      "reply": "Depends on what you need. Just want to copy trades, no journal? Free covers up to 40 accounts. Want the AI journal too? Under 60 accounts: Starter. 60-80: Pro (most active prop traders). 80+: Elite. If you're not sure, start with the 14-day free trial on Pro when we launch on January 2, 2027. You can change tier any time."
+      "reply": "Depends on what you need. Just want to copy trades, no journal? Free covers up to 40 accounts. Want the AI journal too? Under 60 accounts: Starter. 60-80: Pro (most active prop traders). 80+: Elite. If you're not sure, start with the 14-day free trial on Pro. You can change tier any time."
     },
     {
       "id": "trial",
@@ -353,7 +353,7 @@
         "credit card",
         "sign up free"
       ],
-      "reply": "Yes, from <b>January 2, 2027</b>, when the desktop app launches. Every plan gets a <b>14-day free trial</b>, with no credit card needed, and you can cancel any time. Until then, you can <a href=\"/demo.html\" target=\"_blank\">watch the demo</a>."
+      "reply": "Yes. Every paid plan starts with a <b>14-day free trial</b>, with no credit card needed, and you can cancel any time. The copier on its own is free for up to 40 accounts. To start, <a href=\"https://app.tradecovex.com/signup\" target=\"_blank\">create your free account</a>, or <a href=\"/demo.html\" target=\"_blank\">watch the demo</a> first."
     },
     {
       "id": "what-is",
@@ -366,7 +366,7 @@
         "what do you do",
         "what kind of product"
       ],
-      "reply": "Tradecovex is a Windows desktop trade copier with a built-in AI journal. Place a trade once and it's copied to all your connected Tradovate and NinjaTrader accounts, and the AI tells you why your trades are working or failing &mdash; automatically. It launches January 2, 2027."
+      "reply": "Tradecovex is a Windows desktop trade copier with a built-in AI journal. Place a trade once and it's copied to all your connected Tradovate and NinjaTrader accounts, and the AI tells you why your trades are working or failing &mdash; automatically. Get it at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a>."
     },
     {
       "id": "nt-addon-discontinued",
@@ -383,7 +383,7 @@
         "old copier",
         "import into ninjatrader"
       ],
-      "reply": "The NinjaTrader add-on copier is discontinued. The new Tradecovex desktop app for Windows replaces it, and it launches January 2, 2027. It connects to your Tradovate and NinjaTrader accounts with your Tradovate login, so there's nothing to install inside NinjaTrader. If you use the add-on now, email <a href=\"mailto:support@tradecovex.com\">support@tradecovex.com</a> with any questions."
+      "reply": "Tradecovex is its own Windows app, not a NinjaTrader add-on. It connects to your Tradovate and NinjaTrader accounts with your Tradovate login, so there's nothing to install inside NinjaTrader. The earlier add-on is discontinued. Get the app at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a>."
     },
     {
       "id": "platforms",
@@ -406,7 +406,7 @@
         "ironbeam",
         "ibkr"
       ],
-      "reply": "The desktop app launches January 2, 2027 with <b>Tradovate and NinjaTrader</b> accounts, both with your Tradovate login. There are also early connections for Interactive Brokers paper, Alpaca paper and Ironbeam demo accounts; those are not for live copying. Rithmic is next, followed by TradingView, ProjectX (TopstepX) and MT5."
+      "reply": "The desktop app works with <b>Tradovate</b> accounts, and with <b>NinjaTrader</b> accounts that use a Tradovate login. Rithmic is next but not available yet, followed by TradingView, ProjectX (TopstepX) and MT5."
     },
     {
       "id": "mac-windows",
@@ -457,7 +457,7 @@
         "work with take profit",
         "work with my prop firm"
       ],
-      "reply": "From January 2, 2027, Tradecovex works with prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm's current policy before you copy."
+      "reply": "Tradecovex works with prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm's current policy before you copy."
     },
     {
       "id": "prop-firm-rules",
@@ -522,7 +522,7 @@
         "sign me up",
         "sign up"
       ],
-      "reply": "The new Tradecovex desktop app launches <b>January 2, 2027</b>. Sign-ups and the download open that day. Until then, you can <a href=\"/demo.html\" target=\"_blank\">watch the demo</a>. If you already have an account, use the \"Current users: sign in\" link at the bottom of this page."
+      "reply": "First, <a href=\"https://app.tradecovex.com/signup\" target=\"_blank\">create your free account</a>. Then get the Windows app at <a href=\"/download\" target=\"_blank\">tradecovex.com/download</a> and sign in with the same account. You connect your broker and run the copier in the app. If you already have an account, use the \"Current users: sign in\" link at the bottom of this page."
     },
     {
       "id": "refund",
@@ -533,7 +533,7 @@
         "cancel my subscription",
         "cancellation policy"
       ],
-      "reply": "Cancel any time from your account &mdash; no lock-in. From launch on January 2, 2027, the 14-day free trial means you can try everything risk-free before you pay a cent."
+      "reply": "Cancel any time from your account &mdash; no lock-in. The 14-day free trial lets you try a paid plan before you pay anything."
     },
     {
       "id": "payment",

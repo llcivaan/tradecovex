@@ -106,10 +106,9 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, from January 2, 2027, when the desktop app launches. Every plan includes a full 14-day free trial with complete access to all features. No credit card required." } },
-    { "@type": "Question", "name": "Which brokers can I connect?", "acceptedAnswer": { "@type": "Answer", "text": "Tradovate and NinjaTrader from January 2, 2027, both with your Tradovate login. Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX), MT5 and Interactive Brokers. Email support@tradecovex.com if you have a specific broker in mind." } },
-    { "@type": "Question", "name": "Does this work with Apex Trader Funding, Topstep, and MyFundedFutures?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, from January 2, 2027, for prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm’s current policy before you copy." } },
-    { "@type": "Question", "name": "What happened to the NinjaTrader add-on copier?", "acceptedAnswer": { "@type": "Answer", "text": "The NinjaTrader add-on copier is discontinued. The new Tradecovex desktop app for Windows replaces it, and it launches January 2, 2027. It connects to your Tradovate and NinjaTrader accounts with your Tradovate login, so there's nothing to install inside NinjaTrader." } },
+    { "@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every plan includes a full 14-day free trial with complete access to all features. No credit card required." } },
+    { "@type": "Question", "name": "Which brokers can I connect?", "acceptedAnswer": { "@type": "Answer", "text": "Tradovate and NinjaTrader, both with your Tradovate login. Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX) and MT5. Email support@tradecovex.com if you have a specific broker in mind." } },
+    { "@type": "Question", "name": "Does this work with Apex Trader Funding, Topstep, and MyFundedFutures?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm’s current policy before you copy." } },
       { "@type": "Question", "name": "Do I have to install anything in NinjaTrader?", "acceptedAnswer": { "@type": "Answer", "text": "No. Tradecovex is its own Windows app. It connects to your NinjaTrader accounts by API, using your Tradovate login. There's no add-on to import and nothing to update inside NinjaTrader." } },
     { "@type": "Question", "name": "Does this work with Rithmic?", "acceptedAnswer": { "@type": "Answer", "text": "Rithmic support is coming soon. If your accounts are on Rithmic, email support@tradecovex.com and we'll let you know when it's ready." } },
     { "@type": "Question", "name": "Is my broker login stored securely?", "acceptedAnswer": { "@type": "Answer", "text": "You sign in on Tradovate's own page, in a window the app opens, and Tradecovex never receives your Tradovate password. If you choose to save your login in that window, it stays on your own computer. The connection is stored encrypted on your computer, not on our servers. Trade data sent to our servers for your journal is encrypted at rest and in transit." } },
@@ -269,7 +268,11 @@ a{text-decoration:none;color:inherit}
   margin-bottom:32px;
   font-weight:500;
 }
-.hero-actions{display:flex;align-items:center;gap:14px}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.btn-start{background:linear-gradient(135deg,#2563EB,#1d4ed8);color:#fff;box-shadow:0 4px 16px rgba(37,99,235,.4)}
+.btn-start:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,99,235,.5)}
+.hero-note{margin-top:14px;max-width:480px;font-family:'DM Sans',sans-serif;font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.72)}
+.hero-note a{color:#93C5FD;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   padding:14px 30px;border-radius:12px;
@@ -2102,7 +2105,7 @@ a{text-decoration:none;color:inherit}
 }
 
 /* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-   FINAL WAITLIST CTA
+   FINAL CTA
    â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .cta-final{
   position:relative;
@@ -2472,6 +2475,7 @@ a{text-decoration:none;color:inherit}
       <li><a href="/guides/">Guides</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="/demo.html" class="demo-link">Live Demo</a></li>
+      <li class="nav-dl"><a href="/download">Download</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Menu">
       <svg width="24" height="18" viewBox="0 0 24 18">
@@ -2489,6 +2493,8 @@ a{text-decoration:none;color:inherit}
   <li><a href="/guides/">Guides</a></li>
   <li><a href="#faq">FAQ</a></li>
   <li><a href="/demo.html" class="demo-link">Live Demo</a></li>
+      <li><a href="/download">Download for Windows</a></li>
+  <li><a href="https://app.tradecovex.com/signup">Start free</a></li>
 </ul>
 
 <!-- â”€â”€ FIXED SCROLL INDICATOR â”€â”€ -->
@@ -2514,12 +2520,12 @@ a{text-decoration:none;color:inherit}
   <div class="hero-left">
     <video class="hero-video" src="/tradecovex.mp4" poster="/hero-poster.webp" fetchpriority="low" autoplay loop muted playsinline preload="metadata" disablepictureinpicture controlslist="nodownload nofullscreen noremoteplayback" aria-hidden="true"></video>
     <div class="hero-content">
-      <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start;margin:0px 0 18px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);color:rgba(255,255,255,0.82)"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(63,214,155,0.08);border:1px solid rgba(63,214,155,0.32);color:#3FD69B"><span style="width:6px;height:6px;border-radius:50%;background:#3FD69B"></span>Verified Partner</a></div>
+      <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start;margin:0px 0 18px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);color:rgba(255,255,255,0.82)"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a></div>
       <a href="#free-tier" onclick="event.preventDefault();event.stopImmediatePropagation();var t=document.getElementById('free-tier');if(t){var y=window.pageYOffset+t.getBoundingClientRect().top-64;if(window.__lenis){window.__lenis.scrollTo(y);}else{window.scrollTo({top:y,behavior:'smooth'});}}" class="hero-free-badge">
         <span class="dot"></span>
-        <span class="txt">Desktop app launches January 2, 2027</span>
+        <span class="txt">Free copier, up to 40 accounts</span>
       </a>
-      <div class="hero-eyebrow"><span>Trade Copier + AI Journal for Tradovate + NinjaTrader<span class="hero-more">Other brokers coming soon</span></span></div>
+      <div class="hero-eyebrow"><span>Trade Copier + AI Journal for Tradovate + NinjaTrader</span></div>
       <h1 class="hero-h1">
         Mirror your trades across every account.<br><span class="accent">See what they're telling you.</span>
       </h1>
@@ -2527,8 +2533,10 @@ a{text-decoration:none;color:inherit}
         Copies every trade, learns how you trade, and shows you why you win &mdash; and why you don't.
       </p>
       <div class="hero-actions">
-        <a href="/demo.html" class="btn btn-ghost">Watch the demo <span style="font-size:14px">→</span></a>
+        <a href="https://app.tradecovex.com/signup" class="btn btn-start">Start free <span style="font-size:14px">→</span></a>
+        <a href="/download" class="btn btn-ghost">Download for Windows</a>
       </div>
+      <p class="hero-note">No credit card. Runs on Windows. <a href="/demo.html">Watch the demo</a></p>
     </div>
   </div>
 
@@ -2538,20 +2546,14 @@ a{text-decoration:none;color:inherit}
   </div>
 </section>
 
-<section class="tcx-notice" style="background:#0F2350;border-top:1px solid rgba(96,165,250,.35);border-bottom:1px solid rgba(96,165,250,.35);padding:34px 24px;text-align:center;position:relative;z-index:5">
-  <h2 style="font-family:'Barlow Semi Condensed',sans-serif;font-size:clamp(24px,3.4vw,34px);font-weight:700;line-height:1.2;color:#fff;margin:0 0 10px">The new desktop app launches January 2, 2027.</h2>
-  <p style="font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.6;color:#C7D5EE;max-width:680px;margin:0 auto">Sign-ups and the download open that day. The NinjaTrader add-on copier is discontinued, and the desktop app replaces it. It connects to your Tradovate and NinjaTrader accounts, with nothing to install inside NinjaTrader.</p>
-</section>
-
-
 
 <!-- â”€â”€ STICKY BOTTOM CTA â”€â”€ -->
 <div class="sticky-cta">
-  <span class="sticky-label">Desktop app launches January 2</span>
+  <span class="sticky-label">Copier free up to 40 accounts</span>
   <div class="sticky-sep"></div>
-  <button class="sticky-btn" data-tcx-click="watch_demo" onclick="window.location.href='/demo.html'">
-    Watch Demo <span class="arrow">→</span>
-  </button>
+  <a class="sticky-btn" style="text-decoration:none" href="https://app.tradecovex.com/signup">
+    Start free <span class="arrow">→</span>
+  </a>
 </div>
 
 <!-- â”€â”€ ALL INTEGRATED SECTION â”€â”€ -->
@@ -2607,7 +2609,7 @@ a{text-decoration:none;color:inherit}
       <div class="free-tier-title">Free copier — up to 40 accounts</div>
       <div class="free-tier-desc">Trade copier only, no credit card required. Mirror your lead account to up to 40 accounts, in the Windows desktop app. Includes the desktop widget. Upgrade any time for the AI journal, dashboard, and prop-firm tracker.</div>
     </div>
-    <span class="free-tier-cta" style="cursor:default;pointer-events:none;background:rgba(6,40,28,.12);border:1px solid rgba(6,40,28,.45);color:#052e1c;box-shadow:none">Launches January 2, 2027</span>
+    <a class="free-tier-cta" href="https://app.tradecovex.com/signup?tier=free">Get the free copier →</a>
   </div>
 </div>
 
@@ -2641,8 +2643,8 @@ a{text-decoration:none;color:inherit}
             <div class="pricing-feat"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8"/><path d="M11.5 5.5L7 10 4.5 7.5" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>90 days of trade history</span></div>
         </div>
         <div class="pricing-cta">
-          <span class="pricing-btn pricing-btn-outline" style="cursor:default;pointer-events:none;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#1D4ED8;box-shadow:none">Launches January 2, 2027</span>
-          <div class="pricing-trial">14-day free trial at launch · No credit card required</div>
+          <a class="pricing-btn pricing-btn-outline" href="https://app.tradecovex.com/signup?tier=starter">Start 14-day free trial</a>
+          <div class="pricing-trial">14-day free trial · No credit card required</div>
         </div>
       </div>
       <div class="pricing-col popular">
@@ -2663,8 +2665,8 @@ a{text-decoration:none;color:inherit}
             <div class="pricing-feat"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8"/><path d="M11.5 5.5L7 10 4.5 7.5" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 years of trade history</span></div>
         </div>
         <div class="pricing-cta">
-          <span class="pricing-btn pricing-btn-fill" style="cursor:default;pointer-events:none;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#1D4ED8;box-shadow:none">Launches January 2, 2027</span>
-          <div class="pricing-trial">14-day free trial at launch · No credit card required</div>
+          <a class="pricing-btn pricing-btn-fill" href="https://app.tradecovex.com/signup?tier=pro">Start 14-day free trial</a>
+          <div class="pricing-trial">14-day free trial · No credit card required</div>
         </div>
       </div>
       <div class="pricing-col">
@@ -2681,8 +2683,8 @@ a{text-decoration:none;color:inherit}
             <div class="pricing-feat"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8"/><path d="M11.5 5.5L7 10 4.5 7.5" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lifetime trade history</span></div>
         </div>
         <div class="pricing-cta">
-          <span class="pricing-btn pricing-btn-outline" style="cursor:default;pointer-events:none;background:rgba(37,99,235,.14);border:1px solid rgba(96,165,250,.4);color:#1D4ED8;box-shadow:none">Launches January 2, 2027</span>
-          <div class="pricing-trial">14-day free trial at launch · No credit card required</div>
+          <a class="pricing-btn pricing-btn-outline" href="https://app.tradecovex.com/signup?tier=elite">Start 14-day free trial</a>
+          <div class="pricing-trial">14-day free trial · No credit card required</div>
         </div>
       </div>
             </div>
@@ -2982,21 +2984,21 @@ a{text-decoration:none;color:inherit}
 <section class="roadmap" id="roadmap">
   <div class="roadmap-head">
     <div class="roadmap-eyebrow">Brokers</div>
-    <h2 class="roadmap-h2">Launching with Tradovate and NinjaTrader.<br>More brokers are on the way.</h2>
+    <h2 class="roadmap-h2">Works with Tradovate and NinjaTrader.<br>More brokers are on the way.</h2>
     <p class="roadmap-sub">Connect your Tradovate and NinjaTrader accounts with one Tradovate login. Rithmic is next. Trade on a broker we don't connect to yet? Email support@tradecovex.com and tell us which one. The brokers with the most demand get built first.</p>
   </div>
 
-  <div class="roadmap-label">January 2</div>
+  <div class="roadmap-label">Supported</div>
   <div class="roadmap-grid now">
     <div class="roadmap-card live">
       <div class="roadmap-icon" style="background:#EEF3FB;box-shadow:none"><img src="/assets/logos/tradovate.png" alt="" width="34" height="34" style="object-fit:contain"></div>
       <div class="roadmap-name">Tradovate</div>
-      <div class="roadmap-badge live">January 2</div>
+      <div class="roadmap-badge live">Supported</div>
     </div>
     <div class="roadmap-card live">
       <div class="roadmap-icon" style="background:#EEF3FB;box-shadow:none"><img src="/assets/logos/ninjatrader.png" alt="" width="34" height="34" style="object-fit:contain"></div>
       <div class="roadmap-name">NinjaTrader</div>
-      <div class="roadmap-badge live">January 2</div>
+      <div class="roadmap-badge live">Supported</div>
     </div>
   </div>
   <div class="roadmap-label">Coming soon</div>
@@ -3021,11 +3023,6 @@ a{text-decoration:none;color:inherit}
       <div class="roadmap-name">MT5</div>
       <div class="roadmap-badge future">Coming soon</div>
     </div>
-    <div class="roadmap-card">
-      <div class="roadmap-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="14 7 21 7 21 14"/></svg></div>
-      <div class="roadmap-name">Interactive Brokers</div>
-      <div class="roadmap-badge future">Coming soon</div>
-    </div>
   </div>
   <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:44px 0 0px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#0A1628;border:1px solid #0A1628;color:#fff"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#E9F8F1;border:1px solid #9FDFC3;color:#0B6B47"><span style="width:6px;height:6px;border-radius:50%;background:#12A06C"></span>Verified Partner</a></div>
 </section>
@@ -3045,28 +3042,21 @@ a{text-decoration:none;color:inherit}
           <span>Is there a free trial?</span>
           <span class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></span>
         </button>
-        <div class="faq-a">Yes, from January 2, 2027, when the desktop app launches. Every plan includes a full 14-day free trial with complete access to all features. No credit card required. You get everything from day one so you can see exactly what the AI finds in your trades before you pay anything.</div>
+        <div class="faq-a">Yes. Every plan includes a full 14-day free trial with complete access to all features. No credit card required. You get everything from day one so you can see exactly what the AI finds in your trades before you pay anything.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button">
           <span>Which brokers can I connect?</span>
           <span class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></span>
         </button>
-        <div class="faq-a">Tradovate and NinjaTrader from January 2, 2027, both with your Tradovate login. Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX), MT5 and Interactive Brokers. Email <a href="mailto:support@tradecovex.com">support@tradecovex.com</a> if you have a specific broker in mind.</div>
+        <div class="faq-a">Tradovate and NinjaTrader, both with your Tradovate login. Rithmic is coming soon, followed by TradingView, ProjectX (TopstepX) and MT5. Email <a href="mailto:support@tradecovex.com">support@tradecovex.com</a> if you have a specific broker in mind.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button">
           <span>Does this work with Apex Trader Funding, Topstep, and MyFundedFutures?</span>
           <span class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></span>
         </button>
-        <div class="faq-a">Yes, from January 2, 2027, for prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm’s current policy before you copy.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">
-          <span>What happened to the NinjaTrader add-on copier?</span>
-          <span class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></span>
-        </button>
-        <div class="faq-a">The NinjaTrader add-on copier is discontinued. The new Tradecovex desktop app for Windows replaces it, and it launches January 2, 2027. It connects to your Tradovate and NinjaTrader accounts with your Tradovate login, so there's nothing to install inside NinjaTrader.</div>
+        <div class="faq-a">Yes, for prop firm accounts on Tradovate, such as Apex and MyFundedFutures. Topstep (through ProjectX) and Bulenox (through Rithmic) are coming soon. Each firm sets its own rules on trade copiers, so check your firm’s current policy before you copy.</div>
       </div>
 
       <div class="faq-item">
@@ -3123,7 +3113,7 @@ a{text-decoration:none;color:inherit}
           <span>Does Tradecovex work with Topstep accounts?</span>
           <span class="faq-icon"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></span>
         </button>
-        <div class="faq-a">Coming soon. New Topstep accounts run on TopstepX, which needs our ProjectX connection, and we're working on it. Tradecovex works with Tradovate and NinjaTrader accounts from January 2, 2027.</div>
+        <div class="faq-a">Coming soon. New Topstep accounts run on TopstepX, which needs our ProjectX connection, and we're working on it. Tradecovex works with Tradovate and NinjaTrader accounts.</div>
       </div>
   </div>
 </section>
@@ -3197,20 +3187,21 @@ a{text-decoration:none;color:inherit}
   </div>
 </section>
 
-<!-- â”€â”€ FINAL WAITLIST CTA â”€â”€ -->
+<!-- â”€â”€ FINAL CTA â”€â”€ -->
 <section class="cta-final" id="waitlist">
   <div class="cta-final-inner">
-    <div class="cta-final-eyebrow">Launch day</div>
-    <h2 class="cta-final-h2">The desktop app launches January 2, 2027.</h2>
-    <p class="cta-final-sub">Sign-ups and the download open that day, and every account starts with a free 14-day trial. No credit card required. Copies every trade across your prop accounts and shows you why you win — and why you don't.</p>
+    <div class="cta-final-eyebrow">Start free</div>
+    <h2 class="cta-final-h2">Try Tradecovex free.</h2>
+    <p class="cta-final-sub">The copier is free for up to 40 accounts, and every paid plan starts with a 14-day free trial. No credit card required. Copies every trade across your prop accounts and shows you why you win — and why you don't.</p>
 
     <div style="text-align:center;margin:32px 0">
-      <a href="/demo.html" class="cta-final-btn" style="display:inline-block;text-decoration:none">Watch the demo</a>
+      <a href="https://app.tradecovex.com/signup" class="cta-final-btn" style="display:inline-block;text-decoration:none">Start free</a>
+      <div style="margin-top:18px;font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;color:#C7D5EE">Then <a href="/download" style="color:#93C5FD;text-decoration:underline;text-underline-offset:3px">download the Windows app</a> to connect your broker.</div>
       <div class="cta-final-trust" style="margin-top:14px">No credit card &middot; No spam &middot; Canadian data storage</div>
     </div>
 
     <div class="cta-final-bullets">
-      <span class="cta-final-bullet"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.3 4.3L6 11.6 2.7 8.3"/></svg>14-day free trial at launch · no credit card</span>
+      <span class="cta-final-bullet"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.3 4.3L6 11.6 2.7 8.3"/></svg>14-day free trial · no credit card</span>
     </div>
   </div>
 </section>
@@ -3223,9 +3214,9 @@ a{text-decoration:none;color:inherit}
         <span style="width:6px;height:6px;border-radius:50%;background:#3FD69B;box-shadow:0 0 10px #3FD69B"></span>Verified Partner
       </a>
     <div style="margin-bottom:28px;padding:0 16px"><a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;max-width:100%;background:#fff;border-radius:12px;padding:20px 28px;text-decoration:none"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" style="max-height:56px;max-width:100%;width:auto;height:auto;display:block;margin:0 auto" /></a></div>
-    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is a Windows desktop app that puts your trade copier and AI journal in one place. It launches January 2, 2027 for Tradovate and NinjaTrader accounts, and more brokers are coming soon. Place a trade once, and it's copied to your other accounts and saved in your AI journal.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 20px">Tradecovex is a Windows desktop app that puts your trade copier and AI journal in one place. It works with Tradovate accounts, and with NinjaTrader accounts that use a Tradovate login. More brokers are coming soon. Place a trade once, and it's copied to your other accounts and saved in your AI journal.</p>
     <a href="https://ninjatraderus.pxf.io/X4GzXX" target="_blank" rel="noopener sponsored" style="display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#3FD69B;text-decoration:none;margin-bottom:32px">Visit NinjaTrader.com →</a>
-    <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex. The earlier NinjaTrader add-on copier is discontinued, and the desktop app replaces it.</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex.</p>
   </div>
   <div class="footer-grid">
     <div class="footer-brand">
@@ -3252,6 +3243,7 @@ a{text-decoration:none;color:inherit}
         <li><a href="/compare/">Compare</a></li>
         <li><a href="#free-tier" onclick="event.preventDefault();event.stopImmediatePropagation();var t=document.getElementById('free-tier');if(t){var y=window.pageYOffset+t.getBoundingClientRect().top-64;if(window.__lenis){window.__lenis.scrollTo(y);}else{window.scrollTo({top:y,behavior:'smooth'});}}">Pricing</a></li>
         <li><a href="/demo.html">Live Demo</a></li>
+          <li><a href="/download">Download for Windows</a></li>
       </ul>
     </div>
 
@@ -3295,7 +3287,7 @@ a{text-decoration:none;color:inherit}
       <span>PIPEDA compliant</span>
       <span><a href="https://app.tradecovex.com/login" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Current users: sign in</a></span>
     </div>
-    <div class="footer-platforms">Launching January 2 with Tradovate and NinjaTrader · Rithmic, TradingView, ProjectX, MT5 and Interactive Brokers coming soon</div>
+    <div class="footer-platforms">Works with Tradovate and NinjaTrader · Rithmic, TradingView, ProjectX and MT5 coming soon</div>
   </div>
 </footer>
 
@@ -3994,7 +3986,7 @@ document.querySelectorAll('.faq-q').forEach(btn => {
   var TRADING_ADVICE_KEYWORDS = ['should i buy','should i sell','should i trade','should i go long','should i go short','is now a good time','will price go','price prediction','market forecast','what stock should','which stock should','best strategy to trade','what trade should i','entry point for','exit point for'];
   var TRADING_ADVICE_REPLY = "I can't give trading advice. Tradecovex analyzes your <i>own</i> trades, it doesn't tell you what to buy or sell. Anything about the product itself I'm happy to help with.";
   var SHORT_GREETING_REGEX = /^\s*(hi|hello|hey|yo|sup|hola|howdy|heya|hiya|hi there|hello there|hey there|good morning|good afternoon|good evening)\s*[!.?]*\s*$/i;
-  var GREETING_REPLY = "Hey there. What can I help you with &mdash; the new desktop app, pricing, prop firms, or how the copier works?";
+  var GREETING_REPLY = "Hey there. What can I help you with &mdash; the desktop app, pricing, prop firms, or how the copier works?";
   var launcher = document.getElementById('tcx-launcher');
   var panel = document.getElementById('tcx-panel');
   var messages = document.getElementById('tcx-messages');
@@ -4038,7 +4030,7 @@ document.querySelectorAll('.faq-q').forEach(btn => {
       replyWithTyping(reply);
       return;
     }
-    if (clarifyCount === 0) { clarifyCount++; replyWithTyping("Hmm, want to give me a bit more context? I can answer most things about pricing, the January 2 launch, supported platforms, prop firms, and how the copier and AI journal work.", showFollowupChips); }
+    if (clarifyCount === 0) { clarifyCount++; replyWithTyping("Hmm, want to give me a bit more context? I can answer most things about pricing, the desktop app, supported platforms, prop firms, and how the copier and AI journal work.", showFollowupChips); }
     else { clarifyCount++; replyWithTyping("Let me get one of the team to reply directly. Drop your email below and we'll get back to you within 24 hours.", function(){ renderEmailForm(userText, null); }); }
   }
   function extractEmail(text) { var m = text.match(EMAIL_REGEX); return m ? m[0] : null; }
@@ -4121,6 +4113,17 @@ document.querySelectorAll('.faq-q').forEach(btn => {
 </script>
 
 
+<style>.roadmap-grid.soon{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:900px){.roadmap-grid.soon{grid-template-columns:repeat(2,minmax(0,1fr))}}
+body.cta-on-screen .sticky-cta,body.cta-on-screen .scroll-indicator{visibility:hidden}
+.pricing-scroll-prompt{display:none}</style>
+<script>
+/* The bottom bar only shows where no other sign-up button is on screen. */
+(function(){var on=new Set(),b=document.body.classList;if(!window.IntersectionObserver)return;
+var o=new IntersectionObserver(function(es){es.forEach(function(e){
+var hit=e.target.classList.contains('hero-actions')?e.intersectionRatio>=.99:e.isIntersecting;
+hit?on.add(e.target):on.delete(e.target);});b.toggle('cta-on-screen',on.size>0);},{threshold:[0,.99,1]});
+document.querySelectorAll('.hero-actions,#free-tier,#pricing,#waitlist').forEach(function(n){o.observe(n);});})();
+</script>
 </body>
 </html>
 

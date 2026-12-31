@@ -138,7 +138,7 @@
     try { if (window.clarity) window.clarity('event', name); } catch (_) {}
   }
   window.tcxTrack = track;
-  var PLACES = [['#final-card', 'demo_end'], ['#tcx-widget', 'chat'], ['.tcx-launch', 'top_notice'], ['.mobile-menu,.nav-mobile-menu', 'mobile_menu'],
+  var PLACES = [['.download-steps', 'download_page'], ['#final-card', 'demo_end'], ['#tcx-widget', 'chat'], ['.tcx-launch', 'top_notice'], ['.mobile-menu,.nav-mobile-menu', 'mobile_menu'],
     ['nav.nav', 'top_menu'], ['footer', 'footer'], ['.sticky-cta', 'sticky_bar'], ['.hero', 'hero'],
     ['.free-tier-banner', 'free_plan'], ['.pricing-cta', 'pricing_card'], ['.cta-final,.cta-banner', 'page_end']];
   var PLANS = ['free', 'starter', 'pro', 'elite'];
@@ -154,6 +154,7 @@
         if (url.hostname === 'app.tradecovex.com' && /^\/signup\/?$/.test(url.pathname)) button = 'start_signup';
         else if (url.hostname === 'app.tradecovex.com' && /^\/login\/?$/.test(url.pathname)) button = 'sign_in';
         else if (ours && /^\/demo(\.html)?\/?$/.test(url.pathname)) button = 'watch_demo';
+        else if (ours && /^\/download(\.html)?\/?$/.test(url.pathname)) button = 'download_page';
         else if (ours && url.hash === '#pricing') button = 'see_pricing';
         else return;
         var plan = url.searchParams.get('tier');
