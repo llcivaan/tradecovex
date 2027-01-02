@@ -1,85 +1,888 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-
-  <!-- Topstep Rule Changes 2026 -->
+  <url>
+    <loc>https://tradecovex.com/guides/tradovate-trade-copier</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PGkCHq4Il5E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Copy-Trade On Tradovate (Tradeify, MFF, Apex &amp; More)</video:title>
+      <video:description>How To Copy-Trade On Tradovate (Tradeify, MFF, Apex &amp; More) (video by Tyler Trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/PGkCHq4Il5E</video:player_loc>
+      <video:publication_date>2025-05-16</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/prop-firms-that-allow-trade-copiers</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VfzT7ojZ2Mk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>5 Best Prop Firms That Allow Copy Trading (Up to 20x funded accounts)</video:title>
+      <video:description>5 Best Prop Firms That Allow Copy Trading (Up to 20x funded accounts) (video by WR Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/VfzT7ojZ2Mk</video:player_loc>
+      <video:publication_date>2026-11-09</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trade-copier-for-nt</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QFslKkiD2eU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Replikanto Copy Trader Setup for Ninja Trader | Full Tutorial to Copy Trade Multiple Prop Accounts</video:title>
+      <video:description>Replikanto Copy Trader Setup for Ninja Trader | Full Tutorial to Copy Trade Multiple Prop Accounts (video by Damn Good Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/QFslKkiD2eU</video:player_loc>
+      <video:publication_date>2024-11-30</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UakOtQ7OoqI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Connecting multiple accounts with NinjaTrader 8</video:title>
+      <video:description>Connecting multiple accounts with NinjaTrader 8 (video by Nutty Bar Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UakOtQ7OoqI</video:player_loc>
+      <video:publication_date>2023-10-18</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trade-copier-position-sizing</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/hOrN9_IgAVo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Micro Futures vs Mini Futures: The REAL Difference (And Which to Trade)</video:title>
+      <video:description>Micro Futures vs Mini Futures: The REAL Difference (And Which to Trade) (video by TC Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/hOrN9_IgAVo</video:player_loc>
+      <video:publication_date>2026-01-20</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trade-copier-out-of-sync</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YbPCu8fNqGs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Futures Trade Copier Setup: Copy One Account to Every Account (Start to Finish)</video:title>
+      <video:description>Futures Trade Copier Setup: Copy One Account to Every Account (Start to Finish) (video by QuantCrawler).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YbPCu8fNqGs</video:player_loc>
+      <video:publication_date>2026-09-25</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/local-vs-cloud-trade-copier</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5SmgVqc1abw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Best Trade Copier for Futures Trading in 2026</video:title>
+      <video:description>Best Trade Copier for Futures Trading in 2026 (video by Legacy Trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5SmgVqc1abw</video:player_loc>
+      <video:publication_date>2026-09-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/copy-one-strategy-five-accounts</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/E9jWa_mhCSQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Safely Copy Trade Funded Accounts</video:title>
+      <video:description>How To Safely Copy Trade Funded Accounts (video by Josh Pavao).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/E9jWa_mhCSQ</video:player_loc>
+      <video:publication_date>2026-02-25</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/copy-trades-apex-accounts</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/uhT2FD-kL7o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ninja Trader Setup with Apex Tradovate Accounts + Trade Copier w/ OCO orders</video:title>
+      <video:description>Ninja Trader Setup with Apex Tradovate Accounts + Trade Copier w/ OCO orders (video by Real Life Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/uhT2FD-kL7o</video:player_loc>
+      <video:publication_date>2025-01-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/bracket-orders-trade-copier</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pcjcLiHdvcY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>NT8 ATM Strategy Automated Trailing Bracket Orders for Day Trading</video:title>
+      <video:description>NT8 ATM Strategy Automated Trailing Bracket Orders for Day Trading (video by Bull Barbie).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pcjcLiHdvcY</video:player_loc>
+      <video:publication_date>2024-12-19</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/projectx-trade-copier</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fprRXuoO2XE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>TopstepX - 5 Mins or Less | Copy Trading</video:title>
+      <video:description>TopstepX - 5 Mins or Less | Copy Trading (video by Topstep).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/fprRXuoO2XE</video:player_loc>
+      <video:publication_date>2024-05-09</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-vps-nt-copier</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_UiCyk4LUkw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Best NinjaTrader VPS x Replikanto Trade Copier for Futures Prop Firms</video:title>
+      <video:description>Best NinjaTrader VPS x Replikanto Trade Copier for Futures Prop Firms (video by Global Finance Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/_UiCyk4LUkw</video:player_loc>
+      <video:publication_date>2025-03-22</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-trade-copier-mffu-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Ebu22O993G0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Set Up NinjaTrader With My Funded Futures</video:title>
+      <video:description>How To Set Up NinjaTrader With My Funded Futures (video by Mike Swartz).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Ebu22O993G0</video:player_loc>
+      <video:publication_date>2024-08-03</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-trade-copier-tradeify-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Yci_UbOdaFY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tradeify Explained: Account Setup and Copy Trading</video:title>
+      <video:description>Tradeify Explained: Account Setup and Copy Trading (video by Fuzion Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Yci_UbOdaFY</video:player_loc>
+      <video:publication_date>2026-06-05</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-trade-copier-topstep-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/yv4yCiBve4E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Properly COPY TRADE In TopstepX (In Less Than 5 Mins)</video:title>
+      <video:description>How to Properly COPY TRADE In TopstepX (In Less Than 5 Mins) (video by Cammy Capital).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/yv4yCiBve4E</video:player_loc>
+      <video:publication_date>2025-01-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-trade-copier-take-profit-trader-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RBsWZr1Dtcs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Copy Trade Multiple Accounts on Tradovate — Step by Step</video:title>
+      <video:description>How to Copy Trade Multiple Accounts on Tradovate — Step by Step (video by Mike Swartz).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RBsWZr1Dtcs</video:player_loc>
+      <video:publication_date>2026-10-02</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-trade-copier-bulenox-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/XSLuN2aUIXE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Get Started with Bulenox — Full Walkthrough</video:title>
+      <video:description>How to Get Started with Bulenox — Full Walkthrough (video by PropDealsHub).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/XSLuN2aUIXE</video:player_loc>
+      <video:publication_date>2025-08-20</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/prop-firm-rules-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BIyzfPPSCko/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Top 5 Futures Prop Firms 2026</video:title>
+      <video:description>Top 5 Futures Prop Firms 2026 (video by Kimmel Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BIyzfPPSCko</video:player_loc>
+      <video:publication_date>2026-01-29</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/topstep-combine-rules-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/IsXaoLnHFTE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>TopStep Rules Explained in 8 Minutes</video:title>
+      <video:description>TopStep Rules Explained in 8 Minutes (video by Daniel Proestos).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/IsXaoLnHFTE</video:player_loc>
+      <video:publication_date>2026-06-07</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/topstep-payout-rules-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/W_MZS6ZEBnE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Topstep Payouts SIMPLIFIED In Under 10 Mins (Rules, Strategy, KYC, etc.)</video:title>
+      <video:description>Topstep Payouts SIMPLIFIED In Under 10 Mins (Rules, Strategy, KYC, etc.) (video by Cammy Capital).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/W_MZS6ZEBnE</video:player_loc>
+      <video:publication_date>2024-09-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/topstep-combine-account-sizes-profit-targets-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pR35KkPDQag/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Don’t Pick the WRONG Topstep Account Size! (Watch This First)</video:title>
+      <video:description>Don’t Pick the WRONG Topstep Account Size! (Watch This First) (video by The Trading Anomaly).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pR35KkPDQag</video:player_loc>
+      <video:publication_date>2025-07-10</video:publication_date>
+    </video:video>
+  </url>
   <url>
     <loc>https://tradecovex.com/guides/topstep-rule-changes-2026</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/rDlmtYWym24/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Topstep NEW Rules 2026 — Every Change Explained for Funded Traders</video:title>
-      <video:description>Complete walkthrough of every Topstep rule change from November 2025 to April 28, 2026 — the new payout caps on No Activation Fee accounts, the Standard vs Consistency paths, the 90/10 split, the two-rule payout structure, the Futures Desk acquisition, and what each change means for traders.</video:description>
-      <video:content_loc>https://www.youtube.com/watch?v=rDlmtYWym24</video:content_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rDlmtYWym24/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Topstep NEW Rules 2026 Payout Changes &amp; Live Funded Update</video:title>
+      <video:description>Topstep NEW Rules 2026 Payout Changes &amp; Live Funded Update (video by Trading With JesseW).</video:description>
       <video:player_loc>https://www.youtube.com/embed/rDlmtYWym24</video:player_loc>
-      <video:publication_date>2026-05-01T00:00:00+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
+      <video:publication_date>2026-02-12</video:publication_date>
     </video:video>
   </url>
-
-  <!-- Apex EOD vs Intraday 2026 -->
-  <url>
-    <loc>https://tradecovex.com/guides/apex-eod-vs-intraday-2026</loc>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/N-UfHZrYzyo/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Apex EOD vs Intraday Trailing Drawdown 2026 — Which One Should You Pick?</video:title>
-      <video:description>Full walkthrough of Apex Trader Funding's EOD versus Intraday trailing drawdown choice introduced in the March 2026 overhaul. How each one works in practice, the Daily Loss Limit difference, the Safety Net math, and which option fits which trading style.</video:description>
-      <video:content_loc>https://www.youtube.com/watch?v=N-UfHZrYzyo</video:content_loc>
-      <video:player_loc>https://www.youtube.com/embed/N-UfHZrYzyo</video:player_loc>
-      <video:publication_date>2026-04-30T00:00:00+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-
-  <!-- Apex Trader Funding Rules 2026 -->
   <url>
     <loc>https://tradecovex.com/guides/apex-trader-funding-rules-2026</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/PqL736jRxP8/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Apex Trader Funding Rules 2026 — Complete Breakdown of the March Overhaul</video:title>
-      <video:description>Walkthrough of every Apex Trader Funding rule change in 2026 — the EOD versus Intraday trailing drawdown choice, the removal of MAE and the 5:1 ratio, mandatory bracket orders, the Safety Net mechanic, and what each change means for traders running evaluations and Performance Accounts.</video:description>
-      <video:content_loc>https://www.youtube.com/watch?v=PqL736jRxP8</video:content_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PqL736jRxP8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Apex Trader Funding Review 2026: New Rules Explained</video:title>
+      <video:description>Apex Trader Funding Review 2026: New Rules Explained (video by The Prop Journalist).</video:description>
       <video:player_loc>https://www.youtube.com/embed/PqL736jRxP8</video:player_loc>
-      <video:publication_date>2026-04-30T00:00:00+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
+      <video:publication_date>2026-03-20</video:publication_date>
     </video:video>
   </url>
-
-  <!-- Pass Topstep Combine 2026 -->
   <url>
-    <loc>https://tradecovex.com/guides/pass-topstep-combine</loc>
+    <loc>https://tradecovex.com/guides/apex-payout-rules-2026</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/fdLYBL6TzEc/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>How to Pass a Topstep Combine in 2026 — Step-by-Step Walkthrough</video:title>
-      <video:description>The complete 2026 Topstep Combine playbook — exactly how to pass under the current rules. Position sizing, daily discipline, the 50 percent consistency math, the trailing Maximum Loss Limit trap, and the specific behaviour patterns that separate the traders who pass from the ones who reset over and over.</video:description>
-      <video:content_loc>https://www.youtube.com/watch?v=fdLYBL6TzEc</video:content_loc>
-      <video:player_loc>https://www.youtube.com/embed/fdLYBL6TzEc</video:player_loc>
-      <video:publication_date>2026-04-30T00:00:00+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-r1pAEi_-9o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Explaining the New IMPROVED Apex (Rules, EOD, Payouts, etc.)</video:title>
+      <video:description>Explaining the New IMPROVED Apex (Rules, EOD, Payouts, etc.) (video by Cammy Capital).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-r1pAEi_-9o</video:player_loc>
+      <video:publication_date>2026-03-15</video:publication_date>
     </video:video>
   </url>
-
-  <!-- MyFundedFutures Rules 2026 -->
+  <url>
+    <loc>https://tradecovex.com/guides/apex-eod-vs-intraday-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/N-UfHZrYzyo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Apex EOD vs Intraday 2026 — The Choice 9 of 10 Traders Get WRONG</video:title>
+      <video:description>Apex EOD vs Intraday 2026 — The Choice 9 of 10 Traders Get WRONG (video by Tradecovex).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/N-UfHZrYzyo</video:player_loc>
+      <video:publication_date>2026-04-30</video:publication_date>
+    </video:video>
+  </url>
   <url>
     <loc>https://tradecovex.com/guides/myfundedfutures-rules-2026</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/xR24UEM9PIQ/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>MyFundedFutures Rules 2026 — Complete Walkthrough</video:title>
-      <video:description>Every MyFundedFutures rule in 2026 explained — Core, Rapid, and Pro account drawdowns, the EOD versus intraday MLL split that kills most Rapid funded accounts, news trading rules, consistency, profit splits, and which account type fits which trading style.</video:description>
-      <video:content_loc>https://www.youtube.com/watch?v=xR24UEM9PIQ</video:content_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/xR24UEM9PIQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>My Funded Futures Rapid Plan A-Z Complete Guide 2026</video:title>
+      <video:description>My Funded Futures Rapid Plan A-Z Complete Guide 2026 (video by Trading With JesseW).</video:description>
       <video:player_loc>https://www.youtube.com/embed/xR24UEM9PIQ</video:player_loc>
-      <video:publication_date>2026-04-30T00:00:00+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:requires_subscription>no</video:requires_subscription>
-      <video:live>no</video:live>
+      <video:publication_date>2026-04-09</video:publication_date>
     </video:video>
   </url>
-
+  <url>
+    <loc>https://tradecovex.com/guides/tradeify-rules-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WlsL1J20Xd0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tradeify Growth Gauntlet vs Miami vs Select Flex: I Ran All of Them</video:title>
+      <video:description>Tradeify Growth Gauntlet vs Miami vs Select Flex: I Ran All of Them (video by LifeOnMargins).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WlsL1J20Xd0</video:player_loc>
+      <video:publication_date>2026-12-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/take-profit-trader-rules-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pVkur6smo4g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Take Profit Trader's NEW Plans Explained Intraday vs Classic vs EOD</video:title>
+      <video:description>Take Profit Trader's NEW Plans Explained Intraday vs Classic vs EOD (video by Trading With JesseW).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pVkur6smo4g</video:player_loc>
+      <video:publication_date>2026-11-24</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/bulenox-rules-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/W5ZvdlDVWBg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bulenox Rules 2026 EXPLAINED – Payouts, Account Rules &amp; How It Works</video:title>
+      <video:description>Bulenox Rules 2026 EXPLAINED – Payouts, Account Rules &amp; How It Works (video by British Fella).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/W5ZvdlDVWBg</video:player_loc>
+      <video:publication_date>2026-09-10</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trailing-drawdown</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/LpzOQ1XWCRo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Prop Firm Trailing Drawdown Explained (Apex, Topstep, TakeProfit, MFF)</video:title>
+      <video:description>Prop Firm Trailing Drawdown Explained (Apex, Topstep, TakeProfit, MFF) (video by J. Seals Trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/LpzOQ1XWCRo</video:player_loc>
+      <video:publication_date>2024-03-24</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/prop-firm-consistency-rule-calculator</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oXCUgAmapr8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Futures Prop Firm CONSISTENCY RULE (FREE CALCULATOR)</video:title>
+      <video:description>Futures Prop Firm CONSISTENCY RULE (FREE CALCULATOR) (video by Kimmel Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/oXCUgAmapr8</video:player_loc>
+      <video:publication_date>2024-07-25</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/prop-firm-hedging-rules</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/KDBKE34SngU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Reverse Hedging – What It Is and Why Prop Firms BAN It Instantly</video:title>
+      <video:description>Reverse Hedging – What It Is and Why Prop Firms BAN It Instantly (video by FundedTrading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/KDBKE34SngU</video:player_loc>
+      <video:publication_date>2025-12-29</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/automated-trading-prop-firms</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gjJj-3pcUGw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Prop Firm Trading Bots: Allowed or Banned? We Checked 12 Futures Firms</video:title>
+      <video:description>Prop Firm Trading Bots: Allowed or Banned? We Checked 12 Futures Firms (video by Trade Greater).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/gjJj-3pcUGw</video:player_loc>
+      <video:publication_date>2026-11-01</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/economic-calendar-2027-futures</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4EoGjX5FrNg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What Are CPI, FOMC &amp; PPI? Economic Data Explained</video:title>
+      <video:description>What Are CPI, FOMC &amp; PPI? Economic Data Explained (video by Gift of Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4EoGjX5FrNg</video:player_loc>
+      <video:publication_date>2025-08-20</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/futures-rollover-dates-2027</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Devopg07gDk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Futures Contract Roll Dates Explained</video:title>
+      <video:description>Futures Contract Roll Dates Explained (video by NinjaTrader Essentials).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Devopg07gDk</video:player_loc>
+      <video:publication_date>2026-03-13</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/futures-holiday-trading-hours-2027</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/73RMlTVGCUc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Understanding Futures Expiration &amp; Contract Roll</video:title>
+      <video:description>Understanding Futures Expiration &amp; Contract Roll (video by CME Group).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/73RMlTVGCUc</video:player_loc>
+      <video:publication_date>2017-12-22</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/futures-contract-specs-tick-values</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UdgLcHPO10Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Futures Tick Value Explained: Calculate ES, MES, Oil and Gold P&amp;L</video:title>
+      <video:description>Futures Tick Value Explained: Calculate ES, MES, Oil and Gold P&amp;L (video by Front Month).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UdgLcHPO10Y</video:player_loc>
+      <video:publication_date>2026-09-28</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/futures-price-limits-circuit-breakers</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ti1iM4mTXc4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Futures Circuit Breakers Explained: What Happens When NQ Hits Limit Down</video:title>
+      <video:description>Futures Circuit Breakers Explained: What Happens When NQ Hits Limit Down (video by Way of the Trader).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ti1iM4mTXc4</video:player_loc>
+      <video:publication_date>2026-11-06</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/best-times-day-trade-futures</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/X_FYfGGAjeg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Best Time to Trade Futures? | Difference Between Day and Overnight Session</video:title>
+      <video:description>The Best Time to Trade Futures? | Difference Between Day and Overnight Session (video by J.D. Hyter).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/X_FYfGGAjeg</video:player_loc>
+      <video:publication_date>2025-01-25</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/variance-futures-trading-hours</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VJZMA4cmuDs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Making Sense of Variance Futures: A Quick Guide for Traders</video:title>
+      <video:description>Making Sense of Variance Futures: A Quick Guide for Traders (video by Cboe Global Markets).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/VJZMA4cmuDs</video:player_loc>
+      <video:publication_date>2026-02-24</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/how-many-contracts-50k-evaluation</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/v2kgRsYhNSY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How Much to Risk Per Trade on a 50K Funded Account (2026)</video:title>
+      <video:description>How Much to Risk Per Trade on a 50K Funded Account (2026) (video by Trading Teachings).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/v2kgRsYhNSY</video:player_loc>
+      <video:publication_date>2026-09-14</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/pass-topstep-combine</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Q77xCaj3X9s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to conquer the Topstep Combine in 2026 (The Two Rules That Kill Most Traders)</video:title>
+      <video:description>How to conquer the Topstep Combine in 2026 (The Two Rules That Kill Most Traders) (video by Tradecovex).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Q77xCaj3X9s</video:player_loc>
+      <video:publication_date>2026-06-09</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/pass-apex-evaluation</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-r1pAEi_-9o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Explaining the New IMPROVED Apex (Rules, EOD, Payouts, etc.)</video:title>
+      <video:description>Explaining the New IMPROVED Apex (Rules, EOD, Payouts, etc.) (video by Cammy Capital).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-r1pAEi_-9o</video:player_loc>
+      <video:publication_date>2026-03-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/cost-to-get-funded</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/BgJEgLHxWo8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Are Futures Prop Firms Worth It? Evaluations vs. Live</video:title>
+      <video:description>Are Futures Prop Firms Worth It? Evaluations vs. Live (video by Optimus Futures).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/BgJEgLHxWo8</video:player_loc>
+      <video:publication_date>2026-12-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/how-many-combines-passed-express-topstep-2025</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/j0REB9U4SLg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Pass Your Topstep Combine in 2 Days (2 Trades)</video:title>
+      <video:description>How To Pass Your Topstep Combine in 2 Days (2 Trades) (video by Roddric Mack).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/j0REB9U4SLg</video:player_loc>
+      <video:publication_date>2026-08-28</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/position-size-calculator</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RfnC29QyC8s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Calculate Position Size In Futures | TradingView Tutorial</video:title>
+      <video:description>How To Calculate Position Size In Futures | TradingView Tutorial (video by Kejvi "KV" Dema).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RfnC29QyC8s</video:player_loc>
+      <video:publication_date>2025-09-01</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/funded-account-survival-guide</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UNzYeAJm_cw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Keep Your Funded Account Alive (Build a Buffer &amp; Trade Safe)</video:title>
+      <video:description>How To Keep Your Funded Account Alive (Build a Buffer &amp; Trade Safe) (video by JDTrades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UNzYeAJm_cw</video:player_loc>
+      <video:publication_date>2025-09-13</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/sim-to-funded</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PPyR3nxuqko/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Trading Sim vs. Live | EdgeShorts: Futures, Fast &amp; Simple</video:title>
+      <video:description>Trading Sim vs. Live | EdgeShorts: Futures, Fast &amp; Simple (video by EdgeClear).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/PPyR3nxuqko</video:player_loc>
+      <video:publication_date>2025-10-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/self-sabotage-before-passing</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WPmDaSwjOSM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Stop Blowing Trading Accounts</video:title>
+      <video:description>How To Stop Blowing Trading Accounts (video by Trades by Matt).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WPmDaSwjOSM</video:player_loc>
+      <video:publication_date>2026-03-18</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/why-you-blow-funded-accounts</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zIwhL93_ZBY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why You Pass Challenges But Blow Your Funded Account</video:title>
+      <video:description>Why You Pass Challenges But Blow Your Funded Account (video by The Spiritual Trader).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zIwhL93_ZBY</video:player_loc>
+      <video:publication_date>2026-03-01</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/cme-data-fees-prop-firms-2027</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ElQHSPgnoeI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Is CME About to KILL Futures Prop Firms 2027 Data Fees</video:title>
+      <video:description>Is CME About to KILL Futures Prop Firms 2027 Data Fees (video by Trading With JesseW).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ElQHSPgnoeI</video:player_loc>
+      <video:publication_date>2026-12-17</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/are-futures-prop-firms-regulated</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4YB08vy7HtA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Many Prop Firms Won’t Survive 2027</video:title>
+      <video:description>Many Prop Firms Won’t Survive 2027 (video by PipBack).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4YB08vy7HtA</video:player_loc>
+      <video:publication_date>2026-12-20</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/us-prop-firm-taxes</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZblRxNPdBWA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Prop Firm Taxes vs Personal Futures Account: The Hidden Tax Trap</video:title>
+      <video:description>Prop Firm Taxes vs Personal Futures Account: The Hidden Tax Trap (video by Freedom Algo).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ZblRxNPdBWA</video:player_loc>
+      <video:publication_date>2026-11-21</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/canadian-prop-firm-tax-guide</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZN91PmbtKAo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Day Trading Tax Canada 2026 (TFSA, Incorporation, Tax Deductions for traders)</video:title>
+      <video:description>Day Trading Tax Canada 2026 (TFSA, Incorporation, Tax Deductions for traders) (video by Humbled Trader).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ZN91PmbtKAo</video:player_loc>
+      <video:publication_date>2026-03-16</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/ai-trading-journal</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Z6Lqt1Sybpg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tradesviz vs Tradezella vs Edgewonk vs Tradersync: Which One Will Actually Improve Your Trading?</video:title>
+      <video:description>Tradesviz vs Tradezella vs Edgewonk vs Tradersync: Which One Will Actually Improve Your Trading? (video by Modest Money).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Z6Lqt1Sybpg</video:player_loc>
+      <video:publication_date>2025-09-11</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/export-trades-tradovate-ninjatrader</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TsEMrt11an4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Export Your Trades from Tradovate (Orders CSV) in One Minute</video:title>
+      <video:description>How to Export Your Trades from Tradovate (Orders CSV) in One Minute (video by Lanteo Trading Journal).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/TsEMrt11an4</video:player_loc>
+      <video:publication_date>2026-12-07</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZE3VxQoNf1M/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Export Your Trades from NinjaTrader 8 (Client Dashboard CSV) in One Minute</video:title>
+      <video:description>How to Export Your Trades from NinjaTrader 8 (Client Dashboard CSV) in One Minute (video by Lanteo Trading Journal).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ZE3VxQoNf1M</video:player_loc>
+      <video:publication_date>2026-12-07</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/futures-trading-metrics</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ku6slcFtpOc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tracking Additional Trade Metrics to Improve Trading Performance</video:title>
+      <video:description>Tracking Additional Trade Metrics to Improve Trading Performance (video by UKspreadbetting).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ku6slcFtpOc</video:player_loc>
+      <video:publication_date>2019-04-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trading-journal-prompts</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/np_VVAE09YA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Optimize Your Trading Journal</video:title>
+      <video:description>How to Optimize Your Trading Journal (video by JadeCap).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/np_VVAE09YA</video:player_loc>
+      <video:publication_date>2024-06-04</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/manual-journal-fails</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Su5I11u2CIs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Your Trading Journal Isn't Improving Your Results</video:title>
+      <video:description>Why Your Trading Journal Isn't Improving Your Results (video by Axia Futures).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Su5I11u2CIs</video:player_loc>
+      <video:publication_date>2026-12-15</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/rithmic-vs-tradovate</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DXzBwK9f7ws/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rithmic vs Tradovate? Which Should You Use for Prop Firm Trading?</video:title>
+      <video:description>Rithmic vs Tradovate? Which Should You Use for Prop Firm Trading? (video by trev trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DXzBwK9f7ws</video:player_loc>
+      <video:publication_date>2026-05-13</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/nt8-setup</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iz_pFzhNEkA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Complete Ninjatrader 8 Tutorial For Beginners Step by Step</video:title>
+      <video:description>Complete Ninjatrader 8 Tutorial For Beginners Step by Step (video by Riley Coleman).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iz_pFzhNEkA</video:player_loc>
+      <video:publication_date>2023-12-16</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/stop-revenge-trading</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/tnYuYPrp_zA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Stop Over Trading, Revenge Trading, Missed Trades, Hesitation, Broken Rules &amp; More</video:title>
+      <video:description>How To Stop Over Trading, Revenge Trading, Missed Trades, Hesitation, Broken Rules &amp; More (video by Steve Present Trading Psychology).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/tnYuYPrp_zA</video:player_loc>
+      <video:publication_date>2019-06-21</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/fomo-in-trading</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/bEXz7Abf-wM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Trading Psychology: How to Handle FOMO (Dr. Steenbarger)</video:title>
+      <video:description>Trading Psychology: How to Handle FOMO (Dr. Steenbarger) (video by SMB Capital).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/bEXz7Abf-wM</video:player_loc>
+      <video:publication_date>2021-11-17</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trading-losing-streaks</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YphQWn4SLcs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Mastering the Skill of Taking Losses</video:title>
+      <video:description>Mastering the Skill of Taking Losses (video by Rande Howell).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YphQWn4SLcs</video:player_loc>
+      <video:publication_date>2020-09-30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/trading-anxiety</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EJRBFpEOkIw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>If you get anxious while trading, watch this.</video:title>
+      <video:description>If you get anxious while trading, watch this. (video by Mack Gray).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/EJRBFpEOkIw</video:player_loc>
+      <video:publication_date>2025-03-05</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/cognitive-biases-futures-traders</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/C7aMZhqR3nU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How Cognitive Biases Impact Our Daily Trading</video:title>
+      <video:description>How Cognitive Biases Impact Our Daily Trading (video by ASFX).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/C7aMZhqR3nU</video:player_loc>
+      <video:publication_date>2020-05-16</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/build-trading-discipline</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/LwA49SIBG3g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>My 4 Step Plan to Building REAL Discipline in Day Trading</video:title>
+      <video:description>My 4 Step Plan to Building REAL Discipline in Day Trading (video by Fit Mom Trader).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/LwA49SIBG3g</video:player_loc>
+      <video:publication_date>2026-07-03</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/guides/pre-market-routine</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QYDf4oIpUtY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>My Premarket Routine ONLY Takes 30mins</video:title>
+      <video:description>My Premarket Routine ONLY Takes 30mins (video by Chloe Trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/QYDf4oIpUtY</video:player_loc>
+      <video:publication_date>2024-09-25</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/apex-vs-topstep-vs-myfundedfutures</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oGZqvM1uqTc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Best Futures Prop Firms (NEW 2026 UPDATED)</video:title>
+      <video:description>Best Futures Prop Firms (NEW 2026 UPDATED) (video by Kimmel Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/oGZqvM1uqTc</video:player_loc>
+      <video:publication_date>2026-10-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/apex-vs-topstep</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wZg1zd7-xQU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Topstep vs Apex 2026 – Which One Should You Choose? (Non-sponsored)</video:title>
+      <video:description>Topstep vs Apex 2026 – Which One Should You Choose? (Non-sponsored) (video by HOWLAB STATION).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wZg1zd7-xQU</video:player_loc>
+      <video:publication_date>2026-02-24</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/apex-vs-mffu</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RbNES1gUzPI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Apex vs My Funded Futures 2026 | Which Prop Firm Is BETTER?</video:title>
+      <video:description>Apex vs My Funded Futures 2026 | Which Prop Firm Is BETTER? (video by Online Prop Firm).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RbNES1gUzPI</video:player_loc>
+      <video:publication_date>2026-10-27</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/apex-vs-tradeify</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/tx_FmmTgjZ4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tradeify Growth vs Select Evals. Which Is Best?</video:title>
+      <video:description>Tradeify Growth vs Select Evals. Which Is Best? (video by Evan Dyer).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/tx_FmmTgjZ4</video:player_loc>
+      <video:publication_date>2026-11-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/apex-vs-bulenox</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/LntPLlciQLI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Apex vs Bulenox (2026): Which Is Actually Worth the Money !!</video:title>
+      <video:description>Apex vs Bulenox (2026): Which Is Actually Worth the Money !! (video by British Fella).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/LntPLlciQLI</video:player_loc>
+      <video:publication_date>2026-11-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/mffu-vs-topstep</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/KFc2YlgcDqg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Topstep Best Combine vs Tradeify Miami vs My Funded Futures Signature</video:title>
+      <video:description>Topstep Best Combine vs Tradeify Miami vs My Funded Futures Signature (video by The Prop Journalist).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/KFc2YlgcDqg</video:player_loc>
+      <video:publication_date>2026-12-11</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/mffu-vs-tradeify</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Rvw4sZMMZZQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>MFFU vs Tradeify vs TradeDay: Which $50K EOD Account Would I Choose?</video:title>
+      <video:description>MFFU vs Tradeify vs TradeDay: Which $50K EOD Account Would I Choose? (video by Trading With JesseW).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Rvw4sZMMZZQ</video:player_loc>
+      <video:publication_date>2026-10-22</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/topstep-vs-tradeify</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/E6JqBv9toAQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Topstep vs Tradeify - Which Prop Firm is Better? (EASIEST PAYOUT)</video:title>
+      <video:description>Topstep vs Tradeify - Which Prop Firm is Better? (EASIEST PAYOUT) (video by Misha).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/E6JqBv9toAQ</video:player_loc>
+      <video:publication_date>2026-04-28</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/topstep-vs-bulenox</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/73Snn4MBvUo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bulenox Payout Rules — How Long It Really Takes</video:title>
+      <video:description>Bulenox Payout Rules — How Long It Really Takes (video by Uptraders).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/73Snn4MBvUo</video:player_loc>
+      <video:publication_date>2026-08-11</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/bulenox-vs-tradeify</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zGlhM8z-6d0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Bulenox Explained in 3 Minutes (2026)</video:title>
+      <video:description>Bulenox Explained in 3 Minutes (2026) (video by Tim Vesh).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zGlhM8z-6d0</video:player_loc>
+      <video:publication_date>2026-11-11</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tpt-vs-apex</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/pVkur6smo4g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Take Profit Trader's NEW Plans Explained Intraday vs Classic vs EOD</video:title>
+      <video:description>Take Profit Trader's NEW Plans Explained Intraday vs Classic vs EOD (video by Trading With JesseW).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/pVkur6smo4g</video:player_loc>
+      <video:publication_date>2026-11-24</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tpt-vs-topstep</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HpZhZAuzvQ4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>End-of-Day Drawdown in PRO Is Here: TPT's New EOD Plan</video:title>
+      <video:description>End-of-Day Drawdown in PRO Is Here: TPT's New EOD Plan (video by Take Profit Trader).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/HpZhZAuzvQ4</video:player_loc>
+      <video:publication_date>2026-11-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/best-tradovate-trade-copiers</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RBsWZr1Dtcs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How to Copy Trade Multiple Accounts on Tradovate — Step by Step</video:title>
+      <video:description>How to Copy Trade Multiple Accounts on Tradovate — Step by Step (video by Mike Swartz).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RBsWZr1Dtcs</video:player_loc>
+      <video:publication_date>2026-10-02</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/best-nt-trade-copiers-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5SmgVqc1abw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Best Trade Copier for Futures Trading in 2026</video:title>
+      <video:description>Best Trade Copier for Futures Trading in 2026 (video by Legacy Trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5SmgVqc1abw</video:player_loc>
+      <video:publication_date>2026-09-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tradesyncer-pricing-2026</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/YYTtmdDklMQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Tradesyncer Pricing Explained: Which Plan Is Right for You?</video:title>
+      <video:description>Tradesyncer Pricing Explained: Which Plan Is Right for You? (video by Tradesyncer).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/YYTtmdDklMQ</video:player_loc>
+      <video:publication_date>2026-03-26</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tradecovex-vs-tradecopia</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UQicTKvxOa0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>BEST TRADE COPIER! | Tradecopia Full Tutorial</video:title>
+      <video:description>BEST TRADE COPIER! | Tradecopia Full Tutorial (video by Ryan's Trading).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UQicTKvxOa0</video:player_loc>
+      <video:publication_date>2026-07-25</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tradecovex-vs-tradesyncer</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ygDEex-lN_E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Only Trading Software You'll Ever Need (TradeSyncer)</video:title>
+      <video:description>The Only Trading Software You'll Ever Need (TradeSyncer) (video by Andrew NFX).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ygDEex-lN_E</video:player_loc>
+      <video:publication_date>2026-01-19</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tradecovex-vs-replikanto</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/N-dgfY8R1Sk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How To Use Replikanto Copy Trader (Full Setup &amp; Features Tutorial)</video:title>
+      <video:description>How To Use Replikanto Copy Trader (Full Setup &amp; Features Tutorial) (video by Tyler Trades).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/N-dgfY8R1Sk</video:player_loc>
+      <video:publication_date>2025-05-20</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tradecovex-vs-tradersync</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/tzbkJYkHyeU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>TradesViz vs TraderSync 2026: Overrated and Overpriced??</video:title>
+      <video:description>TradesViz vs TraderSync 2026: Overrated and Overpriced?? (video by Modest Money).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/tzbkJYkHyeU</video:player_loc>
+      <video:publication_date>2025-12-23</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tradecovex.com/compare/tradecovex-vs-tradezella</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oPxx2HOyYn0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>TradeZella Review 2027: Watch This Before You Buy! (Honest Pros &amp; Cons)</video:title>
+      <video:description>TradeZella Review 2027: Watch This Before You Buy! (Honest Pros &amp; Cons) (video by FutureTastic).</video:description>
+      <video:player_loc>https://www.youtube.com/embed/oPxx2HOyYn0</video:player_loc>
+      <video:publication_date>2026-04-02</video:publication_date>
+    </video:video>
+  </url>
 </urlset>

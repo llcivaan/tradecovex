@@ -11,17 +11,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
-<title>Futures Position Size Calculator (2026 Guide)</title>
+<title>Futures Position Size Calculator</title>
 <meta name="description" content="How to calculate position size for futures trading. Tick values, risk per trade, account-size math, and contract scaling for prop firms.">
 <link rel="canonical" href="https://tradecovex.com/guides/position-size-calculator">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Futures Position Size Calculator (2026 Guide)">
+<meta property="og:title" content="Futures Position Size Calculator">
 <meta property="og:description" content="How to calculate position size for futures trading. Tick values, risk per trade, account-size math, and contract scaling for prop firms.">
 <meta property="og:url" content="https://tradecovex.com/guides/position-size-calculator">
 <meta property="og:image" content="https://tradecovex.com/logo.png">
 <meta property="og:site_name" content="Tradecovex">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Futures Position Size Calculator (2026 Guide)">
+<meta name="twitter:title" content="Futures Position Size Calculator">
 <meta name="twitter:description" content="How to calculate position size for futures trading. Tick values, risk per trade, account-size math, and contract scaling for prop firms.">
 <meta name="twitter:image" content="https://tradecovex.com/logo.png">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -41,7 +41,7 @@
       "description": "The complete 2026 guide to calculating position size for futures trading. Tick values, risk per trade, account-size math, and the exact formulas for NQ, ES, MNQ, MES, and other major contracts. Includes worked examples.",
       "image": "https://tradecovex.com/logo.png",
       "datePublished": "2026-04-09T00:00:00+00:00",
-      "dateModified": "2026-04-24T00:00:00+00:00",
+      "dateModified": "2027-01-02T12:00:00+00:00",
       "author": {
         "@type": "Organization",
         "name": "Tradecovex",
@@ -69,7 +69,7 @@
           "name": "What is the tick value of NQ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The E-mini NASDAQ-100 (NQ) has a tick size of 0.25 index points and a tick value of $5 per contract. That means every 0.25-point move in the NQ price is worth $5 per contract. A 1-point move is $20 per contract. A 100-point move is $2,000 per contract. Micro NASDAQ (MNQ) has the same tick size but a $0.50 tick value \u2014 one-tenth of the NQ value."
+            "text": "The E-mini NASDAQ-100 (NQ) has a tick size of 0.25 index points and a tick value of $5 per contract. That means every 0.25-point move in the NQ price is worth $5 per contract. A 1-point move is $20 per contract. A 100-point move is $2,000 per contract. Micro NASDAQ (MNQ) has the same tick size but a $0.50 tick value: one-tenth of the NQ value."
           }
         },
         {
@@ -85,7 +85,7 @@
           "name": "How much should I risk per trade on a prop firm account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The standard recommendation is 1% to 2% of your drawdown buffer per trade \u2014 not 1% to 2% of the account balance. On a $50K Apex account with a $2,500 trailing drawdown, that is $25 to $50 per trade. This sounds tiny but it accounts for the fact that your real capital at risk is the drawdown buffer, not the full account size. Traders who risk 1% of the full account balance blow through their drawdown quickly because they are effectively risking 20% of their real capital per trade."
+            "text": "The standard recommendation is 1% to 2% of your drawdown buffer per trade, not 1% to 2% of the account balance. On a $50K Apex account with a $2,000 trailing drawdown, that is $20 to $40 per trade. This sounds tiny but it accounts for the fact that your real capital at risk is the drawdown buffer, not the full account size. Traders who risk 1% of the full account balance blow through their drawdown quickly because they are effectively risking 25% of their real capital per trade."
           }
         },
         {
@@ -101,7 +101,7 @@
           "name": "What is the difference between fixed fractional and fixed dollar position sizing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Fixed fractional sizing risks a fixed percentage of your account on every trade (e.g. 2% of $50K = $1,000 per trade). Fixed dollar sizing risks a fixed dollar amount regardless of account changes (e.g. $500 per trade regardless of whether the account is at $50K or $52K). Fixed fractional scales up as you win and down as you lose, which is mathematically optimal for long-term growth. Fixed dollar is simpler and easier to execute under pressure. For prop firm evaluations, a hybrid approach works best \u2014 fixed dollar within an evaluation, recalculated at the start of each new evaluation."
+            "text": "Fixed fractional sizing risks a fixed percentage of your account on every trade (e.g. 2% of $50K = $1,000 per trade). Fixed dollar sizing risks a fixed dollar amount regardless of account changes (e.g. $500 per trade regardless of whether the account is at $50K or $52K). Fixed fractional scales up as you win and down as you lose, which is mathematically optimal for long-term growth. Fixed dollar is simpler and easier to execute under pressure. For prop firm evaluations, a hybrid approach works best: fixed dollar within an evaluation, recalculated at the start of each new evaluation."
           }
         },
         {
@@ -109,7 +109,7 @@
           "name": "How does position sizing differ for scalping vs swing trading?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Scalping uses smaller stops (5 to 15 ticks) and correspondingly larger position sizes because the dollar risk per trade is low even with multiple contracts. Swing trading uses larger stops (30 to 100+ ticks) and smaller position sizes to keep the dollar risk within the same bounds. The math is the same \u2014 dollars at risk divided by tick distance times tick value \u2014 but the resulting contract count looks very different. A 10-tick scalp risking $200 on NQ is 4 contracts, while a 40-tick swing risking the same $200 is 1 contract."
+            "text": "Scalping uses smaller stops (5 to 15 ticks) and correspondingly larger position sizes because the dollar risk per trade is low even with multiple contracts. Swing trading uses larger stops (30 to 100+ ticks) and smaller position sizes to keep the dollar risk within the same bounds. The math is the same, dollars at risk divided by tick distance times tick value, but the resulting contract count looks very different. A 10-tick scalp risking $200 on NQ is 4 contracts, while a 40-tick swing risking the same $200 is 1 contract."
           }
         }
       ]
@@ -152,6 +152,15 @@
           "item": "https://tradecovex.com/guides/position-size-calculator"
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "How To Calculate Position Size In Futures | TradingView Tutorial",
+      "description": "Kejvi Dema calculates futures position size in TradingView. Independent video, September 2025.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RfnC29QyC8s/hqdefault.jpg",
+      "uploadDate": "2025-09-01T00:00:00+00:00",
+      "embedUrl": "https://www.youtube.com/embed/RfnC29QyC8s",
+      "contentUrl": "https://www.youtube.com/watch?v=RfnC29QyC8s"
     }
   ]
 }
@@ -269,7 +278,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 .data-table td{padding:13px 18px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:middle}
 .data-table tr:last-child td{border-bottom:none}
 .data-table tr.tc-row td{background:#EFF6FF;color:var(--navy);font-weight:600}
-.data-table tr.tc-row td:first-child::before{content:'★ ';color:var(--blue)}
+.data-table tr.tc-row td:first-child::before{content:'';color:var(--blue)}
 .data-table td.label{font-weight:600;color:var(--navy);background:#FAFBFF}
 .ck{color:#16A34A;font-weight:700}
 .cx{color:#DC2626;font-weight:700}
@@ -365,7 +374,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 .mobile-menu a.demo-link{color:#5FE5B0;display:flex;align-items:center;gap:7px}
 .mobile-menu a.demo-link::before{content:'';width:6px;height:6px;border-radius:50%;background:#3FD69B;box-shadow:0 0 10px #3FD69B}
 @media (max-width:768px){.nav{padding:0 16px}.nav-inner{height:60px}.nav-logo{height:50px}.nav-links{display:none}.hamburger{display:flex !important}.mobile-menu{top:60px}}
-</style>
+/*tcx-fix*/pre{overflow-x:auto}.section-num{margin-right:12px}h2:has(.section-num){margin-top:48px}@media(max-width:768px){table.data-table{display:block;overflow-x:auto;min-width:0;max-width:100%}.data-table-wrap table.data-table{display:table;min-width:580px}}</style>
 <script type="text/javascript">
     /* Microsoft Clarity: production hostnames only, so localhost/preview sessions stay out of the data */
     if (/^(www\.)?tradecovex\.com$/.test(location.hostname)) {
@@ -415,9 +424,9 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
   <p class="breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › Position Size Calculator</p>
   <h1>How to Calculate Position Size for Futures Trading</h1>
   <div class="guide-meta">
-    <span>📅 Updated April 2026</span>
-    <span>⏱ 16 min read</span>
-    <span>✍ Tradecovex Team</span>
+    <span>Updated <time datetime="2027-01-02">January 2, 2027</time></span>
+    <span>16 min read</span>
+    <span>Tradecovex Team</span>
   </div>
   <div class="nt-badges" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0px 0 20px;position:relative;z-index:1;"><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:5px 14px 5px 6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#0A1628;border:1px solid #0A1628;color:#fff"><span style="display:inline-flex;background:#fff;border-radius:5px;padding:3px 6px"><img src="/assets/ninjatrader-logo.png" alt="NinjaTrader" width="68" height="11" style="height:11px;width:auto;display:block"></span>Approved NinjaTrader Ecosystem Vendor</a><a href="https://ninjatraderecosystem.com/search-results/?fwp_vendors=tradecovex" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:7px 14px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;text-decoration:none;background:#E9F8F1;border:1px solid #9FDFC3;color:#0B6B47"><span style="width:6px;height:6px;border-radius:50%;background:#12A06C"></span>Verified Partner</a></div>
   <div class="answer-box">
@@ -431,9 +440,14 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
     
 
     
+<div class="video-wrap">
+  <iframe src="https://www.youtube.com/embed/RfnC29QyC8s" title="How To Calculate Position Size In Futures | TradingView Tutorial (Kejvi &quot;KV&quot; Dema)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<p class="video-caption">Kejvi Dema calculates futures position size in TradingView. Independent video, September 2025.</p>
+
 <h2><span class="section-num">01</span>Why position sizing is the most undervalued skill in futures trading</h2>
 
-<p>Most futures traders spend 80% of their learning time on entries and 20% on everything else. This is backwards. Entry timing matters but it is not what makes or breaks your account. Position sizing is. A great entry with bad sizing blows accounts. A mediocre entry with good sizing survives and compounds. The math is not complicated — most of what follows is arithmetic you learned in school — but almost no retail trader actually does it before every trade, and that gap is why most retail traders fail.</p>
+<p>Most futures traders spend 80% of their learning time on entries and 20% on everything else. This is backwards. Entry timing matters but it is not what makes or breaks your account. Position sizing is. A great entry with bad sizing blows accounts. A mediocre entry with good sizing survives and compounds. The math is not complicated, most of what follows is arithmetic you learned in school, but almost no retail trader actually does it before every trade, and that gap is why most retail traders fail.</p>
 
 <p>This guide walks through the exact math, with worked examples on the most common futures contracts (NQ, ES, MNQ, MES, CL, GC), and shows how position sizing specifically interacts with prop firm drawdown rules to keep you alive during evaluations. If you are about to take your first prop firm evaluation and you have never calculated position size explicitly, read this guide before your first trade. It is the difference between passing in 15 days and blowing up on day 3.</p>
 
@@ -443,17 +457,17 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
 
 <h2><span class="section-num">02</span>The three inputs you need for every position-size decision</h2>
 
-<h3>Input 1 — Dollars at risk per trade</h3>
+<h3>Input 1: Dollars at risk per trade</h3>
 
-<p>This is the maximum dollar amount you are willing to lose on a single trade if the stop hits. It is not "the max loss if everything goes wrong in the entire world." It is the max loss if the stop does what stops are supposed to do — take you out of the trade.</p>
+<p>This is the maximum dollar amount you are willing to lose on a single trade if the stop hits. It is not "the max loss if everything goes wrong in the entire world." It is the max loss if the stop does what stops are supposed to do: take you out of the trade.</p>
 
-<p>For prop firm traders, the right way to calculate this is as a percentage of your drawdown buffer, not your account balance. On a $50K Apex account with a $2,500 trailing drawdown, your real capital at risk is $2,500 (that is the amount that can actually be lost before the account dies). Risking 1% of $2,500 per trade means risking $25. Risking 2% means $50. These numbers sound tiny but they are correct given what you can actually afford to lose.</p>
+<p>For prop firm traders, the right way to calculate this is as a percentage of your drawdown buffer, not your account balance. On a $50K Apex account with a $2,000 trailing drawdown, your real capital at risk is $2,000 (that is the amount that can actually be lost before the account dies). Risking 1% of $2,000 per trade means risking $20. Risking 2% means $40. These numbers sound tiny but they are correct given what you can actually afford to lose.</p>
 
 <p>Compare this to the common mistake of risking 1% of the account balance: 1% of $50,000 is $500. At $500 per trade, you can only afford 5 stops before the drawdown is gone. That is one bad session. The "1% rule" that works for retail cash accounts is far too aggressive for prop firm accounts because the real capital at risk is a small fraction of the account size.</p>
 
-<h3>Input 2 — Stop distance in ticks</h3>
+<h3>Input 2: Stop distance in ticks</h3>
 
-<p>This is the number of ticks between your planned entry and your planned stop loss. You should know this number before you enter the trade, not discover it after. If you are trading a setup that has "adaptive" stops that you figure out in the moment, you cannot size the position correctly — you are effectively guessing at your dollar risk.</p>
+<p>This is the number of ticks between your planned entry and your planned stop loss. You should know this number before you enter the trade, not discover it after. If you are trading a setup that has "adaptive" stops that you figure out in the moment, you cannot size the position correctly: you are effectively guessing at your dollar risk.</p>
 
 <p>Typical stop distances by trading style:</p>
 <ul>
@@ -463,7 +477,7 @@ h4{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:1.08
   <li><strong>Overnight or multi-day holds:</strong> 100+ ticks</li>
 </ul>
 
-<h3>Input 3 — Tick value of the contract</h3>
+<h3>Input 3: Tick value of the contract</h3>
 
 <p>This is the dollar value of one tick of movement on the specific contract you are trading. Different futures contracts have very different tick values, and this is the place where traders who switch contracts most commonly miscalculate their sizing.</p>
 
@@ -497,7 +511,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <p>That is it. Three inputs, one calculation, always rounded down to a whole number of contracts (you cannot trade fractional contracts).</p>
 
-<h3>Example 1 — NQ scalp, small prop firm account</h3>
+<h3>Example 1: NQ scalp, small prop firm account</h3>
 
 <ul>
   <li>Account: Apex 50K Evaluation, $2,500 drawdown</li>
@@ -508,9 +522,9 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <p>Contracts = 50 ÷ (10 × 5) = 50 ÷ 50 = 1 contract</p>
 
-<p>One contract is the correct size for a 10-tick NQ scalp risking $50 on a 50K Apex account. If you tried to trade 2 contracts, you would be risking $100 per trade — 4% of your drawdown — which is too aggressive. After just 5 losing trades you would be halfway to blowing the account.</p>
+<p>One contract is the correct size for a 10-tick NQ scalp risking $50 on a 50K Apex account. If you tried to trade 2 contracts, you would be risking $100 per trade, 4% of your drawdown, which is too aggressive. After just 5 losing trades you would be halfway to blowing the account.</p>
 
-<h3>Example 2 — NQ intraday swing, larger prop firm account</h3>
+<h3>Example 2: NQ intraday swing, larger prop firm account</h3>
 
 <ul>
   <li>Account: Apex 150K, $4,500 drawdown</li>
@@ -521,7 +535,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <p>Contracts = 67.50 ÷ (30 × 5) = 67.50 ÷ 150 = 0.45 contracts</p>
 
-<p>You cannot trade 0.45 contracts. Rounding down gives you 0 — the trade is too big for your risk tolerance on this account. Your options are: reduce the stop distance (take a tighter setup), increase your risk percentage (accept more aggressive sizing), or switch to micro contracts (MNQ instead of NQ).</p>
+<p>You cannot trade 0.45 contracts. Rounding down gives you 0: the trade is too big for your risk tolerance on this account. Your options are: reduce the stop distance (take a tighter setup), increase your risk percentage (accept more aggressive sizing), or switch to micro contracts (MNQ instead of NQ).</p>
 
 <p>Switching to MNQ:</p>
 <ul>
@@ -532,9 +546,9 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <p>Contracts = 67.50 ÷ (30 × 0.50) = 67.50 ÷ 15 = 4.5 contracts, round to 4</p>
 
-<p>4 MNQ contracts is the right size for this setup. This is exactly why micro contracts exist — they let you take the same trade setups with appropriate risk on smaller accounts.</p>
+<p>4 MNQ contracts is the right size for this setup. This is exactly why micro contracts exist: they let you take the same trade setups with appropriate risk on smaller accounts.</p>
 
-<h3>Example 3 — ES intraday, mid-size account</h3>
+<h3>Example 3: ES intraday, mid-size account</h3>
 
 <ul>
   <li>Account: Apex 100K, $3,000 drawdown</li>
@@ -547,7 +561,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <p>Round down to 0. The trade does not fit within your risk budget. ES's $12.50 tick value is too large for $60 risk on such a tight stop. Solution: switch to MES (tick value $1.25) and you can trade 8 contracts. Or accept a slightly higher dollar risk and take 1 ES contract at $75 risk per trade instead of $60. The math tells you which trade is actually available given your constraints.</p>
 
-<h3>Example 4 — CL (crude oil) scalp</h3>
+<h3>Example 4: CL (crude oil) scalp</h3>
 
 <ul>
   <li>Account: Apex 50K, $2,500 drawdown</li>
@@ -562,7 +576,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <h2><span class="section-num">04</span>The drawdown-adjusted sizing adjustment</h2>
 
-<p>The examples above assume your drawdown buffer is full — that is, you just started the evaluation and have the entire $2,500 (or $3,000, or $4,500) to work with. But during the evaluation, your actual buffer shrinks and grows based on your P&amp;L. A good position sizing system scales down when the buffer is thin and scales up when the buffer is healthy.</p>
+<p>The examples above assume your drawdown buffer is full: that is, you just started the evaluation and have the entire $2,500 (or $3,000, or $4,500) to work with. But during the evaluation, your actual buffer shrinks and grows based on your P&amp;L. A good position sizing system scales down when the buffer is thin and scales up when the buffer is healthy.</p>
 
 <h3>The scaling rule</h3>
 
@@ -574,10 +588,10 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
   </thead>
   <tbody>
     <tr><td>$2,500 (full)</td><td>2%</td><td>$50</td><td>1 NQ</td></tr>
-    <tr><td>$2,000</td><td>2%</td><td>$40</td><td>Less than 1 NQ — switch to MNQ</td></tr>
+    <tr><td>$2,000</td><td>2%</td><td>$40</td><td>Less than 1 NQ: switch to MNQ</td></tr>
     <tr><td>$1,500</td><td>2%</td><td>$30</td><td>MNQ only, 6 contracts</td></tr>
     <tr><td>$1,000</td><td>2%</td><td>$20</td><td>MNQ only, 4 contracts</td></tr>
-    <tr><td>$500</td><td>2%</td><td>$10</td><td>Stop trading — buffer too thin</td></tr>
+    <tr><td>$500</td><td>2%</td><td>$10</td><td>Stop trading: buffer too thin</td></tr>
   </tbody>
 </table>
 
@@ -585,23 +599,23 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <h2><span class="section-num">05</span>The position sizing mistakes that blow accounts</h2>
 
-<h3>Mistake 1 — Sizing by feel instead of math</h3>
+<h3>Mistake 1: Sizing by feel instead of math</h3>
 
 <p>The single most common mistake. A trader takes "2 contracts because that feels right for this trade" with no calculation of what 2 contracts actually costs on the current setup. Sometimes they get lucky with small stops and survive. Sometimes they get unlucky with big stops and blow through the drawdown in one trade. Over many trades, feel-based sizing is mathematically equivalent to randomized sizing, which is equivalent to flipping coins with your drawdown buffer.</p>
 
-<h3>Mistake 2 — Sizing based on conviction</h3>
+<h3>Mistake 2: Sizing based on conviction</h3>
 
 <p>A trader feels "very confident" about a setup and sizes up from 1 to 3 contracts. The setup fails like 40% of setups do. Now the loss is 3x normal on a losing trade. Over time, conviction-based sizing loses money because your conviction is not well-calibrated to actual win probabilities. Nobody's is. The market does not care how confident you are. Size the same regardless of how sure you feel, and let the math determine outcomes.</p>
 
-<h3>Mistake 3 — Sizing up after wins</h3>
+<h3>Mistake 3: Sizing up after wins</h3>
 
 <p>Three wins in a row. Trader feels unstoppable. Sizes up from 1 to 4 contracts. The fourth trade is a normal-probability trade but now it is losing 4x the normal amount. One loss wipes out the previous three wins. This is called "risk drift" and it is one of the most reliable ways to give back profits. The fix: never change size mid-evaluation regardless of how many wins or losses you have had.</p>
 
-<h3>Mistake 4 — Sizing down after losses (the opposite problem)</h3>
+<h3>Mistake 4: Sizing down after losses (the opposite problem)</h3>
 
-<p>After two losses, a trader drops from 2 contracts to 1 to "reduce risk." The next 5 trades are winners. But they only won 1 contract each instead of 2, so the wins do not cover the earlier losses. The math worked against them because fear-based sizing cuts your upside during exactly the periods you need upside most. The fix: same as mistake 3 — never change size mid-session.</p>
+<p>After two losses, a trader drops from 2 contracts to 1 to "reduce risk." The next 5 trades are winners. But they only won 1 contract each instead of 2, so the wins do not cover the earlier losses. The math worked against them because fear-based sizing cuts your upside during exactly the periods you need upside most. The fix: same as mistake 3, never change size mid-session.</p>
 
-<h3>Mistake 5 — Not accounting for the commission and fees</h3>
+<h3>Mistake 5, Not accounting for the commission and fees</h3>
 
 <p>On micro contracts especially, commissions and exchange fees can be a meaningful percentage of the tick value. A $0.50 MNQ tick with $1 round-trip commission per contract means you need to clear 2 ticks of profit before you break even on each contract. Traders who do not account for this think their setups work when they do not. Always include commissions in your position sizing math if you are trading micros. On standard contracts (NQ, ES) the commission impact is smaller relative to the tick value but still real.</p>
 
@@ -609,15 +623,15 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
 
 <p>The calculation above looks like work. Nobody wants to do arithmetic before every trade. The practical solution is one of three approaches.</p>
 
-<h3>Approach 1 — Pre-calculate a sizing table for your setups</h3>
+<h3>Approach 1: Pre-calculate a sizing table for your setups</h3>
 
-<p>Before you start trading, work out the correct size for every setup you might take based on your current drawdown buffer. For example: "On a 10-tick NQ scalp, I take 1 contract. On a 20-tick NQ setup, I take micros only. On an ES 8-tick scalp, I take 1 contract at $100 risk." Tape this list next to your monitor. You never have to do math during the session — you just look at your list.</p>
+<p>Before you start trading, work out the correct size for every setup you might take based on your current drawdown buffer. For example: "On a 10-tick NQ scalp, I take 1 contract. On a 20-tick NQ setup, I take micros only. On an ES 8-tick scalp, I take 1 contract at $100 risk." Tape this list next to your monitor. You never have to do math during the session: you just look at your list.</p>
 
-<h3>Approach 2 — Use a position sizing calculator</h3>
+<h3>Approach 2: Use a position sizing calculator</h3>
 
 <p>Many traders use a simple spreadsheet or web-based calculator where they input the dollars-at-risk and stop distance and get the contract count back. This works but requires you to stop and calculate before every trade, which can be slow during fast-moving markets.</p>
 
-<h3>Approach 3 — Automate it with per-account risk controls</h3>
+<h3>Approach 3: Automate it with per-account risk controls</h3>
 
 <p>The best approach is to use a tool that automatically calculates the correct position size based on your current drawdown buffer and intended stop. Tradecovex helps with the other half of the problem: you set the copy size for each follower account once, along with a daily loss limit, a weekly loss limit, a daily target and a maximum number of trades. When a limit is reached, Tradecovex stops copying to that account.</p>
 
@@ -658,7 +672,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
     <div class="faq-list" style="margin-top:40px">
     <div class="faq-item">
       <button class="faq-q">What is the tick value of NQ?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">The E-mini NASDAQ-100 (NQ) has a tick size of 0.25 index points and a tick value of $5 per contract. That means every 0.25-point move in the NQ price is worth $5 per contract. A 1-point move is $20 per contract. A 100-point move is $2,000 per contract. Micro NASDAQ (MNQ) has the same tick size but a $0.50 tick value — one-tenth of the NQ value.</div>
+      <div class="faq-a">The E-mini NASDAQ-100 (NQ) has a tick size of 0.25 index points and a tick value of $5 per contract. That means every 0.25-point move in the NQ price is worth $5 per contract. A 1-point move is $20 per contract. A 100-point move is $2,000 per contract. Micro NASDAQ (MNQ) has the same tick size but a $0.50 tick value: one-tenth of the NQ value.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">What is the tick value of ES?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
@@ -666,7 +680,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
     </div>
     <div class="faq-item">
       <button class="faq-q">How much should I risk per trade on a prop firm account?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">The standard recommendation is 1% to 2% of your drawdown buffer per trade — not 1% to 2% of the account balance. On a $50K Apex account with a $2,500 trailing drawdown, that is $25 to $50 per trade. This sounds tiny but it accounts for the fact that your real capital at risk is the drawdown buffer, not the full account size. Traders who risk 1% of the full account balance blow through their drawdown quickly because they are effectively risking 20% of their real capital per trade.</div>
+      <div class="faq-a">The standard recommendation is 1% to 2% of your drawdown buffer per trade, not 1% to 2% of the account balance. On a $50K Apex account with a $2,000 trailing drawdown, that is $20 to $40 per trade. This sounds tiny but it accounts for the fact that your real capital at risk is the drawdown buffer, not the full account size. Traders who risk 1% of the full account balance blow through their drawdown quickly because they are effectively risking 25% of their real capital per trade.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">Can I use the same position size for every trade?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
@@ -674,11 +688,11 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
     </div>
     <div class="faq-item">
       <button class="faq-q">What is the difference between fixed fractional and fixed dollar position sizing?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">Fixed fractional sizing risks a fixed percentage of your account on every trade (e.g. 2% of $50K = $1,000 per trade). Fixed dollar sizing risks a fixed dollar amount regardless of account changes (e.g. $500 per trade regardless of whether the account is at $50K or $52K). Fixed fractional scales up as you win and down as you lose, which is mathematically optimal for long-term growth. Fixed dollar is simpler and easier to execute under pressure. For prop firm evaluations, a hybrid approach works best — fixed dollar within an evaluation, recalculated at the start of each new evaluation.</div>
+      <div class="faq-a">Fixed fractional sizing risks a fixed percentage of your account on every trade (e.g. 2% of $50K = $1,000 per trade). Fixed dollar sizing risks a fixed dollar amount regardless of account changes (e.g. $500 per trade regardless of whether the account is at $50K or $52K). Fixed fractional scales up as you win and down as you lose, which is mathematically optimal for long-term growth. Fixed dollar is simpler and easier to execute under pressure. For prop firm evaluations, a hybrid approach works best: fixed dollar within an evaluation, recalculated at the start of each new evaluation.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q">How does position sizing differ for scalping vs swing trading?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>
-      <div class="faq-a">Scalping uses smaller stops (5 to 15 ticks) and correspondingly larger position sizes because the dollar risk per trade is low even with multiple contracts. Swing trading uses larger stops (30 to 100+ ticks) and smaller position sizes to keep the dollar risk within the same bounds. The math is the same — dollars at risk divided by tick distance times tick value — but the resulting contract count looks very different. A 10-tick scalp risking $200 on NQ is 4 contracts, while a 40-tick swing risking the same $200 is 1 contract.</div>
+      <div class="faq-a">Scalping uses smaller stops (5 to 15 ticks) and correspondingly larger position sizes because the dollar risk per trade is low even with multiple contracts. Swing trading uses larger stops (30 to 100+ ticks) and smaller position sizes to keep the dollar risk within the same bounds. The math is the same, dollars at risk divided by tick distance times tick value, but the resulting contract count looks very different. A 10-tick scalp risking $200 on NQ is 4 contracts, while a 40-tick swing risking the same $200 is 1 contract.</div>
     </div>
     </div>
   </div>
@@ -693,33 +707,33 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
     <div class="related-grid">
     <a href="/guides/trailing-drawdown" class="related-card">
       <span class="related-tag">Pillar</span>
-      <h4>What is Trailing Drawdown?</h4>
-      <p>The mechanic that determines how much real capital you have at risk.</p>
+      <h4>Trailing Drawdown Explained: EOD vs Intraday, With Maths</h4>
+      <p>How end-of-day and intraday trailing drawdowns move, when they lock, which firms use which, and a calculator that shows your floor after any trade.</p>
     </a>
     <a href="/guides/futures-trading-metrics" class="related-card">
       <span class="related-tag">Metrics</span>
-      <h4>12 Futures Trading Metrics Every Prop Trader Must Track</h4>
-      <p>The numbers that tell you if your sizing is working.</p>
+      <h4>12 Futures Trading Metrics You Must Track</h4>
+      <p>The 12 metrics that indicate prop firm success. Target numbers, what they mean, and how to track them.</p>
     </a>
     <a href="/guides/pass-apex-evaluation" class="related-card">
       <span class="related-tag">Apex</span>
-      <h4>How to Pass an Apex Evaluation</h4>
-      <p>Position sizing in the context of passing Apex specifically.</p>
+      <h4>How to Pass an Apex Evaluation in 30 Days (2027)</h4>
+      <p>You have 30 days, a $3,000 target and $2,000 of room on a 50K. EOD or Intraday, daily numbers, sizing, and what to do in the first funded week.</p>
     </a>
     <a href="/guides/stop-revenge-trading" class="related-card">
       <span class="related-tag">Psychology</span>
-      <h4>How to Stop Revenge Trading</h4>
-      <p>The behavior that wrecks even perfectly-sized systems.</p>
+      <h4>How to Stop Revenge Trading: 5-Step System</h4>
+      <p>A complete guide to revenge trading. The neuroscience behind it, why it happens, and the 5-step system that actually stops it.</p>
     </a>
     <a href="/guides/ai-trading-journal" class="related-card">
       <span class="related-tag">Pillar</span>
-      <h4>AI Trading Journal</h4>
-      <p>How an AI journal catches position-size drift automatically.</p>
+      <h4>AI Trading Journal for Futures Traders</h4>
+      <p>How AI trading journals work for futures traders. What they catch that manual journals miss, and how to spot real AI vs a chatbot wrapper.</p>
     </a>
     <a href="/guides/best-times-day-trade-futures" class="related-card">
       <span class="related-tag">Guide</span>
-      <h4>Best Times to Day Trade Futures</h4>
-      <p>Sizing by time of day because volatility varies.</p>
+      <h4>Best Times to Day Trade Futures: NQ and ES by the Hour</h4>
+      <p>Which hours carry the volume in NQ and ES, which to leave alone, and how the data releases, lunch and the close change the trade.</p>
     </a>
     </div>
   </div>
@@ -730,7 +744,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
     <div class="footer-top">
       <div>
         <a href="/"><img src="/logo.png" alt="Tradecovex" class="footer-logo"></a>
-        <p class="footer-tagline">The smartest trade copier for futures traders — copy trades and let the AI tell you why.</p>
+        <p class="footer-tagline">The smartest trade copier for futures traders. Copy trades and let the AI tell you why.</p>
         <div class="footer-social">
           <a href="https://x.com/_tradecovex" target="_blank" rel="noopener" title="Twitter / X" aria-label="Twitter">
             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -767,7 +781,7 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
       <div class="footer-col">
         <h4>Partners</h4>
         <ul>
-          <li><a href="/affiliates" class="footer-aff">Affiliates — Earn $9–$29/signup</a></li>
+          <li><a href="/affiliates" class="footer-aff">Affiliates: Earn $9–$29/signup</a></li>
         </ul>
       </div>
     </div>
@@ -782,14 +796,14 @@ Contracts = Dollars at Risk ÷ (Stop Distance in Ticks × Tick Value)
       <p style="font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.7;color:rgba(255,255,255,0.4);max-width:720px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08)">NinjaTrader is a registered trademark of NinjaTrader Group, LLC. Tradecovex is an independent NinjaTrader Ecosystem Vendor and is not affiliated with, endorsed by, or sponsored by NinjaTrader Group, LLC. You don't need the NinjaTrader platform to run Tradecovex.</p>
     </div>
     <div class="footer-risk">
-      <strong>⚠ Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one's financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results. Tradecovex is a software tool — it does not provide investment advice and does not guarantee trading results. Use of a trade copier does not guarantee compliance with prop firm rules. All trading decisions are your responsibility. Only trade with capital you can afford to lose.
+      <strong>Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one's financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results. Tradecovex is a software tool, it does not provide investment advice and does not guarantee trading results. Use of a trade copier does not guarantee compliance with prop firm rules. All trading decisions are your responsibility. Only trade with capital you can afford to lose.
     </div>
     <div class="footer-risk" style="margin-top:10px">
-      <strong>No Investment Advice:</strong> Tradecovex is a software tool for trade copying and journaling. IVAAN INC is not registered as an investment adviser with the Ontario Securities Commission, CIRO, the SEC, or any other regulatory body. Nothing in Tradecovex — including the AI journal analysis feature — constitutes investment advice, financial advice, or a recommendation to buy or sell any security, futures contract, or other financial instrument. The AI journal provides analytical observations about your historical trading patterns for informational purposes only. All trading decisions are made solely by you.
+      <strong>No Investment Advice:</strong> Tradecovex is a software tool for trade copying and journaling. IVAAN INC is not registered as an investment adviser with the Ontario Securities Commission, CIRO, the SEC, or any other regulatory body. Nothing in Tradecovex, including the AI journal analysis feature, constitutes investment advice, financial advice, or a recommendation to buy or sell any security, futures contract, or other financial instrument. The AI journal provides analytical observations about your historical trading patterns for informational purposes only. All trading decisions are made solely by you.
     </div>
-    <div class="footer-risk" style="margin-top:10px"><strong>CFTC Rule 4.41 — Hypothetical Performance Disclosure:</strong> Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program despite trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.</div>
+    <div class="footer-risk" style="margin-top:10px"><strong>CFTC Rule 4.41, Hypothetical Performance Disclosure:</strong> Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program despite trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.</div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Tradecovex. All rights reserved. Built by IVAAN INC, Ontario, Canada.</span>
+      <span class="footer-copy">© 2027 Tradecovex. All rights reserved. Built by IVAAN INC, Ontario, Canada.</span>
       <span class="footer-copy">Servers in Toronto, Canada · PIPEDA compliant</span>
       <span class="footer-copy"><a href="https://app.tradecovex.com/login" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Current users: sign in</a></span>
     </div>
